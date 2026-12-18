@@ -1,0 +1,29 @@
+name: Weekly link check
+
+on:
+  schedule:
+    - cron: "0 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the links in README.md
+        run: |
+          python3 -I tools/check_links.py | tee all.txt
+          # Only a page that is gone counts. Sites often answer 403 to a robot.
+          grep -E '^(404|410|Blocked|missing|Error) ' all.txt > dead.txt || true
+      - name: Open an issue when links are dead
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -s dead.txt ]; then
+            gh issue create --title "Dead links found by the weekly check" --label "dead link" --body-file dead.txt
+          fi

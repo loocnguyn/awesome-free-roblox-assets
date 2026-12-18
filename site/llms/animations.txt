@@ -1,0 +1,75 @@
+# Animations
+name | by | details | license | page
+
+Best Walk Animation R6 | wifonn3 | 1 script, 2,132 triangles, 87% of 2,000+ votes | Roblox | https://create.roblox.com/store/asset/127964771902906
+animation pack by haynob (read description pls:)) | rladudtjs1999 | 3 scripts, 380,720 triangles, 94% of 1,000+ votes | Roblox | https://create.roblox.com/store/asset/14879742898
+(R6) Movement Animations: Run, Walk, Etc | SoleneLament | No scripts, 3,258 triangles, 92% of 1,000+ votes | Roblox | https://create.roblox.com/store/asset/12177921457
+R6 Walk Animations | coolboymochi6 | No scripts, 1,078 triangles, 88% of 1,000+ votes | Roblox | https://create.roblox.com/store/asset/15872684429
+Best Run Animations R6 | wifonn3 | 1 script, 2,132 triangles, 90% of 900+ votes | Roblox | https://create.roblox.com/store/asset/136548520660837
+UI Animation Pack - by JakeDev | az16022005 | 14 scripts, 99% of 300+ votes | Roblox | https://create.roblox.com/store/asset/94938590371879
+(BEST) Idle, run, walk animation (UPDATE) | Anim_Duck | No scripts, 12,615 triangles, 95% of 300+ votes | Roblox | https://create.roblox.com/store/asset/84390426544267
+walk animation | 1n_4x | No scripts, 234 triangles, 93% of 300+ votes | Roblox | https://create.roblox.com/store/asset/10057618861
+DANCE ANIMATION R6 | 9refunds | No scripts, 246 triangles, 91% of 300+ votes | Roblox | https://create.roblox.com/store/asset/8903870018
+Idle Animations | HazuDev | No scripts, 1,066 triangles, 89% of 300+ votes | Roblox | https://create.roblox.com/store/asset/16600175853
+idle, run and landing animation r6 | Newb1e27 | 1 script, 246 triangles, 86% of 200+ votes | Roblox | https://create.roblox.com/store/asset/10438309733
+High Quality R6 Combat Animations | starkillstreak | 1 script, 7,761 triangles, 97% of 100+ votes | Roblox | https://create.roblox.com/store/asset/125909948357929
+R15 Gun Animations | yellowinventor | No scripts, 2,762 triangles, 95% of 100+ votes | Roblox | https://create.roblox.com/store/asset/3631707712
+Dash + idle animation R6 | TheNuggettier | No scripts, 13,262 triangles, 93% of 100+ votes | Roblox | https://create.roblox.com/store/asset/18979845290
+R6 Walk Animations | Lunchbokss | No scripts, 1,078 triangles, 93% of 100+ votes | Roblox | https://create.roblox.com/store/asset/16947229889
+R15 Best walk animation ( Blender ) | zarubkin | 2 scripts, 6,188 triangles, 91% of 100+ votes | Roblox | https://create.roblox.com/store/asset/130051797027490
+YoAzlep's Face Pack | Serverzyo | No scripts, 71,658 triangles, 99% of 70+ votes | Roblox | https://create.roblox.com/store/asset/128937332548894
+BEST R6 animations (dash animations) | TheNuggettier | No scripts, 66,706 triangles, 98% of 60+ votes | Roblox | https://create.roblox.com/store/asset/91857791404560
+R6 Parkour Animations | BossSpax | 1 script, 1,066 triangles, 94% of 60+ votes | Roblox | https://create.roblox.com/store/asset/15259391918
+R6 Idle, Walk, Run, Jump, Fall, Crouch animation | Group Fruit Hunter | No scripts, 1,066 triangles, 97% of 50+ votes | Roblox | https://create.roblox.com/store/asset/121504470265621
+R15 and R6 Idle Animations | viberbread | 1 script, 27,320 triangles, 95% of 50+ votes | Roblox | https://create.roblox.com/store/asset/13651935545
+R6 Gun Animations | Sweazy Studios | No scripts, 11,410 triangles, 91% of 50+ votes | Roblox | https://create.roblox.com/store/asset/13884860505
+Face Pack #1 | MonkeyTheHungryBoy | No scripts, 252 triangles, 97% of 30+ votes | Roblox | https://create.roblox.com/store/asset/10979355041
+R15 Crouch Animation | ReavanNawxy | No scripts, 5,524 triangles, 91% of 30+ votes | Roblox | https://create.roblox.com/store/asset/134326820545987
+R6 IK and FK Blender rig | - | Character armature with forward and inverse kinematics for animating, 837 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/r6-ik-fk-blender-rig-v25/3586405
+Dogu15 Rig | - | Custom character model supporting Roblox layered clothing, 790 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/dogu15-rig-layered/532832
+R15 and Rthro ragdolls | - | Character physics models using BallSocketConstraints with joint twist limits, 770 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/r15-rthro-ragdolls/338580
+RagdollService | - | Ragdoll module supporting R6, R15, custom rigs, players, and NPCs, 709 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/ragdollservice-all-in-one-high-quality-ragdoll-solution/4255978
+RigEdit | - | Studio plugin for creating and editing character animation rigs, 463 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/rigedit-create-and-edit-animation-rigs/70840
+R15 gun animations | - | Set of firearm character animations for R15 avatars, 438 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/high-quality-r15-gun-animations/405218
+Moon2Cutscene | - | Plays Moon Animator 2 cutscene files at runtime, 418 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/v2-moon2cutscene-play-moon-animator-2-files/3001411
+Leg Controller | - | Object-oriented module animating character leg movement with inverse kinematics, 408 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/leg-controller-ik-included-a-quality-solution-to-leg-movement/2617356
+CCDIKController | - | Inverse kinematics solver module for Motor6D character rigs, 398 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/ccdikcontroller-alternate-inverse-kinematics-method-for-motor6d-rigs/968275
+rFrameAnimator | - | Animation editor combining Roblox Studio and Blender editing styles, 395 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/rframeanimator-a-brand-new-animation-editor/1406100
+R6 run and walk animations | - | Core walk and idle-priority run animations for R6 characters, 389 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/r6-run-walk-animations/2484804
+R6 IK module | - | Solves inverse kinematics for R6 character rigs, 377 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/r6-inverse-kinematics/2278937
+Visulie | - | Studio plugin that animates properties on nearly any Roblox instance, 337 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/visulie-%E2%94%80-a-novel-all-purpose-animation-data-and-effects-suite/3582453
+R6 IKPF | - | Procedural inverse kinematics footplanting system for R6 characters, 329 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/r6-ikpf-inverse-kinematics-procedural-footplanting/1472311
+IK and procedural animation modules | - | Two experimental scripting modules for inverse kinematics and procedural motion, 327 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/experimental-inverse-kinematic-and-procedural-animations/518798
+R6 to R15 animation pack | - | Remakes default R6 movement actions and emotes for R15 avatars, 294 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/r6-to-r15-animation-pack-all-r6-player-animations-remaked-into-r15/1896861
+Camera manipulation rig | - | Controls in-game camera movement and effects using animation tracks, 290 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/camera-manipulation-rig-effects-module/1001900
+Classic Blocky S15 Rigs | - | Skinned mesh R15 character bundles shaped like blocky R6 avatars, 285 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/classic-blocky-s15-rigs-skinned-meshes/2334337
+Roblox animation pack IDs | - | Catalog asset IDs for official Roblox movement animations, 273 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/roblox-animation-pack-ids-walk-run-jump-etc/417725
+R6 ragdoll script | - | Plug-and-play ragdoll physics for R6 players and NPCs, 262 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/smooth-r6-ragdoll-for-players-and-npcs-plug-and-play/1580486
+Rthro height scale normalizer | - | Standardizes character heights across varied Rthro player avatars, 254 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/rthro-rig-height-scale-normalizer/1114031
+Layered clothing ragdoll system | - | Configurable character ragdoll module compatible with R15 and layered apparel, 245 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/ragdoll-solution-r15customizable-ragdolls-for-use-with-layered-clothing/1738685
+SimpleAnimate | - | Module replacing the default Roblox character Animate script, 235 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/simpleanimate-an-easy-to-use-flexible-module-replacement-for-the-default-animate-script/3366018
+BetterAnimate | - | Open-source module alternative to the default character Animate script, 212 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/v1315-module-betteranimate-alternative-to-animate-script/2871306
+R15 and R6 ragdoll script | - | Open-source ragdoll physics supporting PC, mobile, and Xbox devices, 201 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/ragdoll-script-r15-and-r6-pc-mobile-xbox/1446787
+Animation Tree | - | Node-based plugin for blueprint-driven runtime animation editing, 198 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/animation-tree-blueprint-driven-runtime-animation-editing/2521323
+Smart Animations | - | Updates character position directly from animations such as vaulting, 197 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/smart-animations-animating-movement/2502394
+P6 Rig | - | Minecraft-style character rig supporting 64x64 textures and R6 animations, 195 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/p6-rig-a-minecraft-like-rig-that-works-with-64x64-textures-and-r6-animations/1464854
+Inverse kinematics solver | - | Configurable module for building custom character IK controllers, 168 likes, last reply 2021 | Check page | https://devforum.roblox.com/t/inverse-kinematics-module-easy-solver/790559
+Animation collection | - | Set of developer-shared animations for Roblox projects, 168 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/free-high-quality-animations/1542515
+In-game cutscene module | - | Plays Moon Animator 2 animations during Roblox game cutscenes, 166 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/module-script-moon-animator-2-to-in-game-animations/3178584
+Universal ragdoll module | - | Rigs R6, R15, and custom characters for ragdolling while keeping accessories, 163 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/ragdoll-module-for-all-character/1747109
+R6 ragdoll system | - | Adds physics-based ragdoll behavior to R6 avatars, 162 likes, last reply 2023 | Check page | https://devforum.roblox.com/t/r6-ragdoll-system/772660
+Modifiers Animation | - | Blender addon importing modifier-driven animations into Roblox Studio, 160 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/modifiers-animation-import-modifiers-animation-from-blender-to-roblox-studio/1240603
+RoMixamo | - | Studio plugin providing 2,484 Mixamo animations for Roblox characters, 157 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/plugin-romixamo-use-mixamo-animations-in-roblox-easily-as-one-click-v600/3655115
+Anima | - | Animation system for managing predictable blended playback in Roblox, 150 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/v2-anima-tame-your-animations/3771727
+R15 animation pack | - | Provides walk, run, and jump animations for R15 characters, 149 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/r15-animation-pack/2690333
+IKB | - | Bundle of inverse kinematics modules supporting R6 and R15 rigs, 144 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/ikb-inverse-kinematics-bundle/1909984
+Alternative R6 animations | - | Place file containing replacement animations for default R6 movements, 141 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/alternative-r6-animations/1684667
+Animate Module | - | Replaces the default character animation LocalScript with scriptable controls, 140 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/animate-module-the-new-animate-script/263358
+3D anime face rig | - | Character model featuring a 3D anime-style facial armature, 136 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/new-roblox-3d-anime-rig/1929256
+R15 Blender rig | - | Blender 4.0 character armature with FK, IK, and parent switching, 136 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/r15-rig-for-blender-40-fkik-switching/3606878
+R6 Movement & Parkour Animation Pack | ublns | Free on itch.io | Check page | https://ublns.itch.io/r6-movement-parkour-animation-pack
+R6 & R15 Combat & Movement Animation Pack (30+ Animations) | beanystudios | Free on itch.io | Check page | https://beanystudios.itch.io/free-sample-r6-r15-combat-movement-animation-pack-20-animations
+Cool Sword Animation | ublns | Free on itch.io | Check page | https://ublns.itch.io/cool-sword-animation
+ALL Uby Studio Animations 5-Pack | ublns | Free on itch.io | Check page | https://ublns.itch.io/all-uby-studio-animations-5-pack
+Roblox Studio Goated Animations | leminikids | Free on itch.io | Check page | https://leminikids.itch.io/goated
+Voxel Character Animator | guardabarranco | Free on itch.io | Check page | https://guardabarranco.itch.io/voxel-character-animator

@@ -1,0 +1,261 @@
+# UI kits and menus
+name | by | details | license | page
+
+aero. (Blurred loading screen with Cutscene.) | blackxfiied | 5 scripts, 14 triangles, 88% of 1,000+ votes | Roblox | https://create.roblox.com/store/asset/5756278840
+Welcome Intro Gui by JlouTtecTV | JlouTtecTV | 4 scripts, 91% of 400+ votes | Roblox | https://create.roblox.com/store/asset/5494651683
+(FREE) Clean Shop GUI | roary16 | 8 scripts, 14 triangles, 95% of 200+ votes | Roblox | https://create.roblox.com/store/asset/96188249455362
+Settings GUI ADVANCED V1.6 | xBlu3_V3bxs10 | 3 scripts, 14 triangles, 90% of 200+ votes | Roblox | https://create.roblox.com/store/asset/94517727460767
+Game UI Icon Pack (25 Icons) - Free | Asprekt | 1 script, 97% of 100+ votes | Roblox | https://create.roblox.com/store/asset/120805418386773
+SHOP GUI FOR SIMULATORS! | YourPlxDev | 2 scripts, 95% of 100+ votes | Roblox | https://create.roblox.com/store/asset/16007238624
+Settings Gui V1 | artificerrr | 22 scripts, 93% of 100+ votes | Roblox | https://create.roblox.com/store/asset/13802309876
+Custom Dialogue System | prepsure | 6 scripts, 2,774 triangles, 93% of 100+ votes | Roblox | https://create.roblox.com/store/asset/751533514
+Avatar Outfit Shop Stand GUI | OriginalAestheticc | 6 scripts, 6,038 triangles, 93% of 100+ votes | Roblox | https://create.roblox.com/store/asset/16791083676
+Settings GUI (animated) | hey_hihello12381248 | 5 scripts, 91% of 100+ votes | Roblox | https://create.roblox.com/store/asset/14843753118
+Tool shop GUI | fabicris_9 | 16 scripts, 6,230 triangles, 90% of 100+ votes | Roblox | https://create.roblox.com/store/asset/8150611854
+Berry Basic UI - 20 Icons - Free Pack | AlgerDev | No scripts, 92% of 80+ votes | Roblox | https://create.roblox.com/store/asset/96940797507934
+Loading Screen / Pantalla De Carga | tomasgamer1673 | 2 scripts, 96% of 70+ votes | Roblox | https://create.roblox.com/store/asset/111899514941301
+Main Menu Gui | ZeDarkAlien | 6 scripts, 18 triangles, 92% of 70+ votes | Roblox | https://create.roblox.com/store/asset/4627161345
+MiniMapGui | Purly_Dev | 1 script, 98% of 60+ votes | Roblox | https://create.roblox.com/store/asset/9749604497
+Player Profile Card UI | xBlu3_V3bxs10 | 1 script, 14 triangles, 94% of 50+ votes | Roblox | https://create.roblox.com/store/asset/124873348702500
+Click Npc To Open Shop Gui | Des_lr3d | 14 scripts, 1,066 triangles, 91% of 50+ votes | Roblox | https://create.roblox.com/store/asset/5707276403
+NPC Dialogue System | Sub2HTR | 31 scripts, 9,342 triangles, 94% of 40+ votes | Roblox | https://create.roblox.com/store/asset/75316465115777
+Loading Screen GUI | AresTheBeast2011 | 4 scripts, 91% of 40+ votes | Roblox | https://create.roblox.com/store/asset/81523982913041
+NPC Dialogue System | Bconggs | 14 scripts, 1,080 triangles, 90% of 40+ votes | Roblox | https://create.roblox.com/store/asset/96842473830175
+Monochrome White UI Icon Pack | SodaBreadle | No scripts, 1,032 triangles, 97% of 30+ votes | Roblox | https://create.roblox.com/store/asset/110801640375836
+Gui Animations Pack - Agus Fellini2 | Agus_Fellini2 | 13 scripts, 26 triangles, 92% of 30+ votes | Roblox | https://create.roblox.com/store/asset/136376766704443
+TopbarPlus | - | Creates customizable topbar icons with themes, dropdowns, captions, and labels, 4,585 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/topbarplus-v350-construct-topbar-icons-with-ease-customise-them-with-themes-dropdowns-captions-labels-and-more/1017485
+Vanilla | - | Custom icon pack designed for Roblox Studio interfaces, 3,086 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/vanilla-3-the-pragmatic-icon-set-for-roblox-studio/935745
+AutoScale Lite | - | Studio plugin converting GUI dimensions between scale and offset with constraints, 1,240 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/plugin-autoscale-lite-for-guis-scale-your-ui/217704
+Iris | - | Immediate mode GUI library modeled after Dear ImGui for debug tools, 1,152 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/iris-immediate-mode-ui-library-based-on-dear-imgui/2302802
+Satchel | - | Custom backpack system for Roblox games, 1,028 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/satchel-open-source-modern-backpack-system/2451549
+Text+ | - | Text rendering library supporting custom fonts and display control, 953 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/text-custom-fonts-advanced-control/3521684
+Dialogue system and node editor | - | Customizable conversation system paired with a visual graph editor, 912 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/advanced-dialogue-system-node-editor/1526346
+Proximity Prompt Customizer | - | Allows developers to customize Roblox proximity prompts, 791 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/proximity-prompt-customizer/1663458
+Screen3D | - | Creates 3D UI without manual RenderStepped loops or offsets, 669 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/screen3d-a-3d-ui-framework-that-just-works/3273671
+Rbx Gui | - | Library providing common UI components with example place files, 638 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/gui-components-library/719287
+Cartoon UI Pack | - | Provides cartoon style interface assets for Roblox games, 616 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/free-cartoon-ui-pack/219831
+Plum's Minimap | - | Displays a rotating map with border snapping blips, 605 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/plums-minimap-rotating-map-bordersnapping-blips-and-more/986298
+ezVisualz | - | Library for adding UIGradient and UIStroke effects with presets, 588 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/ezvisualz-uigradient-and-uistroke-effects-made-easy/2470313
+Circular progress model | - | Displays circular radial progress indicators as a Roblox model, 539 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/circularradial-progress/454443
+NumberSpinner | - | Module that automatically updates number spinners using proxies, 502 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/numberspinner-module/1105961
+SliderService | - | Module for creating custom sliders in Roblox, 500 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/sliderservice-create-easy-and-functional-sliders/1597785
+Epic UI Pack | - | Studio plugin offering hundreds of predesigned user interface elements, 440 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/updated-plugin-epic-ui-pack-user-interface-assets/2206337
+NovaChat | - | Replaces default Roblox chat with custom channels and commands, 437 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/novachat-v107-chat-update-part-2-a-modern-feature-rich-chat-replacement-update/4513813
+Banner Notify | - | Displays banner notifications with a header, description, and animated icon, 408 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/product-banner-notify-best-way-to-notify/2212832
+Draggable GUI module | - | Replaces the deprecated Draggable property for GUI objects, 395 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/simple-module-for-creating-draggable-gui-elements/230678
+Isometric Minimap Creator | - | Creates and renders isometric maps for Roblox games, 380 likes, last reply 2018 | Check page | https://devforum.roblox.com/t/release-isometric-minimap-creator/153476
+UIStrokeAdjuster | - | Scales UIStroke thickness relative to screen resolution and camera, 376 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/uistrokeadjuster-properly-scale-your-uistrokes/1889014
+Radial Sprite Sheet Generator | - | Web app that generates circular progress indicators from source images, 374 likes, last reply 2023 | Check page | https://devforum.roblox.com/t/radial-sprite-sheet-generator-for-circular-progress-indicators/136282
+Fluency Icon Library | - | Provides two thousand outlined, colored, and 3D Microsoft icons, 370 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/fluency-icon-library-smooth-outline-icons-2k-icons/2038503
+Social Chat | - | Adds chat features for player socializing in Roblox games, 355 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/social-chat-enhance-your-experience-with-spectacular-social-chat-features/1921616
+EchoChat | - | Custom chat GUI inspired by Discord and Roblox, 353 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/echochat-custom-chat-gui/1306301
+NeoHotbar | - | Customizable backpack and hotbar supporting full UI overriding, 346 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/neohotbar-a-modern-customizable-backpack/2738850
+UI Releases Collection | - | Collection with a Material account page, feedback system, and UI kit, 345 likes, last reply 2021 | Check page | https://devforum.roblox.com/t/open-source-ui-releases/221186
+UI Blur | - | Applies automatic direct blurring with configurable intensity to interfaces, 334 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/ui-blur-automatic/2402850
+Proximity Prompt Pack | - | Collection of Roblox models built with proximity prompts, 333 likes, last reply 2021 | Check page | https://devforum.roblox.com/t/proximity-prompt-pack-wip/944554
+UI Tools | - | Plugin with unit conversion, anchor editor, and custom properties widget, 314 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/ui-tools-the-all-in-one-interface-design-solution/2166473
+Parallax Corrected SurfaceGUIs | - | Module creating fake 3D depth with ImageLabels and Frames, 298 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/parallax-corrected-3d-surfaceguis/3148539
+Custom Bubble Chat | - | Replaces default bubble chat with a custom implementation, 295 likes, last reply 2021 | Check page | https://devforum.roblox.com/t/open-sourced-custom-bubble-chat/470667
+Team Chat Revived | - | Studio plugin restoring deprecated team chat with typing indicators, 294 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/team-chat-revived-stable/3437049
+Xocoatl | - | UI animator plugin with keyframe timelines, easing, particles, and layout tools, 288 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/plugin-xocoatl-animate-your-ui-elements-with-keyframes-free/4514586
+RoUI2 | - | Creates 2D GUI animations without manually writing multiple tweens, 277 likes, last reply 2022 | Check page | https://devforum.roblox.com/t/roui2-gui-animations-made-simple/1164565
+ContextActionUtility | - | Module for creating mobile buttons in Roblox games, 276 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/easy-mobile-buttons-contextactionutility/804219
+RoUI3 | - | Studio plugin for creating complex animations for Roblox GUIs, 275 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/roui3-create-beautiful-complex-ui-animations/2077085
+LegacyChat TextChatService Port | - | Full port of the older chat system using the task library, 264 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/legacychat-ported-to-textchatservice/3322626
+Hologram | - | Provides a 3D ProximityPrompt system for Roblox games, 260 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/hologram-robloxs-first-3d-proximityprompt-system-from-games-like-detroit-become-human-v021/3421356
+Custom Inventory System | - | Client side backpack and inventory model for Roblox, 258 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/custom-inventory-or-backpack/1941903
+ExpressivePrompts | - | Customizable ProximityPrompt UI library with animations and sound, 255 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/expressiveprompts-customizable-proximityprompt-ui-with-animation-sound-and-more/4513598
+BanGUI | - | Interface model for punishing and banning players using EZBAN, 250 likes, last reply 2021 | Check page | https://devforum.roblox.com/t/bangui-easily-punish-players/1101130
+Emitter2D | - | Plugin and module converting ParticleEmitters into 2D UI particles, 244 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/emitter2d-convert-any-particleemitter-to-2d-with-the-click-of-a-button/3742009
+Lucide Icon Picker | - | Community port providing open source icons for Roblox projects, 242 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/lucide-icon-picker-%E2%80%94-beautiful-open-source-and-free-icons-for-your-work/1507946
+Custom Fonts Module | - | Generates text rendered with user supplied fonts in Roblox, 231 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/custom-fonts-module-cfm/2814574
+GuiCollisionService | - | Detects collisions between GUI elements in Roblox, 229 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/v30-guicollisionservice-gui-collisions-done-right/1370948
+Classic Instance Icons Pack | - | Zip pack restoring classic Instance icons in Roblox Studio, 225 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/classic-instance-icons-pack-for-design-refresh/2034892
+HyperText | - | Rich text module for rendering styled text with animations and effects, 219 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/hypertext-v431-easily-add-animations-effects-more-to-text-with-this-rich-text-module/4176619
+EzUISprings | - | Module for animating UI movement in Roblox games, 209 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/ezuisprings-simple-ui-movement-module/2456446
+OpenTextChatService | - | Client side reimplementation of default chat using the TextChatService API, 205 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/opentextchatservice-open-source-implementation-of-textchatservice/3605944
+Heightmaster | - | Plugin that converts heightmaps and texturemaps into Roblox terrain, 196 likes, last reply 2020 | Check page | https://devforum.roblox.com/t/heightmaster-a-way-to-convert-heightmaps-and-texturemaps-into-terrain/228585
+Figma to Roblox | - | Plugin that exports UI designs from Figma into Studio, 190 likes, last reply 2023 | Check page | https://devforum.roblox.com/t/figma-to-roblox-beta/2272099
+Sketch | - | Visual UI editor plugin for Roblox Studio, 189 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/plugin-sketch-a-figma-like-ui-editor-for-roblox-studio-v177/4570888
+Liquid Glass | - | Applies mesh based UI blur effects without modifying existing interfaces, 188 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/%F0%9F%9B%A0%EF%B8%8Fliquid-glass-ui-blur-is-a-thing-of-the-past%F0%9F%9B%A0%EF%B8%8F/4416219
+Moon's Main Menu UI | - | Premade GUI template for game main menus, 186 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/moons-main-menu-ui/2047644
+All Roblox Icons | - | Folder containing built in icons extracted from Roblox, 185 likes, last reply 2023 | Check page | https://devforum.roblox.com/t/all-roblox-icons/1071414
+Bubble Chat Customizer | - | Plugin for changing bubble chat colors and fonts with live preview, 180 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/plugin-bubble-chat-customizer-easily-customize-your-games-bubble-chat-with-live-preview/924376
+GUI Purchase Prompters | - | System for selling clothing and UGC items in games, 179 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/neat-gui-based-purchase-prompters-for-clothing-and-ugc/1451975
+Figma Importer Assistant | - | Imports and syncs Figma designs into Studio with two modes, 177 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/free-figma-importer-assistant-one-click-figma-studio-sync/2961561
+Full Game Cartoon UI Pack | - | Includes PSD and RBXL files of cartoon interface assets, 175 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/free-full-game-cartoon-ui-pack-v2-psd-roblox-file/900668
+Re:Notify | - | Framework for displaying notifications in Roblox games, 172 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/renotify-v1-simple-clean-notifications-framework/2749009
+RichText Editor | - | Studio plugin for editing RichText tags on text classes, 171 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/powerful-richtext-editor/1711382
+Material Icons | - | Plugin inserting over 1400 PixelFix processed ImageLabel icons without dark outlines, 171 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/plugin-material-icons-1400/906640
+FNT to ImageLabel Converter | - | Converts .fnt font files into ImageLabels for custom Studio fonts, 170 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/fnt-file-to-image-labels-custom-fonts-in-studio/1684543
+Dialogue Kit | - | Creates interactive dialogues and events in Roblox experiences, 169 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/dialogue-kit-v2-an-easy-way-to-create-interactive-dialogues-events/3106134
+Rojo UI | - | Visual Studio Code extension adding Roblox style explorer and properties views, 162 likes, last reply 2023 | Check page | https://devforum.roblox.com/t/rojo-ui-a-roblox-style-explorer-properties-view-for-visual-studio-code/635966
+UIParticle | - | Replicates ParticleEmitter behavior for 2D GUI elements, 158 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/uiparticle-a-ui-particle-emitter/1831434
+Overhead Rank GUI | - | Scripted overhead display showing player ranks for group games, 158 likes, last reply 2022 | Check page | https://devforum.roblox.com/t/overhead-rank-gui/470651
+UI Shadows | - | Creates shadow effects for user interface elements in one click, 153 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/ui-shadows-43-a-lot-of-shadows-for-ui/2607630
+Inventory and Backpack System | - | Replaces the default 10 slot Roblox backpack with customizable slots, 149 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/open-sourced-inventorybackpack-system/405675
+Shime | - | Module that adds animated gradient shimmer effects to GuiObjects, 147 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/shime-shimmer-for-guiobjects/2272199
+Text Editor | - | Studio plugin offering a larger workspace for editing UI Text properties, 145 likes, last reply 2023 | Check page | https://devforum.roblox.com/t/text-editor-make-editing-text-fields-much-easier/684771
+Cartoony UI Pack | - | Downloadable pack of cartoon styled interface graphics, 141 likes, last reply 2020 | Check page | https://devforum.roblox.com/t/cartoony-ui-pack-free/579376
+StoreUI | - | Configurable animated interface for gamepass stores with transitions, 138 likes, last reply 2021 | Check page | https://devforum.roblox.com/t/free-storeui-an-animated-modern-gamepass-store-ui/632073
+Seam | - | Library for writing UI and gameplay code declaratively, 138 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/v20-seam-beautiful-code-for-ui-and-gameplay/3869559
+Objectual UI Blur | - | Single type safe module for applying blur effects to UI, 137 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/objectual-ui-blur-12-revision-2/3626057
+Sticker System | - | Animated emotes, overhead popups, reaction GUI, and wheel placement modes, 137 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/1011-sticker-system-animated-emotes-overhead-popups-live-reaction-gui-wheel-selection-and-more/4404672
+Aeroooo UI | - | Replacement Studio UI editor that disables the default editor, 133 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/uieditor-completely-remade-ui-editor-disables-default-editor/1621666
+dat.GUI | - | Controller interface library for modifying variables and calling functions live, 129 likes, last reply 2023 | Check page | https://devforum.roblox.com/t/datgui-a-lightweight-graphical-user-interface-and-controller-library/817209
+Gamepass and Badge Icons Pack | - | Includes over 100 styled gamepass, badge, and bonus vector icons, 128 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/free-gamepass-badge-icons-pack-vectors-included-100-icons/4603719
+MaterialR | - | UI framework with built in elements for creating interface libraries, 128 likes, last reply 2020 | Check page | https://devforum.roblox.com/t/materialr-ui-framework/330396
+Cascade UI Animator | - | Timeline editor for creating reusable keyframe animations for Roblox UI, 127 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/233-cascade-ui-animator-a-keyframe-based-ui-animator-try-the-free-version/4186565
+Twinkle | - | UI animation module designed to remove boilerplate tween code, 126 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/twinkle-free-powerful-ui-animator-module/4512304
+DevChat | - | Studio plugin for real time messaging with other developers, 126 likes, last reply 2021 | Check page | https://devforum.roblox.com/t/devchat-communicate-using-roblox-studio/1398148
+VoiceChatSDK | - | Controls voice chat features including muting, unmuting, and volume, 122 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/voicechatsdk-mute-unmute-set-volume-more/1827641
+Purse | ryanlua | A CoreGui-decoupled fork of Roblox's default backpack, 23 stars | Apache-2.0 | https://github.com/ryanlua/purse
+Satchel | ryanlua | A modern alternative to Roblox's default backpack, 149 stars | MPL-2.0 | https://github.com/ryanlua/satchel
+TopbarPlus | 1ForeverHD | Construct dynamic and intuitive topbar icons. Enhance the appearance and behaviour of these, 260 stars | Check page | https://github.com/1ForeverHD/TopbarPlus
+Lydie | 7kayoh | Beautiful UI components for Fusion, 30 stars | Check page | https://github.com/7kayoh/Lydie
+OnyxUI | loneka | Quick, customizable components for Fusion, 60 stars | MIT | https://github.com/loneka/onyx-ui
+fluid | ffrostfall | A declarative UI framework for Roblox, 45 stars | MIT | https://github.com/ffrostfall/fluid
+Fusion | dphfox | Futuristic Luau for every universe, 837 stars | MIT | https://github.com/dphfox/Fusion
+React Luau | Roblox | A comprehensive, but not exhaustive, translation of ReactJS 17.x into Luau. This is a read-only, 611 stars | MIT | https://github.com/Roblox/react-luau
+Vide | centau | A reactive Luau library for creating UI, 377 stars | MIT | https://github.com/centau/vide
+GitHub repo | nidorx | A lightweight graphical user interface and controller library that allows you to easily, 18 stars | MIT | https://github.com/nidorx/roblox-dat-gui
+GitHub | ok-nick | A Luau library for managing UILayouts, 19 stars | Check page | https://github.com/ok-nick/LayoutUtil
+GitHub repo | arch4ic | easy to use gui elements for plugin widgets, 20 stars | Apache-2.0 | https://github.com/arch4ic/rblxguilib
+Iris | SirMallard | Iris is an Immediate-Mode GUI Library for Roblox for creating debug and visualisation UI, 376 stars | MIT | https://github.com/SirMallard/Iris
+steal-a-template | imafreakandyalldontknowit67 | Free Roblox asset packs for developers and their AI agents. Editable UI kits first. Models, VFX, 13 stars | MIT | https://github.com/imafreakandyalldontknowit67/steal-a-template
+Stud-UI-Clean-Roblox | TemporaryLooker22 | Stud UI Clean Roblox: Agent Skill + tested Luau kit to build Roblox UI in the chunky 3D stud, 133 stars | MIT | https://github.com/TemporaryLooker22/Stud-UI-Clean-Roblox
+Free Icon Pack | gvesster | Free on itch.io | Check page | https://gvesster.itch.io/free-icon-pack
+1,340 All-Purpose Minimal Game Icons | sungraphica | Free on itch.io | Check page | https://sungraphica.itch.io/minimal-game-icons-pack
+Free Icon Pack by zxgly | zxgly | Free on itch.io | Check page | https://zxgly.itch.io/icon-pack
+2D Roblox Food Icons Asset | filwarka | Free on itch.io | Check page | https://filwarka.itch.io/free-food-icon-pack
+Line Game Icons Ultimate collection | sungraphica | Free on itch.io | Check page | https://sungraphica.itch.io/line-game-icons-ultimate-collection
+FREE Cartoony Roblox UI Pack | zxgly | Free on itch.io | Check page | https://zxgly.itch.io/free-cartoony-roblox-ui-pack
+Events Icon Pack | gvesster | Free on itch.io | Check page | https://gvesster.itch.io/events-icon-pack
+Vector Icon Pack | thecolourfulsuit | Free on itch.io | Check page | https://thecolourfulsuit.itch.io/naro-free-icon-pack
+Eggs Icon Pack | gvesster | Free on itch.io | Check page | https://gvesster.itch.io/eggs-icon-pack
+2D Roblox Free Currency Icons | filwarka | Free on itch.io | Check page | https://filwarka.itch.io/2d-roblox-money-icons
+Naro Rank Vector Icons | thecolourfulsuit | Free on itch.io | Check page | https://thecolourfulsuit.itch.io/naro-rank-icons
+Free Fishing Game Icon Pack, 24 Fishing & UI Icons | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/fishing-icon-pack-24-free-game-ui-icons
+Pets Icon Pack | zxgly | Free on itch.io | Check page | https://zxgly.itch.io/pets-icon-pack
+2D Halloween Roblox Game Icons | filwarka | Free on itch.io | Check page | https://filwarka.itch.io/halloween-game-icons
+JaveArt, Fantasy Runic Icon Pack | vedasir | Free on itch.io | Check page | https://vedasir.itch.io/vector-runic-icon-pack-runes-compas-enchanted-for-fantasy-game
+Modern and minimal game UI kit + 260 Icons | sungraphica | Free on itch.io | Check page | https://sungraphica.itch.io/modern-and-minimal-game-ui-kit-260-icons
+Game asset UI pack + Icon collection | sungraphica | Free on itch.io | Check page | https://sungraphica.itch.io/game-asset-ui-pack-icon-collection
+RPG Character Portraits, 21 Free Faces (7 Characters x 3 Expressions) | mogameassets | Free on itch.io | Check page | https://mogameassets.itch.io/rpg-character-portraits-21-free-faces
+Aircraft & Aviation Game Icon Pack, 324 Icons + Grayscale | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/aviation-game-icon-pack-324-game-ui-icons-grayscale
+Generic Icon Pack | streeteenk | Free on itch.io | Check page | https://streeteenk.itch.io/generic-icon-pack
+Halloween Game Icon Pack, 117+ Spooky Icons | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/halloween-game-icons-pack-117-stylized-icons
+2D Roblox Winter Icon Pack | filwarka | Free on itch.io | Check page | https://filwarka.itch.io/winter-icon-pack
+2D UI Asset Roblox Pack (ICONS) | filwarka | Free on itch.io | Check page | https://filwarka.itch.io/ui-asset-roblox-pack
+Free Studded UI for Roblox Studio | rblx-essentials | Free on itch.io | Check page | https://rblx-essentials.itch.io/studded-ui
+2D Stud Roblox UI | filwarka | Free on itch.io | Check page | https://filwarka.itch.io/2d-stud-roblox-ui-ready-made-windows
+StudUI Lite: Free Stud-Style Roblox UI (HUD, Shop, Settings) | semajh | Free sample of a paid pack | Check page | https://semajh.itch.io/studui-lite
+Game UI & Item Icon Pack, 147 Stylized Icons | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/game-essentials-icon-pack-147-stylized-icons
+Skill and Status Icon Mega Lite | sendudev | Free sample of a paid pack | Check page | https://sendudev.itch.io/skill-icon-mega-lite
+Cartoon UI Icon Pack Vol. 1 (Update) | k7-42 | Free on itch.io | Check page | https://k7-42.itch.io/cartoon-ui-icon-pack-vol-1
+Roblox Gift Icons, 2D Game Asset Pack | filwarka | Free on itch.io | Check page | https://filwarka.itch.io/roblox-gift-icons-pack
+2D Roblox Resources Icons Asset | filwarka | Free on itch.io | Check page | https://filwarka.itch.io/2d-roblox-resources-icons-asset
+Gilded Fantasy UI Kit, LITE (free sample) | gildedforge | Free sample of a paid pack | Check page | https://gildedforge.itch.io/gilded-fantasy-ui-kit-lite-free-sample
+Cartoon UI Pack | developerplacebruno | Free on itch.io | Check page | https://developerplacebruno.itch.io/cartoon-ui-pack
+Free Simple Game UI Icon Pack, 20 Icons | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/game-essentials-simple-icon-pack-20-free-ui-icons
+2D Stud Roblox UI by filwarka | filwarka | Free on itch.io | Check page | https://filwarka.itch.io/2d-stud-roblox-uipanels-icons
+Loot Icon Mega Lite, 60 free cartoon item icons with rarity frames | sendudev | Free sample of a paid pack | Check page | https://sendudev.itch.io/loot-icon-mega-lite
+Free Simulator UI (Animated, SFX, UI FX) | beanystudios | Free on itch.io | Check page | https://beanystudios.itch.io/free-simulator-ui-animated-sfx-ui-fx
+Studs ICON PACK | supportal | Free on itch.io | Check page | https://supportal.itch.io/freestudsicons
+Christmas & Winter Game Icon Pack, 162 Icons | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/christmas-winter-game-icons-pack-162-stylized-icons
+Roblox Cartoony Ui Pack | ployh | Free on itch.io | Check page | https://ployh.itch.io/cartoony-ui-frames
+Cartoon Pet Simulator UI Kit, FREE LITE (45 Parts + Sample HUD) | craftshelf | Free sample of a paid pack | Check page | https://craftshelf.itch.io/cartoon-pet-sim-ui-kit-lite
+(100+ ICONS) Free Gamepass & Badge Icons Pack, Vectors included | classicdivines | Free on itch.io | Check page | https://classicdivines.itch.io/free-gamepass-pack
+Pet Simulator & Egg Icon Pack, 34 Free Pet & Egg Icons | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/pet-simulator-egg-icon-pack-34-free-pet-egg-icons
+120 ROBLOX SIMULATOR ICONS | stiexeno | Free on itch.io | Check page | https://stiexeno.itch.io/120-roblox-simulator-icons
+Anime TD UI Kit, FREE LITE (40 Parts + Hotbar) | craftshelf | Free sample of a paid pack | Check page | https://craftshelf.itch.io/anime-td-ui-kit-lite
+Free Mining Tycoon Game Icon Pack, 40 Icons | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/mining-icon-pack-40-free-game-ui-icons
+Free Game Currency, Coins & Gems Icon Pack, 23 Icons + Grayscale | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/free-game-currency-coins-gems-icon-pack-23-icons-grayscale
+50 Free Survival & Crafting Game Icons | mogameassets | Free on itch.io | Check page | https://mogameassets.itch.io/20-free-survival-crafting-game-icons
+Free Sci-Fi & Space Game Icon Pack, 45 Icons + Grayscale | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/free-sci-fi-space-game-icon-pack-45-icons-grayscale
+Free Space Exploration Game Icon Pack, 46 Icons + Grayscale | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/free-space-exploration-game-icon-pack-46-icons-grayscale
+Free Farming & Gardening Icon Pack, 48 Icons + Grayscale | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/gardening-game-icon-pack-48-free-game-ui-icons-grayscale
+Sports Essentials Icon Pack, 47 Free Sports, Fitness, Equipment & Game UI Icons | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/sports-essentials-icon-pack-47-free-sports-fitness-equipment-game-ui-icons
+Realistic Survival Map 2k x 2k + MiniMap | seembuilds | Free on itch.io | Check page | https://seembuilds.itch.io/realistic-survival-map-2k-x-2k-minimap
+FREE Kawaii 3D Icons & Robot Pet Sample Pack (3 Transparent PNGs) | 3dassetvault | Free sample of a paid pack | Check page | https://3dassetvault.itch.io/free-kawaii-3d-icons-robot-pet-sample-pack-3-transparent-pngs
+FREE Arcade & Obby 2D GUI Starter Pack (32 PNGs) | blockkit-ui | Free on itch.io | Check page | https://blockkit-ui.itch.io/arcade-obby-gui-starter-free
+Cartoon Game Icons Free Sampler | assetsfactory | Free sample of a paid pack | Check page | https://assetsfactory.itch.io/cartoon-game-icons-free-sampler
+Plum's Minimap | reelplum | Free on itch.io | Check page | https://reelplum.itch.io/plums-minimap
+Low Poly Icon Sampler, FREE 16 Game UI Icons | persik-67 | Free sample of a paid pack | Check page | https://persik-67.itch.io/low-poly-icon-sampler-free
+Free Candy & Sweets Game Icon Pack, 40 Icons + Grayscale | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/candy-world-icon-pack-40-free-game-ui-icons-grayscale
+Free Restaurant Tycoon & Food Game Icon Pack, 45 Icons + Grayscale | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/free-restaurant-tycoon-food-game-icon-pack-45-icons-grayscale
+Free Potion & Alchemy Game Icon Pack, 36 Icons + Grayscale | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/alchemy-icon-pack-36-free-game-ui-icons-grayscale
+Pastel Cute Icon Pack, 50 Free Kawaii, Cozy, Fashion & Game UI Icons | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/pastel-cute-icon-pack-50-free-kawaii-cozy-fashion-game-ui-icons
+Free Tools & Weapons Game Icon Pack, 46 Icons + Grayscale | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/free-tools-weapons-game-icon-pack-46-icons-grayscale
+Free Fantasy RPG & Forest Icon Pack, 24 Icons | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/forest-fantasy-icon-pack-24-free-game-ui-icons
+Faces Icon Pack | gvesster | Free on itch.io | Check page | https://gvesster.itch.io/faces-icon-pack
+Pixel RPG Icon Sampler (FREE), 32 Icons | persik-67 | Free sample of a paid pack | Check page | https://persik-67.itch.io/pixel-rpg-icon-sampler-free
+Candy Badges, 1800+ Gamepass, Reward & Achievement Icons | lmscenovastudio | Free on itch.io | Check page | https://lmscenovastudio.itch.io/candy-badges
+FREE Roblox Lucky Boxes, 2D Icon Pack | filwarka | Free on itch.io | Check page | https://filwarka.itch.io/luckyboxes
+WWII Field Kit Icon Pack, 46 Free Military, Equipment, Transport & Game UI Icons | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/wwii-field-kit-icon-pack-46-free-military-equipment-transport-game-ui-icons
+Free Arctic & Winter Survival Game Icon Pack, 35 Icons + Grayscale | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/free-arctic-winter-survival-game-icon-pack-35-icons-grayscale
+Simple Flat Game Interface Kit | sungraphica | Free on itch.io | Check page | https://sungraphica.itch.io/simple-flat-game-interface-kit
+Car Games Icon Pack, 50 Free Racing, Vehicle, Garage & UI Icons | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/car-games-icon-pack-50-free-racing-vehicle-garage-ui-icons
+Fruits & Vegetables Icon Pack, 50 Free Farming, Cooking & Food Icons | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/fruits-vegetables-icon-pack-50-free-farming-cooking-food-icons
+Simulator Icon Pack, FREE Sample (12 Vector Icons) | marcixlab | Free sample of a paid pack | Check page | https://marcixlab.itch.io/simulator-icons-free
+Free Medieval & Fantasy RPG Game Icon Pack, 46 Icons + Grayscale | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/free-medieval-fantasy-rpg-game-icon-pack-46-icons-grayscale
+Simulator UI Generator (FREE) | beanystudios | Free on itch.io | Check page | https://beanystudios.itch.io/simulator-ui-generator-free
+Free Ancient Greek & Mythology Game Icon Pack, 46 Icons + Grayscale | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/free-ancient-greek-mythology-game-icon-pack-46-icons-grayscale
+FREE Chest Icon Pack | pouletos | Free on itch.io | Check page | https://pouletos.itch.io/free-chest-icon-pack
+Pets & Eggs, Free Sample of the 401-Icon Pack | mogameassets | Free sample of a paid pack | Check page | https://mogameassets.itch.io/pets-eggs-free-sample
+Free Military & War Game Icon Pack, 36 Icons + Grayscale | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/war-game-icon-pack-36-free-game-ui-icons-grayscale
+Restaurant & Cooking, Free Sample of the 325-Icon Pack | mogameassets | Free sample of a paid pack | Check page | https://mogameassets.itch.io/restaurant-cooking-free-sample
+500+ Flat Food and Drink Icons (PNG 1024/256)- UI/Game Asset Pack | depepi | Free on itch.io | Check page | https://depepi.itch.io/soybeanz-food-icon-500-mega-pack
+HyperGloss Garden & Farming, 108 Game Icons | paid-dric | Free on itch.io | Check page | https://paid-dric.itch.io/hypergloss-garden-farming-108-game-icons
+Viking & Norse Fantasy Game Icon Pack, 45 Free Icons + Grayscale | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/viking-norse-fantasy-game-icon-pack-45-free-icons-grayscale
+Free Ancient Egypt & Egyptian Mythology Game Icon Pack, 46 Icons + Grayscale | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/free-ancient-egypt-egyptian-mythology-game-icon-pack-46-icons-grayscale
+Ice Age Survival Icon Pack, 44 Free Prehistoric, Animal, Crafting & UI Icons | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/ice-age-survival-icon-pack-44-free-prehistoric-animal-crafting-ui-icons
+Pet Egg Icons, 6 Rarity Tiers (Free, CC0) | spawnpop | Free on itch.io | Check page | https://spawnpop.itch.io/pet-egg-icons-rarity-tiers
+20 Free Simulator Game Icons | mogameassets | Free on itch.io | Check page | https://mogameassets.itch.io/20-free-simulator-game-icons
+Vector Books Icon Pack | vedasir | Free on itch.io | Check page | https://vedasir.itch.io/vector-books-icon-pack
+Free Zombie Apocalypse Survival Game Icon Pack, 36 Icons + Grayscale | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/zombie-apocalypse-icon-pack-36-free-game-ui-icons-grayscale
+Coral Reef Icon Pack, 40 Free Ocean, Marine Life, Aquarium & Game UI Icons | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/coral-reef-icon-pack-40-free-ocean-marine-life-aquarium-game-ui-icons
+Server Selection Ui .psd | spokedeveloper | Free on itch.io | Check page | https://spokedeveloper.itch.io/server-selection-ui-psd
+FREE Roblox Food Icons | filwarka | Free on itch.io | Check page | https://filwarka.itch.io/roblox-meals-2d-icon-pack
+Free Detective & Mystery Game Icon Pack, 20 Icons + Grayscale | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/detective-icon-pack-20-free-game-ui-icons-grayscale
+Coin Icons | moku-animations | Free on itch.io | Check page | https://moku-animations.itch.io/coin-icon-pack
+HyperGloss, Winter & Christmas Game Icons | paid-dric | Free on itch.io | Check page | https://paid-dric.itch.io/hypergloss-winter-christmas-game-icons
+100 ROBLOX FOOD ICONS | stiexeno | Free on itch.io | Check page | https://stiexeno.itch.io/100-roblox-food-icons
+Si-Fi Game UI Maker + Icon collection | sungraphica | Free on itch.io | Check page | https://sungraphica.itch.io/si-fi-game-ui-maker-and-icon-collection
+Free Basic UI Buttons Pack | eeeysh | Free on itch.io | Check page | https://eeeysh.itch.io/basic-ui-buttons-pack
+Shield Icons | moku-animations | Free on itch.io | Check page | https://moku-animations.itch.io/shield-icons
+(57+) Free Icon Asset Pack | glory-asset | Free on itch.io | Check page | https://glory-asset.itch.io/free-icon-asset-pack
+3D Game Icons Pack, 49 Icons | lothbroklabs | Free on itch.io | Check page | https://lothbroklabs.itch.io/3d-game-icons-pack-49-icons
+FREE Lucky Block Icon Pack | pouletos | Free on itch.io | Check page | https://pouletos.itch.io/free-lucky-block-icon-pack
+Ocharm's Button Pack | ocharm | Free on itch.io | Check page | https://ocharm.itch.io/ocharms-button-pack
+Gamepass Gui Roblox | mesha5345 | Free on itch.io | Check page | https://mesha5345.itch.io/gamepass-gui-roblox
+Mining Simulator Icons, FREE Sample | marcixlab | Free sample of a paid pack | Check page | https://marcixlab.itch.io/mining-simulator-icons-free
+Fishing Simulator Icons, FREE Sample | marcixlab | Free sample of a paid pack | Check page | https://marcixlab.itch.io/fishing-simulator-icons-free-sample
+Farm & Garden Icons, FREE Sample | marcixlab | Free sample of a paid pack | Check page | https://marcixlab.itch.io/farm-garden-icons-free-sample
+Free Ancient Rome & Roman Empire Game Icon Pack, 46 Icons + Grayscale | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/free-ancient-rome-roman-empire-game-icon-pack-46-icons-grayscale
+Starfall Salvage, 168 Sci-Fi Inventory Icons | fuzyassets | Free on itch.io | Check page | https://fuzyassets.itch.io/168-starfall-salvage-icons
+FREE Bundle Icon Pack | pouletos | Free on itch.io | Check page | https://pouletos.itch.io/free-bundle-icon-pack
+Hospital Simulator, 15 Free Medical Game Icons | mogameassets | Free on itch.io | Check page | https://mogameassets.itch.io/hospital-simulator-15-free-medical-icons
+Cloud Post, 15 Fantasy Post Office Icons | fuzyassets | Free on itch.io | Check page | https://fuzyassets.itch.io/cloud-post-15-fantasy-post-office-icons
+Fruit Icons | moku-animations | Free on itch.io | Check page | https://moku-animations.itch.io/fruit-icon-pack
+Technology and Machinery Icons | moku-animations | Free on itch.io | Check page | https://moku-animations.itch.io/technology-and-machinery-icons
+Winter Event Icons, FREE Sample (12 Vector Christmas Icons) | marcixlab | Free sample of a paid pack | Check page | https://marcixlab.itch.io/winter-event-icons-free-sample-12-vector-christmas-icons
+Pinecrest Trails, 100 Mountain Adventure Icons | fuzyassets | Free on itch.io | Check page | https://fuzyassets.itch.io/pinecrest-trails-100-mountain-adventure-icons
+Kenney UI Pack | - | Buttons, panels, sliders and more, import into Studio | CC0 | https://kenney.nl/assets/ui-pack
+0x72 DungeonUI | - | 16x16 pixel dungeon frames, bars and menu panels, import into Studio | CC0 | https://0x72.itch.io/dungeonui
+100 Glitch Icons | - | 100 painted fantasy icons and inventory items, import into Studio | CC0 | https://opengameart.org/content/100-glitch-icons
+13 Unique Cursors | - | Fantasy and stylized game mouse pointers, import into Studio | CC0 | https://opengameart.org/content/13-unique-cursors
+16x16 RPG Item Pack | - | 16x16 pixel weapons, potions and inventory items, import into Studio | CC0 | https://alexs-assets.itch.io/16x16-rpg-item-pack
+496 Pixel Art RPG Icons | - | 496 medieval fantasy weapons, armor, food and loot icons, import into Studio | CC0 | https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg
+Free Pixel Food (Henry Software) | - | 64 pixel art 16x16 food and drink icons, import into Studio | CC0 | https://henrysoftware.itch.io/pixel-food
+Free UI Asset Pack 1 | - | Clean panels, buttons and icons for game menus, import into Studio | CC0 | https://opengameart.org/content/free-ui-asset-pack-1
+Kenney Board Game Icons | - | Dice, cards, tokens and tabletop UI icons, import into Studio | CC0 | https://kenney.nl/assets/board-game-icons
+Kenney Cursor Pack | - | Vector mouse pointers, hands and crosshair cursors, import into Studio | CC0 | https://kenney.nl/assets/cursor-pack
+Kenney Fantasy UI Borders | - | Decorative frames and nine-slice borders for fantasy menus, import into Studio | CC0 | https://kenney.nl/assets/fantasy-ui-borders
+Kenney Game Icons | - | Vector icons for menus, settings and HUDs, import into Studio | CC0 | https://kenney.nl/assets/game-icons
+Kenney Input Prompts | - | Keyboard, mouse and console controller button icons, import into Studio | CC0 | https://kenney.nl/assets/input-prompts
+Kenney UI Pack: Sci-Fi | - | Clean sci-fi panels, bars and buttons, import into Studio | CC0 | https://kenney.nl/assets/ui-pack-sci-fi
+Pixel Mart | - | 32x32 pixel grocery, snack and shop item icons, import into Studio | CC0 | https://ghostpixxells.itch.io/pixel-mart
+RPG Game UI | - | Fantasy HUD panels, bars and inventory frames, import into Studio | CC0 | https://opengameart.org/content/rpg-game-ui
+Simple Pixel Cursors | - | Light and dark pixel mouse pointers in CUR and ANI formats, import into Studio | CC0 | https://gabl18.itch.io/simple-pixel-cursors
+Controller and Keyboard Prompts | - | Button prompts for Xbox, PlayStation, Switch, Steam Deck and keyboard, import into Studio | CC0 | https://thoseawesomeguys.com/prompts/

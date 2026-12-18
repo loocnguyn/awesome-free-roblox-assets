@@ -1,0 +1,37 @@
+# Awesome Free Roblox Assets
+
+> 2295 free assets for Roblox Studio. Links go to the original pages; no files are hosted here.
+
+Pick the category you need and read only that list. Each line is: name | by | details | license | page.
+
+## Lists
+
+- [Game systems and scripts](https://awesome-free-roblox-assets.vercel.app/llms/game-systems-and-scripts.txt): 238 assets
+- [UI kits and menus](https://awesome-free-roblox-assets.vercel.app/llms/ui-kits-and-menus.txt): 258 assets
+- [Code libraries](https://awesome-free-roblox-assets.vercel.app/llms/code-libraries.txt): 117 assets
+- [Studio plugins](https://awesome-free-roblox-assets.vercel.app/llms/studio-plugins.txt): 119 assets
+- [Developer tools](https://awesome-free-roblox-assets.vercel.app/llms/developer-tools.txt): 45 assets
+- [Characters, NPCs and pets](https://awesome-free-roblox-assets.vercel.app/llms/characters-npcs-and-pets.txt): 123 assets
+- [Animations](https://awesome-free-roblox-assets.vercel.app/llms/animations.txt): 72 assets
+- [Weapons and tools](https://awesome-free-roblox-assets.vercel.app/llms/weapons-and-tools.txt): 43 assets
+- [Vehicles](https://awesome-free-roblox-assets.vercel.app/llms/vehicles.txt): 84 assets
+- [Buildings and structures](https://awesome-free-roblox-assets.vercel.app/llms/buildings-and-structures.txt): 166 assets
+- [Furniture and interiors](https://awesome-free-roblox-assets.vercel.app/llms/furniture-and-interiors.txt): 109 assets
+- [Props and decoration](https://awesome-free-roblox-assets.vercel.app/llms/props-and-decoration.txt): 187 assets
+- [Nature and terrain](https://awesome-free-roblox-assets.vercel.app/llms/nature-and-terrain.txt): 174 assets
+- [Maps and scenes](https://awesome-free-roblox-assets.vercel.app/llms/maps-and-scenes.txt): 85 assets
+- [Sky, lighting and materials](https://awesome-free-roblox-assets.vercel.app/llms/sky-lighting-and-materials.txt): 139 assets
+- [Textures and decals](https://awesome-free-roblox-assets.vercel.app/llms/textures-and-decals.txt): 24 assets
+- [Effects and particles](https://awesome-free-roblox-assets.vercel.app/llms/effects-and-particles.txt): 120 assets
+- [Sound effects](https://awesome-free-roblox-assets.vercel.app/llms/sound-effects.txt): 102 assets
+- [Music](https://awesome-free-roblox-assets.vercel.app/llms/music.txt): 90 assets
+
+## Data
+
+- [assets.json](https://awesome-free-roblox-assets.vercel.app/assets.json): every asset with name, url, by, what, license, category, source, and for Creator Store items id, scripts, triangles, votes and up (percent)
+
+## Rules
+
+- A Creator Store asset id goes into Studio with the Toolbox, or in a script with InsertService or AssetService.
+- Prefer items with scripts = 0. Read every script before use: search for require(, getfenv, loadstring and HttpService.
+- License "Roblox" means for use in Roblox games. "Check page" means read the creator's page first.

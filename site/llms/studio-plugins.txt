@@ -1,0 +1,122 @@
+# Studio plugins
+name | by | details | license | page
+
+Building Tools by F3X (Plugin) | GigsD4X | 210 scripts, 96% of 10,000+ votes | Roblox | https://create.roblox.com/store/asset/144950355
+Archimedes (v3.1.9) | Scriptos | 139 scripts, 96% of 8,000+ votes | Roblox | https://create.roblox.com/store/asset/144938633
+Roblox Animation Editor | Roblox | 1 script, 90% of 7,000+ votes | Roblox | https://create.roblox.com/store/asset/144373835
+Part to Terrain | mkargus | 290 scripts, 94% of 5,000+ votes | Roblox | https://create.roblox.com/store/asset/261634767
+RigEdit Lite | Arch_Mage | 2 scripts, 90% of 4,000+ votes | Roblox | https://create.roblox.com/store/asset/1274343708
+Rig Editor | goro7 | 12 scripts, 86% of 4,000+ votes | Roblox | https://create.roblox.com/store/asset/2908380847
+Lighting Shading Plugin (Free) | Team MaikLP Studios | 2 scripts, 92% of 3,000+ votes | Roblox | https://create.roblox.com/store/asset/13964761992
+Stravant - ResizeAlign | stravant | 427 scripts, 97% of 2,000+ votes | Roblox | https://create.roblox.com/store/asset/165534573
+RBXMonkey - Blender Animations | CAUTlONED | 151 scripts, 93% of 2,000+ votes | Roblox | https://create.roblox.com/store/asset/16708835782
+Brushtool 2.1 | XAXA | 249 scripts, 92% of 2,000+ votes | Roblox | https://create.roblox.com/store/asset/2268520847
+Avatar Importer | Cytronyx | 2 scripts, 91% of 2,000+ votes | Roblox | https://create.roblox.com/store/asset/1921957669
+Selection To Camera | Dhammapada | 2 scripts, 95% of 1,000+ votes | Roblox | https://create.roblox.com/store/asset/15142310521
+Infinite Terrain | 5uphi | 23 scripts, 92% of 1,000+ votes | Roblox | https://create.roblox.com/store/asset/7229545707
+VFX Studio | XxOmqxXNerd | 417 scripts, 95% of 900+ votes | Roblox | https://create.roblox.com/store/asset/135581141962270
+Stravant - Model Reflect | stravant | 481 scripts, 94% of 900+ votes | Roblox | https://create.roblox.com/store/asset/217792838
+Camera Light | sleitnick | 3 scripts, 94% of 900+ votes | Roblox | https://create.roblox.com/store/asset/6274600541
+ParticleEmitter:Emit(n) V2 | Ozzypig | 11 scripts, 92% of 600+ votes | Roblox | https://create.roblox.com/store/asset/303835976
+Stravant - Quick Stairs | stravant | 642 scripts, 90% of 500+ votes | Roblox | https://create.roblox.com/store/asset/6917372104
+Emitter2D - Gui Particles | dogwarrior24 | 8 scripts, 90% of 500+ votes | Roblox | https://create.roblox.com/store/asset/9544897050
+qCmdUtl - Streamlined building | Quenty | 2 scripts, 91% of 400+ votes | Roblox | https://create.roblox.com/store/asset/142314093
+Color Adjust | Onogork | 1 script, 91% of 400+ votes | Roblox | https://create.roblox.com/store/asset/4519120204
+Rig Shift Import | Rig Shift | 6 scripts, 90% of 400+ votes | Roblox | https://create.roblox.com/store/asset/129944515085860
+CSG Curve Cutter | Defaultio | 1 script, 87% of 400+ votes | Roblox | https://create.roblox.com/store/asset/377278481
+IK Rig Plugin | gggqqr2 | 30 scripts, 97% of 300+ votes | Roblox | https://create.roblox.com/store/asset/71450312412201
+Stravant - MaterialFlip | stravant | 296 scripts, 90% of 300+ votes | Roblox | https://create.roblox.com/store/asset/166951203
+Atrazine's Terrain Plugin V2 | Atrazine | 1 script, 90% of 300+ votes | Roblox | https://create.roblox.com/store/asset/1083345917
+VFX Editor | VirtualButFake | 244 scripts, 92% of 200+ votes | Roblox | https://create.roblox.com/store/asset/18800449515
+Simple Bezier Road Creator | Ethanthegrand14 | 2 scripts, 86% of 200+ votes | Roblox | https://create.roblox.com/store/asset/12003902090
+UI Plus - Free and Advanced UI tools | Stux | 52 scripts, 96% of 100+ votes | Roblox | https://create.roblox.com/store/asset/136052543524332
+stravant - RoadHelper | stravant | 443 scripts, 95% of 100+ votes | Roblox | https://create.roblox.com/store/asset/133091417713746
+Animation Resizer | OKevinO | 5 scripts, 90% of 100+ votes | Roblox | https://create.roblox.com/store/asset/5004507447
+Local File Importer Plugin | XAXA | 150 scripts, 89% of 100+ votes | Roblox | https://create.roblox.com/store/asset/3469049880
+MeshToTerrain V2.0 | tyridge77 | 222 scripts, 85% of 100+ votes | Roblox | https://create.roblox.com/store/asset/13781503087
+Model Stretcher | sevenIIl | 8 scripts, 94% of 90+ votes | Roblox | https://create.roblox.com/store/asset/76714886469989
+DWeld - Weld Models and Tools | meguy1 | 1 script, 86% of 90+ votes | Roblox | https://create.roblox.com/store/asset/5019960405
+Welder | PlaceRebuilder | 1 script, 85% of 90+ votes | Roblox | https://create.roblox.com/store/asset/263025420
+Classic Colors (V2) | rubysvn06 | 1 script, 99% of 80+ votes | Roblox | https://create.roblox.com/store/asset/13631376015
+Key VFX | The_BreadStix | 1 script, 99% of 70+ votes | Roblox | https://create.roblox.com/store/asset/18661578568
+Stravant - Ropeater | stravant | 1 script, 90% of 70+ votes | Roblox | https://create.roblox.com/store/asset/4642088711
+Expanded Color Palette | hoontee | 1 script, 88% of 70+ votes | Roblox | https://create.roblox.com/store/asset/856308258
+Team Create Decals | ProgramSquid | 17 scripts, 92% of 50+ votes | Roblox | https://create.roblox.com/store/asset/16723050898
+Material Icons | qwreey_moe | 23 scripts, 91% of 50+ votes | Roblox | https://create.roblox.com/store/asset/6045494621
+Lucide Icon Picker | Klekhat | 52 scripts, 86% of 50+ votes | Roblox | https://create.roblox.com/store/asset/14745791355
+Part CFrame to Camera CFrame | SteadyOn | 1 script, 85% of 50+ votes | Roblox | https://create.roblox.com/store/asset/2066515291
+Selection to Camera | AccessQ | 2 scripts, 98% of 40+ votes | Roblox | https://create.roblox.com/store/asset/11494867435
+Optimizer - Lag Reducer (Read Desc) | RenanMSV | 1 script, 91% of 40+ votes | Roblox | https://create.roblox.com/store/asset/4589949413
+RigWrap - NPC Optimization & Clothing | oohypr | 6 scripts, 97% of 30+ votes | Roblox | https://create.roblox.com/store/asset/71774011419996
+(ALPHA) Tree Generator | aaxtatious | 5 scripts, 95% of 30+ votes | Roblox | https://create.roblox.com/store/asset/5482498131
+Decal Projector | Maximum_ADHD | 280 scripts, 94% of 30+ votes | Roblox | https://create.roblox.com/store/asset/136155880256310
+Photobooth | - | Studio plugin capturing workspace or UI images with background removal, 1,210 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/photobooth-plugin/3401720
+EventBlocks | - | Visual scripting plugin for Roblox Studio, 1,184 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/visual-scripting-plugin-eventblocks/1825579
+City Loader | - | Studio plugin loading real life building and city templates, 886 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/city-loader-plugin-templates-for-real-life-buildingscities-in-studio/696886
+Interface Tools | - | Studio plugin providing hundreds of icons, patterns, and gradients for UI, 877 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/plugin-interface-tools/404423
+TweenSequence Editor | - | Editor for creating TweenService animation sequences on instance properties, 748 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/tweensequence-editor/218976
+SimpleComplete | - | Command bar scripting utility plugin for Roblox Studio, 678 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/simplecomplete-all-scripting-plugins-in-1-more/3565169
+Infinite Terrain | - | Studio plugin for creating and editing endless terrain, 633 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/infinite-terrain-plugin/1405906
+Codify | - | Converts Roblox Instances into Luau, TypeScript, React, Fusion, and Vide code, 621 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/codify-convert-anything-to-luau-typescript-vide-fusion-react-rojo-and-more/473076
+Roundify | - | Roblox Studio plugin for rounding, 617 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/roundify-plugin/168608
+Power Selectors | - | Studio plugin for selecting parts with tools like Circle Select, 569 likes, last reply 2021 | Check page | https://devforum.roblox.com/t/plugin-power-selectors-selecting-parts-made-easy/1503783
+DataStore Editor Plugin | - | Studio plugin for editing Roblox DataStores, 551 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/an-alternative-cheap-datastore-editor-plugin-thousands-of-installs-available-on-github/894063
+Dialogue Maker | - | Studio plugin for creating and editing NPC dialogue, 540 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/dialogue-maker-plugin-beta/537321
+Studio Tweaks | - | Plugin adding visualizers, gizmos, and toggles for default Studio behavior, 507 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/studio-tweaks-disable-selection-box-disable-ui-editor-anchor-new-parts-show-selection-faces-and-more/735827
+RopeMaster | - | Studio plugin for creating and customizing ropes, 469 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/plugin-ropemaster-create-ropes-fast/321850
+DataDelve | - | Studio plugin providing a graphical interface for the DataStore API, 448 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/datadelve-%E2%80%94-easy-free-datastore-editor/3067950
+Jexplorer | - | Customizable Studio explorer plugin built with JECS, 410 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/jexplorer-the-first-production-ready-explorer-plugin-made-with-jecs/3788801
+Decal Surface Displacement | - | Studio plugin that projects decals onto complex surfaces, 408 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/decal-surface-displacement-plugin/1123313
+ThreeDText | - | Studio plugin generating MeshPart text in twelve multilingual fonts, 384 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/threedtext-2-plugin-create-text-with-meshparts/290144
+Collaborative Notes | - | Studio plugin syncing work notes across Team Create in real time, 381 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/collaborative-notes-plugin-not-a-chat/357518
+Brushtool | - | Studio plugin for cloning and placing models onto maps, 371 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/brushtool-20-plugin-clone-and-place-models-onto-your-map-with-ease/255053
+Archimedes | - | Building plugin for creating curved arcs in Roblox Studio, 360 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/introducing-archimedes-3-a-building-plugin/1610366
+Elttob Relight | - | Tool for light painting in Roblox projects, 341 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/elttob-relight-%E2%80%94-laser-fast-light-painting/2923482
+AutoVehicle | - | Studio plugin that automatically rigs cars and vehicles, 339 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/autovehicle-automatic-vehicle-rigging-plugin/825198
+Redupe | - | Studio plugin creating arrays of duplicate objects by dragging handles, 332 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/redupe-v10-studio-plugin-create-arrays-of-duplicates-by-dragging/4194569
+uiDesign | - | Studio plugin suite for developing Roblox user interfaces, 329 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/uidesign-plugins/401173
+Local File Importer | - | Loads image references from a computer directly into Roblox Studio, 318 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/plugin-local-file-importer-import-images-from-your-computer/310300
+Pipe Placer | - | Creates angle-snapping tubing with adjustable color, material, and size, 306 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/the-pipe-placer-plugin/572687
+Modern Rig Editor | - | Builds custom Humanoid characters for animating in Roblox Studio, 292 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/modern-rig-editor-plugin/260728
+Fork3X | - | Open-source modification of the F3X building tools model, 268 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/fork3x-a-solo-driven-and-open-source-f3x-btools-mod/3622698
+LightUp | - | Calculates surface light bounces to adjust scene illumination, 262 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/lightup-the-perfect-plugin-to-fix-your-lighting/1554790
+Resurface Converter | - | Applies classic stud surfaces to parts, models, meshes, and unions, 255 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/resurface-converter-apply-classic-studs-and-more-to-parts-meshes-and-unions/1226536
+Better BasePlate | - | Studio plugin for setting up an alternative baseplate, 240 likes, last reply 2020 | Check page | https://devforum.roblox.com/t/the-better-baseplate-plugin/144892
+UI Labs | - | Storybook plugin for previewing declarative Roact and Fusion interfaces, 238 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/ui-labs-modern-storybook-plugin-for-roblox/3109174
+Radial Building Tool | - | Opens hotkey menus with construction shortcuts in Roblox Studio, 234 likes, last reply 2021 | Check page | https://devforum.roblox.com/t/radial-building-tool-shortcuts-for-building/907688
+Modular VFX plugin | - | Plays visual effects with a runtime module and 10,000-asset library, 230 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/beziers-advanced-modular-vfx-plugin-10000-assets-add-ons/4180222
+QuickRoad | - | GeomTools plugin for building persistent roads in Roblox Studio, 229 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/new-geomtools-plugin-quickroad-is-finally-here/2024127
+Studio Clock | - | Displays the current time inside the Roblox editor, 226 likes, last reply 2023 | Check page | https://devforum.roblox.com/t/studio-clock-the-most-innovative-plugin-on-the-roblox-platform/2503264
+6to15 | - | Studio plugin that converts R6 animations into R15 format, 225 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/6to15-r6-to-r15-animation-converter-plugin/2662256
+Mesh Editor | - | Studio plugin for creating and modifying 3D geometry and terrain, 223 likes, last reply 2022 | Check page | https://devforum.roblox.com/t/mesh-editor-plugin/598950
+Volumetric lighting plugin | - | Experimental unmaintained Studio tool for volumetric light effects, 223 likes, last reply 2021 | Check page | https://devforum.roblox.com/t/volumetric-lighting-plugin-no-longer-updating/874449
+Realistic Clouds | - | Studio plugin for adding cloud effects, temporarily removed from sale, 220 likes, last reply 2021 | Check page | https://devforum.roblox.com/t/realistic-clouds-plugin-alpha-05/581755
+Elttob Reclass | - | Converts Roblox Studio instances between different class types, 212 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/elttob-reclass-%E2%80%94-flow-between-instance-types/3119767
+Documentation Reader | - | Studio plugin for viewing ModuleScript function references without opening scripts, 199 likes, last reply 2023 | Check page | https://devforum.roblox.com/t/documentation-reader-a-plugin-for-scripters/128825
+ROS Particle Editor | - | Studio plugin for adjusting particle emitter properties, 197 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/the-worlds-best-particle-editor-plugin-99-sure/1668424
+MoodBlox | - | Plays background audio tracks and local sound files in Studio, 191 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/moodblox-%E2%80%94-a-plugin-to-make-your-coding-sessions-cozy/2920040
+Dev Chat | - | Connects developers to cross-place messaging servers inside Roblox Studio, 176 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/new-dev-chat-plugin/1691718
+UI Previewer | - | Displays ScreenGui layouts from any folder inside Roblox Studio, 172 likes, last reply 2023 | Check page | https://devforum.roblox.com/t/ui-previewer-plugin/1709967
+UIBlox Plugin | - | Unofficial Studio tool providing over 1900 interface icons, 167 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/uiblox-plugin-1900-icons-in-one-place-free/1968827
+VFX Scripter Pro | - | Visualizes and scripts visual effects live without running the game, 166 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/vfx-scripter-pro-%E2%80%94-an-essential-plugin-for-vfx-scripters/2961973
+MeshCreator | - | Studio plugin for creating and modifying EditableMesh geometry, 163 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/meshcreator-edit-meshes-easily-with-free-plugin/2788604
+VFX Editor | - | Studio plugin combining visual effect authoring tools in one workspace, 162 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/vfx-editor-all-your-vfx-needs-in-one/3103467
+Scripting+ | - | Studio plugin providing configurable code autocomplete and editing tools, 149 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/scripting-the-best-all-in-one-scripting-plugin-its-free/4679477
+UI Editor Toggle | - | Turns the built-in Studio interface editor on or off, 146 likes, last reply 2018 | Check page | https://devforum.roblox.com/t/plugin-to-toggle-built-in-ui-editor-on-the-fly/180721
+OBJ Collision Generator | - | Creates usable collision meshes for MeshPart level geometry, 142 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/obj-collision-generator-plugin/304170
+Macro Manager | - | Stores and runs reusable command bar scripts from a widget, 140 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/studio-macro-widget-plugin/206099
+Texture Library | - | Studio plugin for copying and applying part textures, 136 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/texture-library-plugin/1180912
+Movie Lighting | - | Inserts premade lighting packages into Roblox places with one click, 135 likes, last reply 2023 | Check page | https://devforum.roblox.com/t/movie-lighting-plugin-professional-pre-made-lighting/1430274
+GraphEditor | - | Creates custom animation easing curves exported as ModuleScripts, 134 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/grapheditor-plugincreate-custom-easing-styles/2073831
+Performance Heatmap | - | Studio plugin for diagnosing and fixing game performance issues, 125 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/performance-heatmap-plugin-tool/3416936
+flipbook | flipbook-labs | Storybook plugin for Roblox UI, 131 stars | MIT | https://github.com/flipbook-labs/flipbook
+Roblox-Plugins | MaximumADHD | A collection of Roblox plugins I've developed!, 152 stars | MIT | https://github.com/MaximumADHD/Roblox-Plugins
+UI Labs | PepeElToro41 | UI Labs is a storybook plugin for Roblox, 209 stars | GPL-3.0 | https://github.com/PepeElToro41/ui-labs
+react-lua | jsdotlua | A comprehensive, but not exhaustive, translation of upstream ReactJS 17.x into Lua, 590 stars | MIT | https://github.com/jsdotlua/react-lua
+DataDelve | pinehappi | Graphical interface for Roblox's DataStore API, 53 stars | GPL-3.0 | https://github.com/pinehappi/DataDelve
+studio-wally | fewkz | Roblox plugin for installing and updating wally packages directly from studio, 25 stars | MIT | https://github.com/fewkz/studio-wally
+PartToTerrain | mkargus | Roblox plugin that allows parts to turn into terrain, 14 stars | GPL-3.0 | https://github.com/mkargus/PartToTerrain
+resurface-plugin | cxmeel | Convert surfaces to studs and more, 10 stars | Check page | https://github.com/cxmeel/resurface-plugin
+ClassConverterPlugin | Quenty | Convert between classes, loading from Anaminus's API dump. Inspired by Stravant's ClassChanger, 10 stars | Check page | https://github.com/Quenty/ClassConverterPlugin
+prism | studio-outlaw | Render Roblox Studio models into icons with Blender, right from a Studio plugin, 6 stars | MIT | https://github.com/studio-outlaw/prism
+plugin | DialogueMaker | An open-source plugin for showing RPG-like dialogue for your Roblox game, 16 stars | MPL-2.0 | https://github.com/DialogueMaker/plugin

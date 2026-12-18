@@ -1,0 +1,14 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Geist;src:url(../site/fonts/geist-latin-wght-normal.woff2);font-weight:100 900}
+html,body{margin:0;width:1280px;height:640px;overflow:hidden;background:#f4f4f2;font-family:Geist;color:#111}
+h1{position:absolute;left:64px;top:52px;margin:0;font-size:104px;line-height:.95;letter-spacing:-5px;font-weight:600}
+p{position:absolute;right:64px;top:64px;margin:0;font-size:25px;line-height:1.4;width:300px}
+.g{position:absolute;left:0;right:0;bottom:0;height:344px;display:grid;grid-template-columns:repeat(8,1fr);grid-template-rows:1fr 1fr;border-top:2px solid #111;background:#fff}
+.g div{border-right:1px solid #d8d8d4;border-bottom:1px solid #d8d8d4;background:center/82% no-repeat;background-size:contain;background-origin:content-box;padding:12px}
+.g .r{background-color:#d9261c}
+</style></head><body><h1>Free Roblox<br>assets</h1><p>2,200+ models, maps, scripts, UI and sounds for Roblox Studio</p><div class="g" id="g"></div>
+<script>
+// Thumbnails made by tools/thumbs.py. Open this page at 1280 x 640 and save it as site/og.png.
+const pics = ["thumbs/rbx-4893246329.webp", "thumbs/rbx-14215126016.webp", "thumbs/rbx-8959904556.webp", "thumbs/rbx-5192647128.webp", "thumbs/rbx-123781273.webp", "thumbs/rbx-3332821067.webp", "thumbs/rbx-15343255788.webp", "thumbs/rbx-18759347676.webp", "thumbs/rbx-4924285670.webp", "thumbs/rbx-6433721314.webp", "thumbs/rbx-1198271189.webp", "thumbs/rbx-14663058523.webp", "thumbs/rbx-200285525.webp", "thumbs/rbx-157006174.webp", "thumbs/rbx-6818350453.webp", "thumbs/rbx-123041248.webp"];
+g.innerHTML = pics.map((p, i) => `<div class="${i === 3 || i === 12 ? "r" : ""}" style="background-image:url(../site/${p})"></div>`).join("");
+</script></body></html>

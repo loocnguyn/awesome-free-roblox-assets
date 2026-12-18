@@ -1,0 +1,48 @@
+# Developer tools
+name | by | details | license | page
+
+Argon | - | Roblox development suite combining a CLI, VS Code extension, and plugin, 1,134 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/argon-full-featured-tool-for-roblox-development/2021776
+Grapejuice | - | Runs Roblox Studio and Roblox Player on Linux through Wine, 869 likes, last reply 2023 | Check page | https://devforum.roblox.com/t/grapejuice-easily-run-roblox-on-linux/262949
+Roblox LSP | - | Visual Studio Code extension providing Luau and Roblox language IntelliSense, 785 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/roblox-lsp-full-intellisense-for-roblox-and-luau/717745
+Azul | - | Synchronizes code both ways between Roblox Studio and local files, 426 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/azul-%E2%80%94-easy-powerful-studio-first-two-way-sync/4159808
+RBX Toolbox | - | Blender addon built to assist Roblox UGC modeling workflows, 312 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/rbx-toolbox-free-blender-addon/2170259
+Roblox Studio MCP | - | Server letting AI assistants read instance paths and properties, 279 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/v260-roblox-studio-mcp-speed-up-your-workflow-by-letting-ai-read-paths-and-properties/3707071
+OpenCloudTools | - | Desktop app for accessing Roblox Open Cloud DataStore and MessagingService, 277 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/opencloudtools-open-source-datastoremessagingservice-tools/1818516
+Roblox Explorer in VS Code | - | Views live Studio services, folders, and scripts without Rojo, 219 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/roblox-explorer-in-vs-code/4161237
+Vinegar | - | Configurable launcher for running Roblox on Linux systems, 186 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/vinegar-the-better-way-to-run-roblox-on-linux/2224394
+Roblox Studio Mod Manager | MaximumADHD | An open-source custom bootstrapper for Roblox Studio that allows you to override files, 403 stars | MIT | https://github.com/MaximumADHD/Roblox-Studio-Mod-Manager
+Vinegar | vinegarhq | Run Roblox Studio on Linux, 842 stars | GPL-3.0 | https://github.com/vinegarhq/vinegar
+Openblox | cameronpcampbell | An API wrapper for Roblox, written in Typescript. Fully typesafe, optional caching, use any, 42 stars | MIT | https://github.com/cameronpcampbell/openblox
+ro.py | ro-py | ro.py is a modern, asynchronous Python 3 wrapper for the Roblox API, 131 stars | MIT | https://github.com/ro-py/ro.py
+rbxcloud | Sleitnick | CLI and library for Roblox Open Cloud API, 144 stars | MIT | https://github.com/Sleitnick/rbxcloud
+darklua | seaofvoices | A command line tool that transforms Lua code, 259 stars | MIT | https://github.com/seaofvoices/darklua
+Lune | lune-org | A standalone Luau runtime, 1,020 stars | MPL-2.0 | https://github.com/lune-org/lune
+Lute | luau-lang | A standalone Luau runtime for general-purpose programming, 380 stars | MIT | https://github.com/luau-lang/lute
+roblox-ts | roblox-ts | A TypeScript-to-Luau Compiler for Roblox, 1,361 stars | MIT | https://github.com/roblox-ts/roblox-ts
+LuauDocs | kohltastrophe | Documentation generator for Luau, 9 stars | MIT | https://github.com/kohltastrophe/luaudocs
+Moonwave | evaera | Moonwave is a tool for generating documentation from comments in Lua source code, 253 stars | MPL-2.0 | https://github.com/evaera/moonwave
+Luau Language Server | JohnnyMorganz | Language Server Implementation for Luau, 592 stars | MIT | https://github.com/JohnnyMorganz/luau-lsp
+Roblox Luau Language Server | NightrainsRbx | Roblox Luau Language Server based on Lua by sumneko, 240 stars | MIT | https://github.com/NightrainsRbx/RobloxLsp
+selene | Kampfkarren | A blazing-fast modern Lua linter written in Rust, 863 stars | MPL-2.0 | https://github.com/Kampfkarren/selene
+StyLua | JohnnyMorganz | A Lua code formatter, 2,382 stars | MPL-2.0 | https://github.com/JohnnyMorganz/StyLua
+Mantle | blake-mealey | An infrastructure-as-code and deployment tool for Roblox, 119 stars | MIT | https://github.com/blake-mealey/mantle
+pesde | pesde-pkg | A package manager for the Luau programming language, supporting multiple runtimes including, 141 stars | MIT | https://github.com/pesde-pkg/pesde
+Wally | UpliftGames | Wally is a modern package manager for Roblox projects inspired by Cargo, 532 stars | MPL-2.0 | https://github.com/UpliftGames/wally
+Azul | Ransomwave | Finally, an easy to use two-way sync tool where Roblox Studio is the source of truth, 149 stars | GPL-3.0 | https://github.com/Ransomwave/azul
+Argon | argon-rbx | Argon - Full featured tool for Roblox development, 159 stars | Apache-2.0 | https://github.com/argon-rbx/argon
+Lync | Iron-Stag-Games | Lync is a file sync tool for Roblox, 38 stars | LGPL-2.1 | https://github.com/Iron-Stag-Games/Lync
+Rojo | rojo-rbx | Rojo enables Roblox developers to use professional-grade software engineering tools, 1,987 stars | MPL-2.0 | https://github.com/rojo-rbx/rojo
+Foreman | Roblox | Toolchain manager for Roblox projects, 271 stars | MIT | https://github.com/Roblox/foreman
+Rokit | rojo-rbx | Next-generation toolchain manager for Roblox projects, 554 stars | MIT | https://github.com/rojo-rbx/rokit
+GitHub repo | jlwitthuhn | Bobox, 60 stars | GPL-3.0 | https://github.com/jlwitthuhn/OpenCloudTools
+GitHub repo | Corecii | Changes black transparent pixels to match the nearest color for proper blending, 98 stars | Check page | https://github.com/Corecii/Transparent-Pixel-Fix
+creator-docs | Roblox | Open Source Creator Documentation, 958 stars | CC-BY-4.0 | https://github.com/Roblox/creator-docs
+rbxmk | Anaminus | A tool for processing Roblox files, 139 stars | MIT | https://github.com/Anaminus/rbxmk
+tarmac | Roblox | Command line tool to manage Roblox assets, 144 stars | MIT | https://github.com/Roblox/tarmac
+modelrender | OttoHatt | Batch rendering, downscaling, and upload of Roblox asset icons, 42 stars | GPL-3.0 | https://github.com/OttoHatt/modelrender
+tungsten | pwnwrkz | Another command line tool to handle Roblox assets similar to Tarmac and Asphalt, 19 stars | GPL-3.0 | https://github.com/pwnwrkz/tungsten
+roblox-brain | TabooHarmony | The Roblox Studio knowledge your coding agent is missing. Skill library for Roblox Studio game, 284 stars | MIT | https://github.com/TabooHarmony/roblox-brain
+roblox-skills | EL4CTEO | 23 Agent Skills that keep AI-written Roblox code current, secure and correct. Claude Code, 254 stars | MIT | https://github.com/EL4CTEO/roblox-skills
+robloxstudio-mcp | Chrrxs | MCP server for Roblox Studio runtime debugging, playtest control, screenshots/input, 440 stars | MIT | https://github.com/Chrrxs/robloxstudio-mcp
+roblox-dev-skill | MSayib | An agent skill that turns AI coding assistants into Roblox development experts: Luau, engine, 170 stars | MIT | https://github.com/MSayib/roblox-dev-skill
+jest-roblox | Roblox | Delightful testing for Luau, 57 stars | MIT | https://github.com/Roblox/jest-roblox

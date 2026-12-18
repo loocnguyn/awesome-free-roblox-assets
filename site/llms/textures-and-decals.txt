@@ -1,0 +1,27 @@
+# Textures and decals
+name | by | details | license | page
+
+Shop Icon | DANIELPRopq | 100% of 20+ votes | Roblox | https://create.roblox.com/store/asset/98363337879339
+White Gradient | Bluestolen | 100% of 10+ votes | Roblox | https://create.roblox.com/store/asset/277037195
+Grass Texture (OLD) | Syd1enS | 100% of 10+ votes | Roblox | https://create.roblox.com/store/asset/10754223193
+Grass Texture | Destrings | 91% of 10+ votes | Roblox | https://create.roblox.com/store/asset/36403586
+Shop Icon | Unreal Creation | 89% of 10+ votes | Roblox | https://create.roblox.com/store/asset/9405933234
+Classic Roblox part textures | - | Downloadable archive of pre-June 2021 Roblox material textures, 394 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/all-roblox-part-textures-pre-june-2021/219437
+Grunge textures and decals | - | Pack of 21 tiling textures and 8 decals, 239 likes, last reply 2021 | Check page | https://devforum.roblox.com/t/21-assorted-realistic-seamless-tiling-textures-8-decals/546930
+Dissolver | - | Module that dissolves MeshPart textures with emissive mask support, 159 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/experimental-meshpart-texture-dissolver-fixed/3176663
+PBR texture and MeshPart pack | - | Collection of physically based surface images and mesh assets, 137 likes, last reply 2023 | Check page | https://devforum.roblox.com/t/pbr-texture-pack-meshparts/1674097
+Gouache Lite: 30 Free Hand-Painted PBR Materials | sendudev | Free sample of a paid pack | Check page | https://sendudev.itch.io/gouache-lite
+Stud Textures | kingkade100 | Free on itch.io | Check page | https://kingkade100.itch.io/stud-textures
+Low Poly Starter Pack, FREE 22 Models + 6 Textures | persik-67 | Free on itch.io | Check page | https://persik-67.itch.io/low-poly-starter-pack-free
+Workshop Essentials Icon Pack, 46 Free Tools, Crafting, Materials & Game UI Icons | sownddddd | Free on itch.io | Check page | https://sownddddd.itch.io/workshop-essentials-icon-pack-46-free-tools-crafting-materials-game-ui-icons
+Poly Haven | - | HDRIs, PBR textures and models, import into Studio | CC0 | https://polyhaven.com
+ambientCG | - | PBR materials, HDRIs and decals, import into Studio | CC0 | https://ambientcg.com
+Tiny Texture Pack | - | Small seamless retro textures, import into Studio | CC0 | https://screamingbrainstudios.itch.io/tiny-texture-pack
+cgbookcase | - | PBR textures, import into Studio | CC0 | https://www.cgbookcase.com
+3DTextures.me | - | Seamless PBR materials, import into Studio | CC0 | https://3dtextures.me
+Crunch PSX Free | - | 10 tileable 64px and 128px PS1-style textures, import into Studio | CC0 | https://khurdbeen.itch.io/crunch-psx-free
+Kenney Prototype Textures | - | Over 75 grid textures for 3D level greyboxing and blockouts, import into Studio | CC0 | https://kenney.nl/assets/prototype-textures
+LazyTextures | - | Seamless PBR materials and environment textures, import into Studio | CC0 | https://lazytextures.com
+Planet Surface Skyboxes | - | 64 alien and planetary surface skyboxes in cubemap and panorama formats, import into Studio | CC0 | https://screamingbrainstudios.itch.io/planet-surface-skyboxes
+3DTexel | - | Handmade PBR materials, HDRIs, decals and models, import into Studio | CC0 | https://3dtexel.com/free-library/
+CC0 Materials | - | PBR textures up to 4K with OpenGL and DirectX normal maps, import into Studio | CC0 | https://cc0materials.com

@@ -1,0 +1,120 @@
+# Code libraries
+name | by | details | license | page
+
+ProfileService | - | DataStore module for saving player data in Roblox games, 3,635 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/save-your-player-data-with-profileservice-datastore-module/667805
+Raycast Hitbox | - | Melee combat hitbox library for Roblox games, 3,317 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/raycast-hitbox-401-for-all-your-melee-needs/374482
+FastCast | - | Module for building ranged weapons in combat games, 3,254 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/making-a-combat-game-with-ranged-weapons-fastcast-may-be-the-module-for-you/133474
+CanvasDraw | - | Graphics library for drawing pixels, lines, triangles, and editing image data, 1,547 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/canvasdraw-a-fast-and-powerful-graphics-library-draw-pixels-lines-triangles-readmodify-image-data-and-much-more/1624633
+SimplePath | - | Pathfinding module supporting humanoids and non humanoids, 900 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/simplepath-pathfinding-module/1196762
+Packet | - | Networking library that batches events and serializes transmitted data, 785 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/packet-networking-library/3573907
+VoxBreaker | - | Object oriented voxel destruction module with included documentation, 784 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/voxbreaker-an-oop-voxel-destruction-module/2935099
+BridgeNet | - | Networking library with utilities and TypeScript support, 777 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/bridgenet-insanely-optimized-easy-to-use-networking-library-full-of-utilities-now-with-roblox-ts-v199-beta/1909935
+Suphi's DataStore Module | - | Manages Roblox DataStores with built in session locking, 750 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/suphis-datastore-module/2425597
+ReplicaService | - | Networking system for replicating states in Roblox games, 748 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/replicate-your-states-with-replicaservice-networking-system/894736
+ClientCast | - | Client side hitbox system for melee combat, 718 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/v2-clientcast-a-client-based-hitbox-system/895217
+Chrono | - | Custom physics replication library replacing default 20hz replication, 712 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/chrono-drop-in-custom-physics-replication-library/3873294
+BloxyLibrary | - | Website catalog for browsing Roblox development assets and resources, 635 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/bloxylibrary-collection-of-high-quality-and-safe-development-resources/913536
+BridgeNet2 | - | Networking library that reduces RemoteEvent header data by 7 bytes, 617 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/bridgenet2-v100-a-blazing-fast-networking-library-for-roblox/2189165
+Replica | - | Module for server to client state replication, 576 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/replica-server-to-client-state-replication-module/3216980
+FastCast2 | - | Statically typed projectile simulation library supporting parallel scripting and extensions, 567 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/fastcast2-an-improved-version-of-fastcast-with-parallel-scripting-more-extensions-and-statically-typed-a-powerful-modern-projectile-library/4093890
+Tween+ | - | Tweening library with additional datatypes, customization, and interpolation, 497 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/v2-tween-advanced-performant-tweening/3599638
+ByteNet | - | Buffer serialization networking library with strict Luau and rbxts support, 482 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/bytenet-advanced-networking-library-w-buffer-serialization-strict-luau-absurd-optimization-and-rbxts-support-043/2733365
+Tween replication module | - | Plays server triggered tweens on clients instead of the server, 474 likes, last reply 2023 | Check page | https://devforum.roblox.com/t/tweenservice-v2/199815
+LZW text compressor | - | Compresses text using 127 supported characters to fit DataStore keys, 446 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/text-compression/163637
+VPF Replay Module | - | Creates replays inside a ViewportFrame in Roblox, 418 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/vpf-replay-module/523112
+Warp | - | Strictly typed networking library for Roblox games, 411 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/warp-very-fast-powerful-networking-library/2779813
+ShapecastHitbox | - | Melee hitbox detection module succeeding RaycastHitbox, 396 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/shapecasthitbox-for-all-your-melee-needs-v025/3624241
+Graph Module | - | Visualizes data results by drawing graphs in Roblox, 387 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/graph-module-easily-draw-graphs-of-your-data/828982
+Image Clipping Module | - | Creates masked images using ViewportFrames, MeshParts, and Decals, 365 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/image-clipping-module/293014
+spr | - | Library for creating physically based spring driven motion, 365 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/spring-driven-motion-spr/714728
+Signal+ | - | Luau signal library with generic types and documentation, 365 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/signal-super-fast-elegant-signals/3552231
+WCS | - | Framework providing abstractions for building combat systems, 356 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/25-wcs-a-combat-system-framework/2843521
+BetterReplication | - | Combat replication module with lag compensation support, 342 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/betterreplication-vastly-improve-your-combat-experience-by-fighting-lag/3260027
+HitboxClass | - | Object oriented hitbox module for fighting games and RPGs, 341 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/hitboxclass-v11b-a-powerful-oop-based-hitbox-module/2790395
+EasyNetwork | - | Shared network module that automatically creates RemoteFunctions and RemoteEvents, 333 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/easynetwork-creates-remote-functionsevents-for-you-so-you-dont-have-to/571258
+Jecs | - | Type safe Luau Entity Component System with entity relationships, 328 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/jecs-optimizing-declarative-scene-graphs-with-ecs/3263203
+FormatNumber | - | Module for formatting numbers for readable display, 325 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/311-formatnumber-a-module-for-formatting-numbers/527979
+TimeModule | - | Reverses time with adjustable playback speed in reverse, 311 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/timemodule-reverse-and-speed-upslow-down-time-with-ease/794554
+QuickNet | - | Networking library built as an alternative to RemoteEvents, 311 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/quicknet-v040-up-to-10x-faster-than-remoteevents-drop-in-networking-library/4624342
+Rotated Region3 Module | - | Performs rotated spatial region queries in Roblox, 290 likes, last reply 2021 | Check page | https://devforum.roblox.com/t/rotated-region-3-module/334068
+Physics Based Spring Module | - | Simulates one dimensional spring motion using a differential equation, 287 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/physics-based-spring-module-v20/1287742
+VoxelDestruct | - | Voxel destruction system with greedy meshing and hitboxes, 285 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/voxeldestruct-21-voxelated-destruction-physics-with-greedy-meshing-hitboxes-and-more/3044264
+OSGL | - | Graphics library built on EditableImage for Roblox, 284 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/osgl-editableimage-graphics-library/3066757
+Jolt | - | Type safe networking library with binary buffer serialization and frame batching, 282 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/jolt-a-high-performance-type-safe-and-developer-friendly-networking-library-for-roblox/4095212
+NetRay | - | Networking library for Roblox games, 279 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/netray-high-performance-roblox-networking-library/3592849
+Blink | - | Luau IDL compiler for buffer networking in Roblox, 270 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/blink-an-idl-compiler-written-in-luau-for-roblox-buffer-networking-0185/2959671
+SmoothScroll | - | Adds smooth scrolling behavior to Roblox ScrollingFrames, 259 likes, last reply 2020 | Check page | https://devforum.roblox.com/t/smoothscroll-module-superseded-by-roblox-update-421/313619
+BezierPath | - | Bezier spline module for tower defense and general paths, 259 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/bezierpath-an-easy-to-use-and-optimized-spline-path-module-for-td-games-and-general-paths/2742194
+Bhristt's Bezier Curve Module | - | Creates nth degree curves from Vector3s and BaseParts with tween support, 254 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/bhristts-bezier-curve-module-tween-support/1510751
+Yucon Framework | - | General purpose game framework focused on organization and security, 251 likes, last reply 2023 | Check page | https://devforum.roblox.com/t/yucon-framework-optimization-organization-and-high-level-security/630895
+Perlin Noise Module | - | Library generating 4D noise with octaves for terrain, 241 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/perlin-noise-library-module-4d-and-octaves/600192
+Sera | - | Schematized serialization library for primitive type dictionaries, 234 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/sera-low-level-schematized-serialization-library/3304206
+ByteNet Max | - | Typed buffer serialization networking library adding RemoteFunction support, 223 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/bytenet-max-upgraded-networking-library-w-buffer-serialisation-strict-luau-and-remotefunction-support-v021/3268469
+InventoryMaker | - | Container based inventory framework supporting PC and mobile, 221 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/inventorymaker-a-framework-to-help-you-create-your-own-inventory-system/3619173
+Ceive ImGizmo | - | Immediate and retained mode debug gizmo library, 220 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/ceive-imgizmo-a-debug-gizmo-library/2470790
+TweenService+ | - | Replicates server triggered tweens so clients play them locally, 213 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/tweenservice-plus-update-v11/716025
+Module3D | - | ViewportFrame based 3D display module for Roblox, 201 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/module3d-v61-viewportframe-implementation/207383
+CullingService | - | Client side culling and streaming module with five animation presets, 199 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/cullingservice-v2-custom-client-sided-cullingstreaming-module/1343667
+Misc Scripts and Modules | - | Collection of smaller utility projects for Roblox development, 196 likes, last reply 2021 | Check page | https://devforum.roblox.com/t/misc-scripts-modules-my-smaller-projects/383771
+Roblox Cryptography Library | - | Provides cryptographic functions for game security in Roblox, 193 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/fastest-cryptography-library-for-roblox/3680271
+LiveCharacter | - | Updates player avatars live in game without resetting, 190 likes, last reply 2021 | Check page | https://devforum.roblox.com/t/livecharacter-module-live-characteravatar-updates-while-in-game-no-more-resetting/980376
+Part Water Swimming Module | - | Enables voxel terrain style water swimming inside regular parts, 189 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/smooth-terrain-swimming-but-inside-of-partsv30/1766401
+ECS-Lua | - | Entity Component System engine for Roblox game development, 179 likes, last reply 2022 | Check page | https://devforum.roblox.com/t/ecs-lua-a-tiny-and-easy-to-use-ecs-entity-component-system-engine/841175
+Cross-Server Matchmaking Module | - | Matches players across live servers using MessagingService, 171 likes, last reply 2022 | Check page | https://devforum.roblox.com/t/cross-server-matchmaking-module/255142
+Red | - | Networking library for Roblox games, 171 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/red-a-simple-fast-and-powerful-networking-library/2302865
+Time Scale Framework | - | Speeds up or slows down time in Roblox games, 164 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/time-scale-framework/861231
+CameraModule API Override | - | Restores public access to the PlayerScripts camera API, 161 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/cameramodule-api-public-override/835428
+FractureGlass | - | Simulates glass breaking effects for Roblox games, 156 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/fractureglass-module-realistic-glass-breaking-in-roblox/2504118
+Global Framework | - | Plugin and library sharing global types and variables across scripts, 155 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/global-framework/3277887
+Scribe | - | Typed auto replicated player data library built on ProfileStore, 150 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/scribe-v290-persistent-typed-auto-replicated-player-data-built-on-profilestore/4738905
+MockDataStoreService | - | Emulates DataStores in Lua for offline testing and local development, 146 likes, last reply 2022 | Check page | https://devforum.roblox.com/t/mockdatastoreservice-seamless-local-development-testing-with-datastores/140654
+CRSplineModules | - | Generates curved splines passing directly through control points, 144 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/crsplinemodules-v200-smooth-curve-that-goes-through-control-points/1568205
+Parallel Scheduler | - | Schedules and manages parallel Lua execution in Roblox, 143 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/parallel-scheduler-parallel-lua-made-easy-and-performant/2535929
+Epoxyish | - | Provides a spring system for Roblox projects, 140 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/epoxyish-a-modern-spring-solution/2272633
+BufferModule | - | System for reducing physics input latency in Roblox, 130 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/buffermodule-a-system-built-to-help-combat-input-latency-on-roblox/954045
+BézierTweening | - | Library mimicking TweenService to move parts along bezier curves, 130 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/b%C3%A9ziertweening-simple-tweening-along-bezier-curves/1471655
+Model Tween | - | Tweens the position, orientation, and scale of Roblox models, 129 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/model-tween-positionorientation-and-scale/1582970
+Hitbox Service | - | Module for creating hitboxes without relying on Touched events, 129 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/hitbox-service-easily-create-accurate-hitboxes-using-minimal-scripting/1592978
+HTML to Roblox | - | Module utility for rendering HTML content inside Roblox, 129 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/html-to-roblox-html-module-rendering-utility/3761410
+Libraries+ | - | Module providing library extensions for Roblox scripts, 124 likes, last reply 2020 | Check page | https://devforum.roblox.com/t/libraries-a-library-extension-module/409035
+FragmentSmasher | - | Module for shattering windows and other objects in Roblox, 123 likes, last reply 2022 | Check page | https://devforum.roblox.com/t/fragmentsmasher-windowother-object-obliterator-module/627655
+Adonis | Epix-Incorporated | Roblox Server Administration System, 530 stars | MIT | https://github.com/Epix-Incorporated/Adonis
+Centurion | paradoxuum | A flexible and extensible command framework for Roblox, 63 stars | MIT | https://github.com/paradoxuum/centurion
+Cmdr | evaera | Extensible command console for Roblox developers, 565 stars | MIT | https://github.com/evaera/Cmdr
+Conch | alicesaidhi | Extensible developer console, 129 stars | MIT | https://github.com/alicesaidhi/conch
+HD Admin | nanoblox | Open source module, 87 stars | Check page | https://github.com/nanoblox/hd-admin
+Kohl's Admin | kohls-admin | Comprehensive experience management for Roblox Luau, 58 stars | MIT | https://github.com/kohls-admin/kohls-admin
+Nexus-Admin | TheNexusAvenger | Admin system for Roblox meant for normal players. Built on top of evaera/Cmdr, 33 stars | MIT | https://github.com/TheNexusAvenger/Nexus-Admin
+DataKeep | noahrepublic | The final data saving solution you need, 20 stars | MIT | https://github.com/noahrepublic/DataKeep
+DocumentService | anthony0br | Open source module, 57 stars | MIT | https://github.com/anthony0br/DocumentService
+Lapis | nezuo | A DataStore abstraction library for Roblox, 84 stars | MIT | https://github.com/nezuo/lapis
+Lyra | paradoxum-games | Advanced player data management with a simple API, 164 stars | MIT | https://github.com/paradoxum-games/lyra
+ProfileStore | MadStudioRoblox | Periodic DataStore saving solution with session locking, 385 stars | Apache-2.0 | https://github.com/MadStudioRoblox/ProfileStore
+ECR | centau | A sparse-set based ECS library for Luau, 62 stars | MIT | https://github.com/centau/ecr
+Jecs | Ukendio | A fast, portable Entity Component System for Luau, 491 stars | MIT | https://github.com/Ukendio/jecs
+Planck | YetAnotherClown | An Agnostic Scheduler for ECS, 57 stars | MIT | https://github.com/YetAnotherClown/planck
+Replecs | PepeElToro41 | Agnostic Replication Library for ECS, 67 stars | MIT | https://github.com/PepeElToro41/replecs
+Flamework | rbxts-flamework | Flamework is an extensible game framework. It requires typescript and offers many useful, 163 stars | MIT | https://github.com/rbxts-flamework/core
+Prvd 'M Wrong | rniraclefire | Intuitive and extendable Luau provider framework, 37 stars | MPL-2.0 | https://github.com/rniraclefire/prvdmwrong
+Blink | 1Axen | An IDL compiler written in Luau for ROBLOX buffer networking, 210 stars | MIT | https://github.com/1Axen/blink
+ByteNet | ffrostfall | An advanced, modern networking library for Luau/Roblox, 191 stars | MIT | https://github.com/ffrostfall/ByteNet
+RbxNet | roblox-aurora | Advanced multi-language networking framework for Roblox, 109 stars | MIT | https://github.com/roblox-aurora/rbx-net
+Zap | red-blox | A lightning fast networking solution for roblox, 194 stars | MIT | https://github.com/red-blox/zap
+ZonePlus | 1ForeverHD | Construct dynamic zones that utilise region checking, raycasting and the new BasePart.CanTouch, 103 stars | MIT | https://github.com/1ForeverHD/ZonePlus
+Janitor | howmanysmall | Janitor library, 158 stars | MIT | https://github.com/howmanysmall/Janitor
+Nevermore | Quenty | ModuleScript loader with reusable and easy unified server-client modules for faster game, 654 stars | MIT | https://github.com/Quenty/NevermoreEngine
+RbxUtil | Sleitnick | A collection of utility modules for Roblox, 486 stars | MIT | https://github.com/Sleitnick/RbxUtil
+t | osyrisrblx | A Runtime Typechecker for Roblox, 338 stars | MIT | https://github.com/osyrisrblx/t
+GitHub repo | MadStudioRoblox | Universal session-locked savable table API, 333 stars | Apache-2.0 | https://github.com/MadStudioRoblox/ProfileService
+GitHub repo | MadStudioRoblox | Roblox state replication system, 73 stars | Apache-2.0 | https://github.com/MadStudioRoblox/ReplicaService
+GitHub repo | zblox164 | Placement Service Official Repository, 21 stars | Apache-2.0 | https://github.com/zblox164/PlacementService
+t-util | loominatrx | table utility for Lua and Luau, 7 stars | MIT | https://github.com/loominatrx/t-util
+GitHub repo | TheNexusAvenger | Maps Roblox characters to the VR inputs of players, 91 stars | MIT | https://github.com/TheNexusAvenger/Nexus-VR-Character-Model
+Roblox Lua Promise | evaera | Promise implementation for Roblox, 363 stars | MIT | https://github.com/evaera/roblox-lua-promise
+Github repo | Sleitnick | Camera shake effects for Roblox games, 132 stars | MIT | https://github.com/Sleitnick/RbxCameraShaker
+Github Repo | MaximumADHD | A flexible character enhancement system for Roblox, 134 stars | MPL-2.0 | https://github.com/MaximumADHD/Character-Realism
+GitHub repo | Cosmental | Social Chat is an open sourced Roblox Chat engine created by @Cosmental, 11 stars | GPL-3.0 | https://github.com/Cosmental/Social-Chat-v1
+GitHub repo | imezx | A rapidly-fast & powerful networking library, 35 stars | MIT | https://github.com/imezx/Warp
+Nature2D | jaipack17 | A 2D physics engine for Roblox. Create versatile physics simulations and mechanics with GUIs!, 181 stars | MIT | https://github.com/jaipack17/Nature2D
+roact-rodux | Roblox | A connector between Roact and Rodux, similar to react-redux, 102 stars | Apache-2.0 | https://github.com/Roblox/roact-rodux
+rodux | Roblox | A state management library for Roblox Lua inspired by Redux, 339 stars | Apache-2.0 | https://github.com/Roblox/rodux

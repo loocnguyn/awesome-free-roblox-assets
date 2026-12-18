@@ -1,13 +1,17 @@
 # Awesome Free Roblox Assets
 
-A curated list of 2,300+ free assets for Roblox Studio: models, maps, vehicles, UI, scripts, animations, effects, sounds, music and plugins.
+[![Free Roblox assets: trees, cars, houses, characters and props](site/og.png)](https://awesome-free-roblox-assets.vercel.app)
+
+**[Browse with pictures, search and filters](https://awesome-free-roblox-assets.vercel.app)**
+
+A curated list of 2,200+ free assets for Roblox Studio: models, maps, vehicles, UI, scripts, animations, effects, sounds, music and plugins.
 
 This repo only links to the original pages. Creators keep their work, their page views and their votes.
 
 | Source | Entries | What it is |
 |---|---|---|
-| [Creator Store](https://create.roblox.com/store) | 1,272 | One click into Studio from the Toolbox |
-| [DevForum](https://devforum.roblox.com/c/resources/community-resources/71) | 547 | Modules, systems and plugins shared by developers |
+| [Creator Store](https://create.roblox.com/store) | 1,257 | One click into Studio from the Toolbox |
+| [DevForum](https://devforum.roblox.com/c/resources/community-resources/71) | 537 | Modules, systems and plugins shared by developers |
 | [itch.io](https://itch.io/game-assets/free/tag-roblox) | 288 | Free packs tagged Roblox |
 | [GitHub](https://github.com/topics/roblox) | 103 | Open source libraries and tools |
 | CC0 packs | 110 | Public domain packs you import into Studio |
@@ -28,6 +32,16 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 - To use only the looks, right click the model in Explorer and choose Disable Scripts.
 - Watch the triangle count. A heavy prop copied fifty times will hurt phones.
 
+## Use it with an AI agent
+
+Point your agent at [llms.txt](https://awesome-free-roblox-assets.vercel.app/llms.txt), or install the skill:
+
+```
+npx skills add loocnguyn/awesome-free-roblox-assets
+```
+
+Then ask, for example: "Find a low poly tree and a park bench with no scripts." The full data is in [assets.json](https://awesome-free-roblox-assets.vercel.app/assets.json).
+
 ## License key
 
 | Tag | Meaning |
@@ -39,23 +53,23 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 
 ## Contents
 
-- [Game systems and scripts](#game-systems-and-scripts) (243)
-- [UI kits and menus](#ui-kits-and-menus) (260)
+- [Game systems and scripts](#game-systems-and-scripts) (238)
+- [UI kits and menus](#ui-kits-and-menus) (258)
 - [Code libraries](#code-libraries) (117)
-- [Studio plugins](#studio-plugins) (120)
+- [Studio plugins](#studio-plugins) (119)
 - [Developer tools](#developer-tools) (45)
-- [Characters, NPCs and pets](#characters-npcs-and-pets) (126)
+- [Characters, NPCs and pets](#characters-npcs-and-pets) (123)
 - [Animations](#animations) (72)
 - [Weapons and tools](#weapons-and-tools) (43)
 - [Vehicles](#vehicles) (84)
 - [Buildings and structures](#buildings-and-structures) (166)
-- [Furniture and interiors](#furniture-and-interiors) (110)
+- [Furniture and interiors](#furniture-and-interiors) (109)
 - [Props and decoration](#props-and-decoration) (187)
 - [Nature and terrain](#nature-and-terrain) (174)
-- [Maps and scenes](#maps-and-scenes) (87)
-- [Sky, lighting and materials](#sky-lighting-and-materials) (149)
+- [Maps and scenes](#maps-and-scenes) (85)
+- [Sky, lighting and materials](#sky-lighting-and-materials) (139)
 - [Textures and decals](#textures-and-decals) (24)
-- [Effects and particles](#effects-and-particles) (121)
+- [Effects and particles](#effects-and-particles) (120)
 - [Sound effects](#sound-effects) (102)
 - [Music](#music) (90)
 
@@ -113,182 +127,177 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [AI Pathfinding ( NPC )](https://create.roblox.com/store/asset/13066765621) | NanoGames TM | 1 script, 92% of 30+ votes | Roblox |
 | [(BETA) DataStore2 Migration Tool](https://create.roblox.com/store/asset/82521207271039) | Roblox | 12 scripts, 91% of 30+ votes | Roblox |
 | [Weather System V.17](https://create.roblox.com/store/asset/9635923441) | minecraftpe20100000 | 15 scripts, 91% of 30+ votes | Roblox |
-| [Wall stick/Gravity Controller](https://devforum.roblox.com/t/wall-stickgravity-controller/432598) | - | This is now my third post regarding gravity controllers, 2,546 likes, last reply 2026 | Check page |
-| [ZonePlus v3.2.0](https://devforum.roblox.com/t/zoneplus-v320-construct-dynamic-zones-and-effectively-determine-players-and-parts-within-their-boundaries/1017701) | - | Construct dynamic zones and effectively determine players and parts within their boundarie, 2,183 likes, last reply 2026 | Check page |
-| [Realism](https://devforum.roblox.com/t/realism-%E2%80%94-make-your-games-feel-more-immersive/898642) | - | Make your games feel more immersive, 1,765 likes, last reply 2026 | Check page |
-| [Chickynoid, server authoritative character replacement](https://devforum.roblox.com/t/chickynoid-server-authoritative-character-replacement/1660558) | - | 1,575 likes, last reply 2026 | Check page |
-| [ProfileStore](https://devforum.roblox.com/t/profilestore-save-your-player-data-easy-datastore-module/3190543) | - | Save your player data easy, 1,549 likes, last reply 2026 | Check page |
-| [Cmdr](https://devforum.roblox.com/t/cmdr-a-fully-extensible-and-type-safe-command-console-for-roblox-developers/182815) | - | A fully extensible and type safe command console for Roblox Developers, 1,522 likes, last reply 2026 | Check page |
-| [BlockLua](https://devforum.roblox.com/t/blocklua-roblox-visual-scripting-like-scratch/2129958) | - | Roblox Visual Scripting like Scratch, 1,427 likes, last reply 2026 | Check page |
-| [Custom character controller](https://devforum.roblox.com/t/release-custom-character-controller/172696) | - | However, even though the control, 1,267 likes, last reply 2024 | Check page |
-| [Commander](https://devforum.roblox.com/t/commander-open-sourced-admin-panel/503290) | - | Open Sourced Admin Panel, 1,178 likes, last reply 2026 | Check page |
-| [Nature2D](https://devforum.roblox.com/t/nature2d-2d-physics-engine-for-ui-elements/1510935) | - | 2D Physics Engine for UI Elements, 1,046 likes, last reply 2026 | Check page |
-| [Soft Shutdown Script](https://devforum.roblox.com/t/soft-shutdown-script/47588) | - | 953 likes, last reply 2024 | Check page |
-| [PartCache, for all your quick part-creation needs](https://devforum.roblox.com/t/partcache-for-all-your-quick-part-creation-needs/246641) | - | 838 likes, last reply 2025 | Check page |
-| [SmartBone 2](https://devforum.roblox.com/t/smartbone-2-simulated-physics-and-collision-solution-for-bones/2728928) | - | Simulated Physics and Collision solution for Bones, 820 likes, last reply 2026 | Check page |
-| [Platformer character controller](https://devforum.roblox.com/t/release-platformer-character-controller/195215) | - | It works with both keyboards and controllers and could easily be extended to mobile with a little e, 731 likes, last reply 2025 | Check page |
-| [Pixelfix](https://devforum.roblox.com/t/pixelfix-remove-the-black-edges-on-scaled-images/201802) | - | Remove the black edges on scaled images, 718 likes, last reply 2026 | Check page |
-| [Form Embedder](https://devforum.roblox.com/t/form-embedder-an-impossibly-simple-way-to-add-a-google-form-to-your-experience/2183701) | - | An impossibly simple way to add a Google Form to your experience, 714 likes, last reply 2026 | Check page |
-| [RetroRaster](https://devforum.roblox.com/t/retroraster-the-real-time-raytracing-solution-for-pixelating-roblox/2954915) | - | The Real-time Raytracing Solution for Pixelating Roblox, 713 likes, last reply 2026 | Check page |
-| [Cutscenify](https://devforum.roblox.com/t/cutscenify-cutscene-editor-for-studio/518030) | - | Cutscene Editor for Studio, 703 likes, last reply 2022 | Check page |
-| [BehaviorTrees3 + BTrees Visual Editor v3.0](https://devforum.roblox.com/t/behaviortrees3-btrees-visual-editor-v30/836158) | - | If you don’t understand behavior trees, none of the rest of t, 664 likes, last reply 2025 | Check page |
-| [Open Source Advanced Inventory System](https://devforum.roblox.com/t/open-source-advanced-inventory-system/511932) | - | It comes with fully datastore saving everything you have equipped and in inventory aswell as a custom hotbar, 660 likes, last reply 2026 | Check page |
-| [Gifs in Roblox with only 1 image](https://devforum.roblox.com/t/gifs-in-roblox-with-only-1-image/315654) | - | 653 likes, last reply 2025 | Check page |
-| [Runtime Explorer(V4.3)](https://devforum.roblox.com/t/runtime-explorerv43-drag-drop-explorer-for-live-games/2693615) | - | Drag & Drop Explorer for Live Games, 626 likes, last reply 2026 | Check page |
-| ["Dual Render" Scope System](https://devforum.roblox.com/t/dual-render-scope-system/226389) | - | Disclaimer: THIS IS NOT SUITABLE FOR A PRODUCTION GAME ENVIRONMENT, 600 likes, last reply 2022 | Check page |
-| [A 3D Engine in Roblox](https://devforum.roblox.com/t/a-3d-engine-in-roblox/2457188) | - | This engine includes not only basic stuff like object file loading, texturing, and s, 593 likes, last reply 2025 | Check page |
-| [Exe](https://devforum.roblox.com/t/exe-the-apex-of-admin-panels/2434866) | - | The Apex of Admin Panels, 590 likes, last reply 2025 | Check page |
-| [Exe 4 & Exe 5](https://devforum.roblox.com/t/exe-4-exe-5-the-most-stunning-admin-panel-yet/2873667) | - | The Most Stunning Admin Panel Yet, 571 likes, last reply 2025 | Check page |
-| [sekiro grapple hook](https://devforum.roblox.com/t/open-source-sekiro-grapple-hook/438788) | - | 556 likes, last reply 2022 | Check page |
-| [SoftShutdown2](https://devforum.roblox.com/t/softshutdown2-%E2%80%94-shutdown-all-servers-with-peace-of-mind/1156844) | - | Shutdown all servers with peace of mind, 530 likes, last reply 2025 | Check page |
-| [Open Source Admin Panel](https://devforum.roblox.com/t/open-source-admin-panel/222355) | - | This panel wasn’t designed b, 509 likes, last reply 2024 | Check page |
-| [Advanced Modular Dynamic Culling System](https://devforum.roblox.com/t/advanced-modular-dynamic-culling-system/4322958) | - | A client-side, FPS-aware culling system for Roblox that dynamically hides objects to improve performance, 505 likes, last reply 2026 | Check page |
-| [Ugh Lily's Admin Panel (Open Source)](https://devforum.roblox.com/t/ughlilys-admin-panel-open-source-updated/227217) | - | Ugh_Lily’s Admin Panel The thing that took me way too weeks to make, 499 likes, last reply 2021 | Check page |
-| [ViewportFrame Camera System](https://devforum.roblox.com/t/viewportframe-camera-system/225714) | - | Note: The early versions are not optimized for usage in a full game, 491 likes, last reply 2025 | Check page |
-| [CutsceneService](https://devforum.roblox.com/t/cutsceneservice-smooth-cutscenes-using-b%C3%A9zier-curves/718571) | - | Smooth cutscenes using Bézier curves, 489 likes, last reply 2024 | Check page |
-| [EasyFirstPerson](https://devforum.roblox.com/t/easyfirstperson-drag-and-drop-first-person-view-models-updated-102026/1198782) | - | Drag-and-drop first person view models, 489 likes, last reply 2026 | Check page |
-| [Techy's Obby System](https://devforum.roblox.com/t/techys-obby-system-all-your-obby-needs-in-one-includes-stage-selector/785271) | - | All your obby needs in one, 481 likes, last reply 2023 | Check page |
-| [CameraService](https://devforum.roblox.com/t/cameraservice-a-new-camera-for-a-new-roblox/1988655) | - | A New Camera for a New Roblox, 454 likes, last reply 2026 | Check page |
-| [Kohl's Admin](https://devforum.roblox.com/t/kohls-admin-embrace-creativity-not-chaos/3163723) | - | Embrace creativity, not chaos, 453 likes, last reply 2026 | Check page |
-| [GridPack](https://devforum.roblox.com/t/gridpack-create-gridtetris-style-inventories/2891897) | - | Create Grid/Tetris Style Inventories, 441 likes, last reply 2026 | Check page |
-| [ViewportFrame Model Fitter](https://devforum.roblox.com/t/viewportframe-model-fitter/1345611) | - | 431 likes, last reply 2025 | Check page |
-| [ViewportFrame Handler](https://devforum.roblox.com/t/viewportframe-handler-custom-updating-objects-humanoids-in-vpfs/322443) | - | Custom updating objects & humanoids in VPFs, 415 likes, last reply 2025 | Check page |
-| [RoSound 2.2.1](https://devforum.roblox.com/t/rosound-221-audio-discovery-made-simple-15k-installs/1564911) | - | Audio discovery made simple, 403 likes, last reply 2026 | Check page |
-| [3D Sound System](https://devforum.roblox.com/t/3d-sound-system-realistic-frequency-dampening/287330) | - | Realistic frequency dampening, 401 likes, last reply 2026 | Check page |
-| [EventCode BETA](https://devforum.roblox.com/t/eventcode-beta-code-without-coding/1192490) | - | Code without coding, 393 likes, last reply 2022 | Check page |
-| [Chrythm's RPG Kit (Free)](https://devforum.roblox.com/t/chrythms-rpg-kit-free/436287) | - | My main reasons for making this kit are: provide new developers and people who don’t code a system t, 382 likes, last reply 2024 | Check page |
-| [Nexus Dynamics v2.0.5](https://devforum.roblox.com/t/nexus-dynamics-v205-sophisticated-admin-panel/3216734) | - | Sophisticated Admin Panel, 377 likes, last reply 2026 | Check page |
-| [Zip line system](https://devforum.roblox.com/t/release-zip-line-system/163591) | - | It allows characters to travel across maps quickly and in style, 374 likes, last reply 2025 | Check page |
-| [Evercyan's RPG Kit (V2)](https://devforum.roblox.com/t/evercyans-rpg-kit-v2/2253417) | - | 374 likes, last reply 2025 | Check page |
-| [Packet Profiler](https://devforum.roblox.com/t/packet-profiler-easily-measure-all-of-your-remotes/1890924) | - | easily measure all of your remotes, 368 likes, last reply 2026 | Check page |
-| [Exe 5](https://devforum.roblox.com/t/exe-5-most-stunning-admin-panel/3175336) | - | Most Stunning Admin Panel, 364 likes, last reply 2025 | Check page |
-| [Sword Smith](https://devforum.roblox.com/t/sword-smith-script-swords-in-just-minutes-free/1289285) | - | Script Swords in Just Minutes, 344 likes, last reply 2025 | Check page |
-| [Tux Physics Tails v3](https://devforum.roblox.com/t/tux-physics-tails-v3-%E2%80%94-realistic-tail-physics-for-roblox-characters/3648854) | - | Realistic Tail Physics for Roblox Characters, 340 likes, last reply 2026 | Check page |
-| [In Game Avatar Editor v2](https://devforum.roblox.com/t/in-game-avatar-editor-v2/1347497) | - | Avatar Editor v2 This is a revamp of my original avatar editor, 332 likes, last reply 2026 | Check page |
-| [Part fracturing system V3](https://devforum.roblox.com/t/part-fracturing-system-v3/690547) | - | As we all know, destruction is a nice thing, 324 likes, last reply 2025 | Check page |
-| [Facial Unification](https://devforum.roblox.com/t/facial-unification-convert-dynamic-heads-to-their-classic-format/4312162) | - | Convert dynamic heads to their classic format, 314 likes, last reply 2026 | Check page |
-| [Location Marker System](https://devforum.roblox.com/t/location-marker-system/1586885) | - | This system helps players find their way around the map, especially things off, 305 likes, last reply 2024 | Check page |
-| [2D Game Engine](https://devforum.roblox.com/t/2d-game-engine-upside-engine/2310896) | - | Upside Engine, 301 likes, last reply 2025 | Check page |
-| [QuickZone](https://devforum.roblox.com/t/quickzone-60-fps-with-1m-zones-ultra-fast-zoneplus-simplezone-alternative/4369336) | - | 60 FPS with 1M+ Zones: Ultra Fast ZonePlus / SimpleZone Alternative, 299 likes, last reply 2026 | Check page |
-| [Class++](https://devforum.roblox.com/t/class-classes-and-oop-made-easy-and-powerful-with-access-specifiers-function-overloading-and-more/3050526) | - | Classes and OOP made easy and powerful with Access Specifiers, function overloading and mo, 291 likes, last reply 2026 | Check page |
-| [Sneaky Cover System](https://devforum.roblox.com/t/sneaky-cover-system-opensourcedbug-fixedworking/1318122) | - | Made my sneaky cover system open-sourced, 287 likes, last reply 2024 | Check page |
-| [Shatterbox](https://devforum.roblox.com/t/shatterbox-client-server-voxel-destruction-simple-and-optimized-release-8/3674163) | - | Client-Server Voxel destruction, simple and optimized, 285 likes, last reply 2026 | Check page |
-| [Open-source In-Game Avatar Editor](https://devforum.roblox.com/t/open-source-in-game-avatar-editor/420314) | - | Here is a video demonstrating what it can do: Some things to point out: It is not R6 compatible, 279 likes, last reply 2023 | Check page |
-| [Fake Interiors / Interior mapping](https://devforum.roblox.com/t/fake-interiors-interior-mapping/2596962) | - | These interiors do not occupy physical space and can be used in bu, 274 likes, last reply 2025 | Check page |
-| [Tux Physics Tails (Version 2.1)](https://devforum.roblox.com/t/tux-physics-tails-version-21-%E2%80%94-by-r3dtuxedo/3348701) | - | by @R3dTuxedo, 271 likes, last reply 2025 | Check page |
-| [InfiniteMath](https://devforum.roblox.com/t/infinitemath-go-above-103081e308/2182434) | - | Go above 10^308/1e+308, 270 likes, last reply 2026 | Check page |
-| [Custom wait](https://devforum.roblox.com/t/custom-wait-the-best-solution-to-yielding/715274) | - | the best solution to yielding, 267 likes, last reply 2024 | Check page |
-| [RoadGenerator](https://devforum.roblox.com/t/roadgenerator-a-real-world-road-generator/496241) | - | A real-world road generator, 264 likes, last reply 2024 | Check page |
-| [AlarmClock](https://devforum.roblox.com/t/alarmclock-wake-up-sleeping-baseparts-and-prevent-sleep/1086083) | - | Wake up sleeping BaseParts and prevent Sleep, 264 likes, last reply 2026 | Check page |
-| [Roadblocks](https://devforum.roblox.com/t/roadblocks-documentary-video-series-about-creators/544294) | - | Documentary Video Series About Creators, 261 likes, last reply 2021 | Check page |
-| [Roblox 2D game engine](https://devforum.roblox.com/t/roblox-2d-game-engine-mega-update/1061712) | - | 259 likes, last reply 2023 | Check page |
-| [New Bunny Hoppy Movement Code](https://devforum.roblox.com/t/new-bunny-hoppy-movement-code/1220394) | - | 259 likes, last reply 2025 | Check page |
-| [Create Dynamic Crosshairs!](https://devforum.roblox.com/t/v15-create-dynamic-crosshairs-updated/1925891) | - | 259 likes, last reply 2026 | Check page |
-| [The Fastest Camera System You'll Probably See Written For Roblox](https://devforum.roblox.com/t/the-fastest-camera-system-youll-probably-see-written-for-roblox/1861121) | - | Fast-Camera-Systems Probably the most optimized and fastest Camera you’ll find written for the Roblox engine, 258 likes, last reply 2023 | Check page |
-| [PlayersListPlus v1](https://devforum.roblox.com/t/playerslistplus-v1-better-custom-players-list/2975158) | - | Better / Custom Players List, 255 likes, last reply 2026 | Check page |
-| [Dungeonify](https://devforum.roblox.com/t/dungeonify-large-templated-structure-generator-with-quotas-and-restrictions/601604) | - | Large templated structure generator with quotas and restrictions, 254 likes, last reply 2025 | Check page |
-| [FastFlow](https://devforum.roblox.com/t/fastflow-fast-flowfield-generation-for-performant-swarm-pathfinding/3280348) | - | Fast flowfield generation for performant swarm pathfinding, 248 likes, last reply 2026 | Check page |
-| [LayoutUtil](https://devforum.roblox.com/t/layoututil-automatically-sizes-a-scrollingframes-uigridlayoutuilistlayout/720840) | - | Automatically sizes a ScrollingFrame's UIGridLayout/UIListLayout, 247 likes, last reply 2025 | Check page |
-| [Control Hints](https://devforum.roblox.com/t/control-hints-show-your-ias-bindings-pc-xbox-playstation-mobile/3978604) | - | Show Your IAS Bindings, 245 likes, last reply 2026 | Check page |
-| [PlayerState](https://devforum.roblox.com/t/playerstate-profilestore-replica-without-the-headache/3766568) | - | ProfileStore + Replica, Without the Headache, 243 likes, last reply 2026 | Check page |
-| [CameraUtil](https://devforum.roblox.com/t/camerautil-your-new-tool-for-simple-camera-manipulation-open-sourced/1270130) | - | Your new tool for simple camera manipulation, 241 likes, last reply 2023 | Check page |
-| [Asset Loader](https://devforum.roblox.com/t/asset-loader-open-sourced/1163268) | - | The parts follow along the root of the model as it slowly locks onto its target orientation, 239 likes, last reply 2022 | Check page |
-| [SwiftCast](https://devforum.roblox.com/t/swiftcast-simple-fast-and-easy-projectiles/4477145) | - | Simple, fast and easy projectiles, 238 likes, last reply 2026 | Check page |
-| [Character Generator](https://devforum.roblox.com/t/character-generator-generate-random-characters/497358) | - | Generate random characters, 237 likes, last reply 2024 | Check page |
-| [Controller Cursor (OpenSource)](https://devforum.roblox.com/t/lua-ts-controller-cursor-opensource/535129) | - | Introducing, Controller Cursor, 234 likes, last reply 2023 | Check page |
-| [dark souls bonfire system](https://devforum.roblox.com/t/open-source-dark-souls-bonfire-system/445129) | - | you’ll respawn at the last bonfire you v, 233 likes, last reply 2022 | Check page |
-| [CLASSIC ROBLOX FACES ARCHIVE (free and always free)](https://devforum.roblox.com/t/classic-roblox-faces-archive-free-and-always-free/4312681) | - | 232 likes, last reply 2026 | Check page |
-| [Model Stretch / Widen V2](https://devforum.roblox.com/t/plugin-model-stretch-widen-v2/877689) | - | What it does: Ever wanted a plugin that could stretch your buildings, 228 likes, last reply 2024 | Check page |
-| [Video Player v1.1](https://devforum.roblox.com/t/archive-video-player-v11-play-your-own-video-inside-roblox-full-resolution-fps-and-audio/2423381) | - | Play your own Video inside Roblox! Full Resolution, FPS and Audio, 227 likes, last reply 2025 | Check page |
-| [Player List made w/ Fusion](https://devforum.roblox.com/t/player-list-made-w-fusion/1763780) | - | It’s designed to be alike Roblox’s player list system, so players won’t feel it’s being out bec, 225 likes, last reply 2023 | Check page |
-| [Easy 1D Color Picker](https://devforum.roblox.com/t/easy-1d-color-picker/637772) | - | With the introduction of the UIGradient object, we can now create efficient UI gradients, 224 likes, last reply 2024 | Check page |
-| [Spacey](https://devforum.roblox.com/t/spacey-a-new-soothing-dark-theme-for-roblox-studio/2232175) | - | A new, soothing dark theme for Roblox Studio, 223 likes, last reply 2025 | Check page |
-| [ObjectCache](https://devforum.roblox.com/t/objectcache-a-modern-blazing-fast-model-and-part-cache/3104112) | - | a modern, blazing-fast model and part cache, 221 likes, last reply 2026 | Check page |
-| [TurretController](https://devforum.roblox.com/t/turretcontroller-cframe-based-joint-instance-mover/940387) | - | CFrame based Joint Instance mover, 214 likes, last reply 2025 | Check page |
-| [Screen Sharing](https://devforum.roblox.com/t/screen-sharing/2612752) | - | 212 likes, last reply 2024 | Check page |
-| [Smooth Wall-Walking "Gravity Controller" from Club RAVEN](https://devforum.roblox.com/t/example-source-smooth-wall-walking-gravity-controller-from-club-raven/440229) | - | This character controller has been in use in Club RAVEN’s Anti-Gravity lounge si, 211 likes, last reply 2026 | Check page |
-| [NoobPath](https://devforum.roblox.com/t/noobpath-easy-pathfinding/3254514) | - | Easy Pathfinding, 210 likes, last reply 2026 | Check page |
-| [Simple Combat System (with blocking and stun)](https://devforum.roblox.com/t/open-source-simple-combat-system-with-blocking-and-stun/2484521) | - | 205 likes, last reply 2026 | Check page |
-| [Avalog](https://devforum.roblox.com/t/avalog-%E2%80%94-the-avatar-catalog/3513102) | - | The Avatar Catalog, 203 likes, last reply 2026 | Check page |
-| [Studs Calculator](https://devforum.roblox.com/t/broken-studs-calculator/188991) | - | Introducing Studs calculator, 200 likes, last reply 2021 | Check page |
-| [Magic Wand Selection Tool](https://devforum.roblox.com/t/v13-magic-wand-selection-tool/1660109) | - | 195 likes, last reply 2025 | Check page |
-| [Illusion's InputActionSystem](https://devforum.roblox.com/t/illusions-inputactionsystem-the-best-inputmanager-ever/4071242) | - | The Best InputManager Ever, 194 likes, last reply 2026 | Check page |
-| [PhysicsCharacterController](https://devforum.roblox.com/t/physicscharactercontroller-mover-constraints-based-character-controller/1945222) | - | Mover Constraints based character controller, 193 likes, last reply 2025 | Check page |
-| [PartPicker 2](https://devforum.roblox.com/t/partpicker-2-now-more-stable/283200) | - | Now more stable, 189 likes, last reply 2022 | Check page |
-| [Radius](https://devforum.roblox.com/t/radius-native-physically-based-and-performant-pathtracing-open-source/3547307) | - | Native, Physically Based, and Performant Pathtracing, 189 likes, last reply 2026 | Check page |
-| [Party Service (v2.1)](https://devforum.roblox.com/t/party-service-v21-create-a-party-system-more-easily/1816870) | - | create a party system more easily, 188 likes, last reply 2024 | Check page |
-| [Self Generating Obby](https://devforum.roblox.com/t/self-generating-obby/770424) | - | 187 likes, last reply 2024 | Check page |
-| [Use Python to interact with the Roblox API with ro.py](https://devforum.roblox.com/t/use-python-to-interact-with-the-roblox-api-with-ropy/1006465) | - | ro.py is an asynchronous, object-oriented wrapper for the Roblox web API, 186 likes, last reply 2023 | Check page |
-| [Click And Build](https://devforum.roblox.com/t/click-and-build-easily-create-walls-paths-and-more/3633000) | - | Easily create walls, paths and more, 186 likes, last reply 2026 | Check page |
-| [DynamicHeads -) ClassicHeads Converter V0.2](https://devforum.roblox.com/t/dynamicheads-classicheads-converter-v02/4307490) | - | DynamicHeads → ClassicHeads Converter V0.2, 185 likes, last reply 2026 | Check page |
-| [Dynamic Octree System](https://devforum.roblox.com/t/dynamic-octree-system/2177042) | - | According to Quenty, Octrees work best for static objects (objects that, 180 likes, last reply 2026 | Check page |
-| [Mesh Lab](https://devforum.roblox.com/t/mesh-lab-collision-editing-utility/3952220) | - | Collision Editing Utility, 180 likes, last reply 2026 | Check page |
-| [Verde](https://devforum.roblox.com/t/verde-a-11-roblox-studio-explorer-properties-window-in-vs-code/4239278) | - | a 1:1 Roblox Studio Explorer + Properties Window in VS Code, 180 likes, last reply 2026 | Check page |
-| [Repr](https://devforum.roblox.com/t/repr-%E2%80%93-function-for-printing-tables/276575) | - | function for printing tables, 179 likes, last reply 2022 | Check page |
-| [Open Sourced Inventory System](https://devforum.roblox.com/t/open-sourced-inventory-system/911931) | - | Contents: Savable Drop/Pick up system St, 175 likes, last reply 2024 | Check page |
-| [Custom center-locked mouse camera control toggle](https://devforum.roblox.com/t/custom-center-locked-mouse-camera-control-toggle/205323) | - | 174 likes, last reply 2026 | Check page |
-| [PlayerPing](https://devforum.roblox.com/t/playerping-get-client-ping-times-on-the-server/813039) | - | Get client ping times on the Server, 174 likes, last reply 2023 | Check page |
-| [Studio Essentials](https://devforum.roblox.com/t/plugin-studio-essentials/450560) | - | 170 likes, last reply 2026 | Check page |
-| [RoBeats (Rhythm Game) Custom Server Template](https://devforum.roblox.com/t/open-source-robeats-rhythm-game-custom-server-template/824563) | - | Are you a fan of rhythm games and want to make your own on Roblox, 169 likes, last reply 2022 | Check page |
-| [Audio Visualizer Bars](https://devforum.roblox.com/t/audio-visualizer-bars/1032002) | - | 169 likes, last reply 2023 | Check page |
-| [Sync Footstep Noise to WalkSpeed](https://devforum.roblox.com/t/sync-footstep-noise-to-walkspeed/1452034) | - | This works for the custom, 169 likes, last reply 2023 | Check page |
-| [Realistic Glass](https://devforum.roblox.com/t/realistic-glass/1008548) | - | 168 likes, last reply 2024 | Check page |
-| [MovementHandler (Crouch, Sprint, Slide, Prone)](https://devforum.roblox.com/t/movementhandler-crouch-sprint-slide-prone/1539379) | - | Making things like Crouch, Sprint, Slide, Prone can be easy but kind of boring at the same time(, 168 likes, last reply 2023 | Check page |
-| [Dynamic Head ←→ Classic Face](https://devforum.roblox.com/t/dynamic-head-%E2%86%90%E2%86%92-classic-face-automatic-conversion-ugc-support-early-testing/4314228) | - | Automatic Conversion + UGC Support, 166 likes, last reply 2026 | Check page |
-| [Rongo](https://devforum.roblox.com/t/%F0%9F%8E%89-210-rongo-mongodb-api-wrapper-for-roblox-with-self-hosting-support/1755615) | - | MongoDB API Wrapper for Roblox, 166 likes, last reply 2026 | Check page |
-| [GFlow UIGradient editor](https://devforum.roblox.com/t/free-gflow-uigradient-editor/409806) | - | 165 likes, last reply 2023 | Check page |
-| [Nano](https://devforum.roblox.com/t/nano-the-non-intrusive-admin-panel/1734987) | - | The Non-intrusive Admin Panel, 164 likes, last reply 2023 | Check page |
-| [Snap](https://devforum.roblox.com/t/snap-an-advanced-grid-placement-class-v12/2730963) | - | An advanced grid placement class v1.2, 162 likes, last reply 2024 | Check page |
-| [RoCurve](https://devforum.roblox.com/t/rocurve-create-smooth-part-curves/1243133) | - | Create Smooth Part Curves, 159 likes, last reply 2023 | Check page |
-| [R6 VR version 3 (but not really)](https://devforum.roblox.com/t/r6-vr-version-3-but-not-really/1703397) | - | This was made specifically for me and my uses, 159 likes, last reply 2026 | Check page |
-| [SFS](https://devforum.roblox.com/t/sfs-cafe-restaurant-order-system/1221163) | - | Cafe & Restaurant Order System, 157 likes, last reply 2024 | Check page |
-| [Custom Walking Sounds](https://devforum.roblox.com/t/custom-walking-sounds-release/2289270) | - | It replicates the sounds to other clients as of this version, 155 likes, last reply 2025 | Check page |
-| [Sensei's Gun Kit](https://devforum.roblox.com/t/senseis-gun-kit/1714719) | - | 154 likes, last reply 2025 | Check page |
-| [Lyxo](https://devforum.roblox.com/t/lyxo-the-modern-loading-screen/2413937) | - | The Modern Loading Screen, 154 likes, last reply 2025 | Check page |
-| [Bolt](https://devforum.roblox.com/t/bolt-broad-narrow-phase-collision/4639233) | - | Broad & Narrow Phase Collision, 152 likes, last reply 2026 | Check page |
-| [Service Autocomplete (code completions)](https://devforum.roblox.com/t/service-autocomplete-code-completions/2034346) | - | 151 likes, last reply 2026 | Check page |
-| [Scriptbench v3.1.0](https://devforum.roblox.com/t/scriptbench-v310-free-open-source-heavy-duty-graphing-benchmarker/3815286) | - | Free & Open-source heavy duty graphing benchmarker, 151 likes, last reply 2026 | Check page |
-| [SimpleCast](https://devforum.roblox.com/t/simplecast-an-alternative-to-fastcast/2271321) | - | An Alternative to FastCast, 150 likes, last reply 2025 | Check page |
-| [Open-Source R15/R6 Character Momentum/Leaning](https://devforum.roblox.com/t/updated-open-source-r15r6-character-momentumleaning/943544) | - | 148 likes, last reply 2023 | Check page |
-| [Administer // Modern & Modular free admin system](https://devforum.roblox.com/t/administer-modern-modular-free-admin-system-12/3179989) | - | 148 likes, last reply 2025 | Check page |
-| [Server Log History (Released)](https://devforum.roblox.com/t/server-log-history-released/29006) | - | 146 likes, last reply 2022 | Check page |
-| [nickibreeki's FPS Template Overhauled](https://devforum.roblox.com/t/update-3-nickibreekis-fps-template-overhauled/3037501) | - | 145 likes, last reply 2026 | Check page |
-| [Third Person Camera Script](https://devforum.roblox.com/t/third-person-camera-script/137185) | - | 144 likes, last reply 2021 | Check page |
-| [Explorer+](https://devforum.roblox.com/t/explorer-a-unity-like-explorer/1621949) | - | A Unity-like Explorer, 144 likes, last reply 2022 | Check page |
-| [Advanced shirt template](https://devforum.roblox.com/t/advanced-shirt-template/2713835) | - | 142 likes, last reply 2026 | Check page |
-| [AutoShade](https://devforum.roblox.com/t/autoshade-make-your-models-standout/1004021) | - | Make your models standout, 139 likes, last reply 2022 | Check page |
-| [RobloxStateMachine](https://devforum.roblox.com/t/robloxstatemachine-a-simple-state-machine-implementation/2333194) | - | A Simple State Machine implementation, 138 likes, last reply 2026 | Check page |
-| [DebrisGobbler](https://devforum.roblox.com/t/debrisgobbler-a-much-more-performant-alternative-to-debrisservice/2184366) | - | a much more performant alternative to DebrisService, 138 likes, last reply 2026 | Check page |
-| [Picular](https://devforum.roblox.com/t/picular-back-soon/914148) | - | Back Soon, 138 likes, last reply 2021 | Check page |
-| [MathAddons+](https://devforum.roblox.com/t/mathaddons-useful-functions-all-in-one-place/1836343) | - | : Useful functions all in one place, 138 likes, last reply 2026 | Check page |
-| [OTS Gun System](https://devforum.roblox.com/t/open-source-ots-gun-system-no-longer-updated/1576415) | - | Features: Aiming Safety (G) Fully customizable Different sounds and partic, 136 likes, last reply 2024 | Check page |
-| [Shift To Sprint Script](https://devforum.roblox.com/t/shift-to-sprint-script/560662) | - | 135 likes, last reply 2023 | Check page |
-| [RbxShader](https://devforum.roblox.com/t/rbxshader-a-robust-shader-engine-for-everyone/2965460) | - | A robust shader engine, for everyone, 134 likes, last reply 2026 | Check page |
-| [Clothing Mannequin](https://devforum.roblox.com/t/clothing-mannequin-buy-try-on/1370928) | - | 134 likes, last reply 2022 | Check page |
-| [Area Music Player Script](https://devforum.roblox.com/t/area-music-player-script-open-source/656954) | - | Showcase Behold~ my Area Music Player Script in action, 133 likes, last reply 2021 | Check page |
-| [Interactive Midi](https://devforum.roblox.com/t/interactive-midi-midi-parser-player/2892805) | - | Midi Parser & Player, 133 likes, last reply 2025 | Check page |
-| [Lock-On Combat in 3D](https://devforum.roblox.com/t/open-source-lock-on-combat-in-3d/1458506) | - | 132 likes, last reply 2025 | Check page |
-| [String Compression (zlib/deflate)](https://devforum.roblox.com/t/string-compression-zlibdeflate/755687) | - | 132 likes, last reply 2026 | Check page |
-| [LootPlan](https://devforum.roblox.com/t/lootplan-random-loot-generation-made-easy/463702) | - | Random loot generation made easy, 131 likes, last reply 2023 | Check page |
-| [Quick Stairs](https://devforum.roblox.com/t/quick-stairs-quickly-create-stairs/1276810) | - | Quickly Create Stairs, 131 likes, last reply 2023 | Check page |
-| [Projectile+](https://devforum.roblox.com/t/projectile-an-all-in-one-projectile-system-10/3932599) | - | An all-in-one projectile system, 131 likes, last reply 2026 | Check page |
-| [Code Templates](https://devforum.roblox.com/t/code-templates-easily-apply-templates-to-your-scripts/1076922) | - | Easily Apply Templates to Your Scripts, 131 likes, last reply 2024 | Check page |
-| [Open Source Fully Documented Nametag and Rank System](https://devforum.roblox.com/t/open-source-fully-documented-nametag-and-rank-system/355445) | - | This version is much more performant and customizable but does require some knowledge of module scripts, 131 likes, last reply 2021 | Check page |
-| [vLua](https://devforum.roblox.com/t/vlua-loadstring-reimplemented-in-lua/2495756) | - | Loadstring reimplemented in Lua, 130 likes, last reply 2026 | Check page |
-| [Cutout Wall with a Part](https://devforum.roblox.com/t/cutout-wall-with-a-part/1589246) | - | 129 likes, last reply 2026 | Check page |
-| [RoRift](https://devforum.roblox.com/t/v2-rorift-create-a-fortnite-like-rift-in-an-instant/2305415) | - | Create a Fortnite-like rift in an instant, 129 likes, last reply 2025 | Check page |
-| [Cutscene Creator](https://devforum.roblox.com/t/cutscene-creator/511909) | - | 127 likes, last reply 2020 | Check page |
-| [Predict projectile ballistics, including gravity and motion](https://devforum.roblox.com/t/predict-projectile-ballistics-including-gravity-and-motion/1842434) | - | 125 likes, last reply 2026 | Check page |
-| [BearCode](https://devforum.roblox.com/t/bearcode-dynamic-twitter-codes/872120) | - | Dynamic Twitter codes, 125 likes, last reply 2022 | Check page |
-| [Asset Browser](https://devforum.roblox.com/t/asset-browser-quick-easy-asset-management/1452296) | - | Quick & Easy Asset Management, 125 likes, last reply 2023 | Check page |
-| [Simple closed captions system](https://devforum.roblox.com/t/simple-closed-captions-system/2882829) | - | This is my first community resource, a simple closed captions system, 125 likes, last reply 2024 | Check page |
-| [Make your workflow easier with Math++](https://devforum.roblox.com/t/make-your-workflow-easier-with-math/1025960) | - | Introduction Lua has a default math library, simply the class “math”, 124 likes, last reply 2022 | Check page |
-| [BasicState](https://devforum.roblox.com/t/basicstate-simple-state-management/571355) | - | Simple State Management, 124 likes, last reply 2025 | Check page |
-| [Vex 2.0](https://devforum.roblox.com/t/vex-20-remastered-for-your-voxel-destruction-needs/1619456) | - | Remastered for your Voxel Destruction needs, 124 likes, last reply 2026 | Check page |
-| [Part Pooling](https://devforum.roblox.com/t/part-pooling-increase-performance-with-many-parts/518433) | - | Increase performance with many parts, 123 likes, last reply 2020 | Check page |
-| [Song Picker for the new Roblox Sounds](https://devforum.roblox.com/t/song-picker-for-the-new-roblox-sounds/129369) | - | 122 likes, last reply 2019 | Check page |
-| [Better R15 Clothing Templates](https://devforum.roblox.com/t/better-r15-clothing-templates/1566713) | - | My friend started making clothing again after having worked with R6 a few years ago, 121 likes, last reply 2025 | Check page |
-| [Voxelized Smoke](https://devforum.roblox.com/t/voxelized-smoke/2627924) | - | 121 likes, last reply 2023 | Check page |
+| [Wall Stick Gravity Controller](https://devforum.roblox.com/t/wall-stickgravity-controller/432598) | - | Character controller for sticking to surfaces with custom gravity, 2,546 likes, last reply 2026 | Check page |
+| [ZonePlus](https://devforum.roblox.com/t/zoneplus-v320-construct-dynamic-zones-and-effectively-determine-players-and-parts-within-their-boundaries/1017701) | - | Creates dynamic zones and detects players and parts inside boundaries, 2,183 likes, last reply 2026 | Check page |
+| [Realism](https://devforum.roblox.com/t/realism-%E2%80%94-make-your-games-feel-more-immersive/898642) | - | Character enhancement system for Roblox games, 1,765 likes, last reply 2026 | Check page |
+| [Chickynoid](https://devforum.roblox.com/t/chickynoid-server-authoritative-character-replacement/1660558) | - | Server authoritative character replacement reference code for Roblox, 1,575 likes, last reply 2026 | Check page |
+| [ProfileStore](https://devforum.roblox.com/t/profilestore-save-your-player-data-easy-datastore-module/3190543) | - | DataStore wrapper handling player data autosaving and session locking, 1,549 likes, last reply 2026 | Check page |
+| [Cmdr](https://devforum.roblox.com/t/cmdr-a-fully-extensible-and-type-safe-command-console-for-roblox-developers/182815) | - | Extensible type safe command console for admin and game commands, 1,522 likes, last reply 2026 | Check page |
+| [BlockLua](https://devforum.roblox.com/t/blocklua-roblox-visual-scripting-like-scratch/2129958) | - | Visual scripting plugin for Roblox modeled after Scratch, 1,427 likes, last reply 2026 | Check page |
+| [Custom character controller](https://devforum.roblox.com/t/release-custom-character-controller/172696) | - | Alternative character control system for Roblox games, 1,267 likes, last reply 2024 | Check page |
+| [Commander](https://devforum.roblox.com/t/commander-open-sourced-admin-panel/503290) | - | Administration panel with user interface for Roblox games, 1,178 likes, last reply 2026 | Check page |
+| [Nature2D](https://devforum.roblox.com/t/nature2d-2d-physics-engine-for-ui-elements/1510935) | - | Physics engine library for 2D UI elements and games, 1,046 likes, last reply 2026 | Check page |
+| [Soft Shutdown Script](https://devforum.roblox.com/t/soft-shutdown-script/47588) | - | Reconnects players automatically during server shutdowns and game updates, 953 likes, last reply 2024 | Check page |
+| [PartCache](https://devforum.roblox.com/t/partcache-for-all-your-quick-part-creation-needs/246641) | - | Module for caching parts instead of repeatedly creating and destroying them, 838 likes, last reply 2025 | Check page |
+| [SmartBone](https://devforum.roblox.com/t/smartbone-2-simulated-physics-and-collision-solution-for-bones/2728928) | - | Simulates physics and collisions for Roblox bones, 820 likes, last reply 2026 | Check page |
+| [Platformer character controller](https://devforum.roblox.com/t/release-platformer-character-controller/195215) | - | Movement system for 3D platformers supporting keyboards and controllers, 731 likes, last reply 2025 | Check page |
+| [Pixelfix](https://devforum.roblox.com/t/pixelfix-remove-the-black-edges-on-scaled-images/201802) | - | Removes black edges on resized images by recoloring transparent pixels, 718 likes, last reply 2026 | Check page |
+| [Form Embedder](https://devforum.roblox.com/t/form-embedder-an-impossibly-simple-way-to-add-a-google-form-to-your-experience/2183701) | - | Adds a Google Form directly into a Roblox experience, 714 likes, last reply 2026 | Check page |
+| [RetroRaster](https://devforum.roblox.com/t/retroraster-the-real-time-raytracing-solution-for-pixelating-roblox/2954915) | - | Renders a pixelated screen effect using realtime raytracing, 713 likes, last reply 2026 | Check page |
+| [Cutscenify](https://devforum.roblox.com/t/cutscenify-cutscene-editor-for-studio/518030) | - | Studio editor for creating cutscenes and inserting playback scripts, 703 likes, last reply 2022 | Check page |
+| [BehaviorTrees and BTrees Visual Editor](https://devforum.roblox.com/t/behaviortrees3-btrees-visual-editor-v30/836158) | - | Framework and visual tool for designing AI behavior flows, 664 likes, last reply 2025 | Check page |
+| [Inventory system](https://devforum.roblox.com/t/open-source-advanced-inventory-system/511932) | - | Saves equipped and stored items to DataStore with a custom hotbar, 660 likes, last reply 2026 | Check page |
+| [GIF spritesheet player](https://devforum.roblox.com/t/gifs-in-roblox-with-only-1-image/315654) | - | Plays animated GIFs using texture offsets on a single image, 653 likes, last reply 2025 | Check page |
+| [Runtime Explorer](https://devforum.roblox.com/t/runtime-explorerv43-drag-drop-explorer-for-live-games/2693615) | - | Live game hierarchy and properties window for authorized players, 626 likes, last reply 2026 | Check page |
+| [Dual Render Scope System](https://devforum.roblox.com/t/dual-render-scope-system/226389) | - | Prototype scope optics effect rendered using ViewportFrames, 600 likes, last reply 2022 | Check page |
+| [3D engine in Roblox](https://devforum.roblox.com/t/a-3d-engine-in-roblox/2457188) | - | Custom renderer supporting object file loading and texturing inside Roblox, 593 likes, last reply 2025 | Check page |
+| [Exe](https://devforum.roblox.com/t/exe-the-apex-of-admin-panels/2434866) | - | Admin panel for managing Roblox experiences, 590 likes, last reply 2025 | Check page |
+| [Sekiro grapple hook](https://devforum.roblox.com/t/open-source-sekiro-grapple-hook/438788) | - | Remake of a video game grappling mechanic for Roblox, 556 likes, last reply 2022 | Check page |
+| [SoftShutdown2](https://devforum.roblox.com/t/softshutdown2-%E2%80%94-shutdown-all-servers-with-peace-of-mind/1156844) | - | Custom script for shutting down all running Roblox servers, 530 likes, last reply 2025 | Check page |
+| [Admin panel](https://devforum.roblox.com/t/open-source-admin-panel/222355) | - | Server administration interface for Roblox experiences, 509 likes, last reply 2024 | Check page |
+| [Dynamic culling system](https://devforum.roblox.com/t/advanced-modular-dynamic-culling-system/4322958) | - | Client side system hiding objects using grid spatial partitioning, 505 likes, last reply 2026 | Check page |
+| [Ugh Lily's Admin Panel](https://devforum.roblox.com/t/ughlilys-admin-panel-open-source-updated/227217) | - | Graphical administration interface for Roblox games, 499 likes, last reply 2021 | Check page |
+| [ViewportFrame Camera System](https://devforum.roblox.com/t/viewportframe-camera-system/225714) | - | Displays a camera view inside a GUI viewport, 491 likes, last reply 2025 | Check page |
+| [CutsceneService](https://devforum.roblox.com/t/cutsceneservice-smooth-cutscenes-using-b%C3%A9zier-curves/718571) | - | Creates cutscenes interpolated across multiple points using Bézier curves, 489 likes, last reply 2024 | Check page |
+| [EasyFirstPerson](https://devforum.roblox.com/t/easyfirstperson-drag-and-drop-first-person-view-models-updated-102026/1198782) | - | First person view models with camera sway and walking bobbing, 489 likes, last reply 2026 | Check page |
+| [Techy's Obby System](https://devforum.roblox.com/t/techys-obby-system-all-your-obby-needs-in-one-includes-stage-selector/785271) | - | Obstacle course kit featuring a stage selector user interface, 481 likes, last reply 2023 | Check page |
+| [CameraService](https://devforum.roblox.com/t/cameraservice-a-new-camera-for-a-new-roblox/1988655) | - | Custom camera module for Roblox experiences, 454 likes, last reply 2026 | Check page |
+| [Kohl's Admin](https://devforum.roblox.com/t/kohls-admin-embrace-creativity-not-chaos/3163723) | - | Command system for game administration in Roblox, 453 likes, last reply 2026 | Check page |
+| [GridPack](https://devforum.roblox.com/t/gridpack-create-gridtetris-style-inventories/2891897) | - | Library for building grid and Tetris style inventories, 441 likes, last reply 2026 | Check page |
+| [ViewportFrame Model Fitter](https://devforum.roblox.com/t/viewportframe-model-fitter/1345611) | - | Sizes and positions arbitrary models inside GUI viewports, 431 likes, last reply 2025 | Check page |
+| [ViewportFrame Handler](https://devforum.roblox.com/t/viewportframe-handler-custom-updating-objects-humanoids-in-vpfs/322443) | - | Updates objects and humanoids across multiple GUI viewports, 415 likes, last reply 2025 | Check page |
+| [RoSound](https://devforum.roblox.com/t/rosound-221-audio-discovery-made-simple-15k-installs/1564911) | - | Studio plugin providing a sound library for audio discovery, 403 likes, last reply 2026 | Check page |
+| [3D Sound System](https://devforum.roblox.com/t/3d-sound-system-realistic-frequency-dampening/287330) | - | Spatial audio module applying frequency dampening effects, 401 likes, last reply 2026 | Check page |
+| [EventCode](https://devforum.roblox.com/t/eventcode-beta-code-without-coding/1192490) | - | Builds game logic without writing text code, 393 likes, last reply 2022 | Check page |
+| [Chrythm's RPG Kit](https://devforum.roblox.com/t/chrythms-rpg-kit-free/436287) | - | Starter kit for building role playing games without coding, 382 likes, last reply 2024 | Check page |
+| [Nexus Dynamics](https://devforum.roblox.com/t/nexus-dynamics-v205-sophisticated-admin-panel/3216734) | - | Admin panel for controlling experiences outside of Roblox Studio, 377 likes, last reply 2026 | Check page |
+| [Zip line system](https://devforum.roblox.com/t/release-zip-line-system/163591) | - | Bidirectional cable transport model with configurable travel speed, 374 likes, last reply 2025 | Check page |
+| [Evercyan's RPG Kit](https://devforum.roblox.com/t/evercyans-rpg-kit-v2/2253417) | - | Starter kit providing code for creating role playing games, 374 likes, last reply 2025 | Check page |
+| [Packet Profiler](https://devforum.roblox.com/t/packet-profiler-easily-measure-all-of-your-remotes/1890924) | - | Plugin and runtime tool for measuring remote network usage, 368 likes, last reply 2026 | Check page |
+| [Sword Smith](https://devforum.roblox.com/t/sword-smith-script-swords-in-just-minutes-free/1289285) | - | Tool for scripting and creating sword weapons in Roblox, 344 likes, last reply 2025 | Check page |
+| [Tux Physics Tails](https://devforum.roblox.com/t/tux-physics-tails-v3-%E2%80%94-realistic-tail-physics-for-roblox-characters/3648854) | - | Simulates dynamic tail movement and wind response on characters, 340 likes, last reply 2026 | Check page |
+| [Avatar Editor](https://devforum.roblox.com/t/in-game-avatar-editor-v2/1347497) | - | Lets players customize their characters directly inside an experience, 332 likes, last reply 2026 | Check page |
+| [Part fracturing system](https://devforum.roblox.com/t/part-fracturing-system-v3/690547) | - | Splits solid blocks into pieces for destruction effects, 324 likes, last reply 2025 | Check page |
+| [Facial Unification](https://devforum.roblox.com/t/facial-unification-convert-dynamic-heads-to-their-classic-format/4312162) | - | Converts dynamic heads and faces to classic 2D formats without HTTP, 314 likes, last reply 2026 | Check page |
+| [Location Marker System](https://devforum.roblox.com/t/location-marker-system/1586885) | - | GUI waypoints helping players navigate toward map destinations, 305 likes, last reply 2024 | Check page |
+| [Upside Engine](https://devforum.roblox.com/t/2d-game-engine-upside-engine/2310896) | - | Engine for building 2D games inside Roblox, 301 likes, last reply 2025 | Check page |
+| [QuickZone](https://devforum.roblox.com/t/quickzone-60-fps-with-1m-zones-ultra-fast-zoneplus-simplezone-alternative/4369336) | - | Spatial zone detection module alternative to ZonePlus and SimpleZone, 299 likes, last reply 2026 | Check page |
+| [Class++](https://devforum.roblox.com/t/class-classes-and-oop-made-easy-and-powerful-with-access-specifiers-function-overloading-and-more/3050526) | - | Adds classes, access specifiers, and function overloading to Luau, 291 likes, last reply 2026 | Check page |
+| [Sneaky Cover System](https://devforum.roblox.com/t/sneaky-cover-system-opensourcedbug-fixedworking/1318122) | - | Character stealth cover mechanic with included animations, 287 likes, last reply 2024 | Check page |
+| [Shatterbox](https://devforum.roblox.com/t/shatterbox-client-server-voxel-destruction-simple-and-optimized-release-8/3674163) | - | Library for client and server voxel destruction, 285 likes, last reply 2026 | Check page |
+| [In-Game Avatar Editor](https://devforum.roblox.com/t/open-source-in-game-avatar-editor/420314) | - | Lets non R6 players customize their characters during gameplay, 279 likes, last reply 2023 | Check page |
+| [Fake Interiors](https://devforum.roblox.com/t/fake-interiors-interior-mapping/2596962) | - | Adds windows displaying randomized interior mapping without physical geometry, 274 likes, last reply 2025 | Check page |
+| [InfiniteMath](https://devforum.roblox.com/t/infinitemath-go-above-103081e308/2182434) | - | Math module supporting numbers larger than the standard floating point limit, 270 likes, last reply 2026 | Check page |
+| [Custom wait](https://devforum.roblox.com/t/custom-wait-the-best-solution-to-yielding/715274) | - | Replacement yielding function avoiding legacy wait throttling, 267 likes, last reply 2024 | Check page |
+| [RoadGenerator](https://devforum.roblox.com/t/roadgenerator-a-real-world-road-generator/496241) | - | Generates real world road layouts inside Roblox, 264 likes, last reply 2024 | Check page |
+| [AlarmClock](https://devforum.roblox.com/t/alarmclock-wake-up-sleeping-baseparts-and-prevent-sleep/1086083) | - | Wakes up sleeping BaseParts and keeps them physically simulated, 264 likes, last reply 2026 | Check page |
+| [2D game engine](https://devforum.roblox.com/t/roblox-2d-game-engine-mega-update/1061712) | - | Framework for building two dimensional games on Roblox, 259 likes, last reply 2023 | Check page |
+| [Bunny Hoppy Movement](https://devforum.roblox.com/t/new-bunny-hoppy-movement-code/1220394) | - | Updated Quake style bunny hopping character movement script, 259 likes, last reply 2025 | Check page |
+| [Dynamic Crosshairs](https://devforum.roblox.com/t/v15-create-dynamic-crosshairs-updated/1925891) | - | Module that generates and updates player aiming reticles, 259 likes, last reply 2026 | Check page |
+| [Fast-Camera-Systems](https://devforum.roblox.com/t/the-fastest-camera-system-youll-probably-see-written-for-roblox/1861121) | - | Camera control module written for the Roblox engine, 258 likes, last reply 2023 | Check page |
+| [PlayersListPlus](https://devforum.roblox.com/t/playerslistplus-v1-better-custom-players-list/2975158) | - | Custom player list replacement for Roblox games, 255 likes, last reply 2026 | Check page |
+| [Dungeonify](https://devforum.roblox.com/t/dungeonify-large-templated-structure-generator-with-quotas-and-restrictions/601604) | - | Generates large templated structures using quotas and restrictions, 254 likes, last reply 2025 | Check page |
+| [FastFlow](https://devforum.roblox.com/t/fastflow-fast-flowfield-generation-for-performant-swarm-pathfinding/3280348) | - | Generates flowfields for swarm pathfinding in Roblox, 248 likes, last reply 2026 | Check page |
+| [LayoutUtil](https://devforum.roblox.com/t/layoututil-automatically-sizes-a-scrollingframes-uigridlayoutuilistlayout/720840) | - | Automatically resizes ScrollingFrames to match UIGridLayout and UIListLayout contents, 247 likes, last reply 2025 | Check page |
+| [Control Hints](https://devforum.roblox.com/t/control-hints-show-your-ias-bindings-pc-xbox-playstation-mobile/3978604) | - | Displays IAS keybindings across PC, Xbox, PlayStation, and mobile, 245 likes, last reply 2026 | Check page |
+| [PlayerState](https://devforum.roblox.com/t/playerstate-profilestore-replica-without-the-headache/3766568) | - | Data management wrapper combining ProfileStore and Replica, 243 likes, last reply 2026 | Check page |
+| [CameraUtil](https://devforum.roblox.com/t/camerautil-your-new-tool-for-simple-camera-manipulation-open-sourced/1270130) | - | Camera manipulation module for cutscenes, panning, rotation, and shaking, 241 likes, last reply 2023 | Check page |
+| [Asset Loader](https://devforum.roblox.com/t/asset-loader-open-sourced/1163268) | - | Animates models loading part by part using TweenService, 239 likes, last reply 2022 | Check page |
+| [SwiftCast](https://devforum.roblox.com/t/swiftcast-simple-fast-and-easy-projectiles/4477145) | - | Projectile simulation module with BulkMoveTo support, 238 likes, last reply 2026 | Check page |
+| [Character Generator](https://devforum.roblox.com/t/character-generator-generate-random-characters/497358) | - | Studio plugin that generates randomized Roblox avatars for GFX, 237 likes, last reply 2024 | Check page |
+| [Controller Cursor](https://devforum.roblox.com/t/lua-ts-controller-cursor-opensource/535129) | - | Lua and TypeScript cursor module for gamepad interface navigation, 234 likes, last reply 2023 | Check page |
+| [Dark Souls bonfire system](https://devforum.roblox.com/t/open-source-dark-souls-bonfire-system/445129) | - | Checkpoint system for resting, healing, traveling, and respawning, 233 likes, last reply 2022 | Check page |
+| [Classic Roblox Faces Archive](https://devforum.roblox.com/t/classic-roblox-faces-archive-free-and-always-free/4312681) | - | Google Drive download of legacy facial assets from the catalog, 232 likes, last reply 2026 | Check page |
+| [Model Stretch / Widen](https://devforum.roblox.com/t/plugin-model-stretch-widen-v2/877689) | - | Studio plugin for reflecting, elongating, and skewing buildings, 228 likes, last reply 2024 | Check page |
+| [Video Player](https://devforum.roblox.com/t/archive-video-player-v11-play-your-own-video-inside-roblox-full-resolution-fps-and-audio/2423381) | - | Plays custom videos with audio inside Roblox experiences, 227 likes, last reply 2025 | Check page |
+| [Fusion Player List](https://devforum.roblox.com/t/player-list-made-w-fusion/1763780) | - | Declarative stateful UI replacement modeled after the default Roblox list, 225 likes, last reply 2023 | Check page |
+| [Easy 1D Color Picker](https://devforum.roblox.com/t/easy-1d-color-picker/637772) | - | Interface widget for selecting colors using UIGradient objects, 224 likes, last reply 2024 | Check page |
+| [Spacey](https://devforum.roblox.com/t/spacey-a-new-soothing-dark-theme-for-roblox-studio/2232175) | - | Customizable dark color theme for Roblox Studio, 223 likes, last reply 2025 | Check page |
+| [ObjectCache](https://devforum.roblox.com/t/objectcache-a-modern-blazing-fast-model-and-part-cache/3104112) | - | Caches models and parts for handling thousands of active instances, 221 likes, last reply 2026 | Check page |
+| [TurretController](https://devforum.roblox.com/t/turretcontroller-cframe-based-joint-instance-mover/940387) | - | Moves joint instances using CFrame calculations and PID control, 214 likes, last reply 2025 | Check page |
+| [Screen Sharing](https://devforum.roblox.com/t/screen-sharing/2612752) | - | Allows users to share displays inside Roblox, 212 likes, last reply 2024 | Check page |
+| [Club RAVEN Gravity Controller](https://devforum.roblox.com/t/example-source-smooth-wall-walking-gravity-controller-from-club-raven/440229) | - | Character controller for walking on surfaces at varying orientations, 211 likes, last reply 2026 | Check page |
+| [NoobPath](https://devforum.roblox.com/t/noobpath-easy-pathfinding/3254514) | - | Pathfinding module with auto timeout, waypoint adjustments, and non humanoid support, 210 likes, last reply 2026 | Check page |
+| [Combat system](https://devforum.roblox.com/t/open-source-simple-combat-system-with-blocking-and-stun/2484521) | - | Melee fighting script featuring punching, blocking, and stun mechanics, 205 likes, last reply 2026 | Check page |
+| [Avalog](https://devforum.roblox.com/t/avalog-%E2%80%94-the-avatar-catalog/3513102) | - | Avatar catalog resource for Roblox experiences, 203 likes, last reply 2026 | Check page |
+| [Studs Calculator](https://devforum.roblox.com/t/broken-studs-calculator/188991) | - | Scalable tool for measuring and converting distances in studs, 200 likes, last reply 2021 | Check page |
+| [Magic Wand Selection Tool](https://devforum.roblox.com/t/v13-magic-wand-selection-tool/1660109) | - | Plugin for selecting matching objects like photo editing tools, 195 likes, last reply 2025 | Check page |
+| [Illusion's InputActionSystem](https://devforum.roblox.com/t/illusions-inputactionsystem-the-best-inputmanager-ever/4071242) | - | Input management framework with DataStore serialization and conflict resolution, 194 likes, last reply 2026 | Check page |
+| [PhysicsCharacterController](https://devforum.roblox.com/t/physicscharactercontroller-mover-constraints-based-character-controller/1945222) | - | Character controller implemented using Roblox mover constraints, 193 likes, last reply 2025 | Check page |
+| [PartPicker](https://devforum.roblox.com/t/partpicker-2-now-more-stable/283200) | - | Studio plugin for randomly deselecting parts from the current selection, 189 likes, last reply 2022 | Check page |
+| [Radius](https://devforum.roblox.com/t/radius-native-physically-based-and-performant-pathtracing-open-source/3547307) | - | Native physically based pathtracing renderer for Roblox, 189 likes, last reply 2026 | Check page |
+| [Party Service](https://devforum.roblox.com/t/party-service-v21-create-a-party-system-more-easily/1816870) | - | Module for building player party systems and transferring data, 188 likes, last reply 2024 | Check page |
+| [Self Generating Obby](https://devforum.roblox.com/t/self-generating-obby/770424) | - | System that procedurally generates obstacle courses automatically, 187 likes, last reply 2024 | Check page |
+| [ro.py](https://devforum.roblox.com/t/use-python-to-interact-with-the-roblox-api-with-ropy/1006465) | - | Asynchronous object oriented Python wrapper for the Roblox web API, 186 likes, last reply 2023 | Check page |
+| [Click And Build](https://devforum.roblox.com/t/click-and-build-easily-create-walls-paths-and-more/3633000) | - | Studio plugin for constructing walls, paths, and other structures, 186 likes, last reply 2026 | Check page |
+| [DynamicHeads to ClassicHeads Converter](https://devforum.roblox.com/t/dynamicheads-classicheads-converter-v02/4307490) | - | Script converting dynamic avatar heads back to classic head meshes, 185 likes, last reply 2026 | Check page |
+| [Dynamic Octree System](https://devforum.roblox.com/t/dynamic-octree-system/2177042) | - | Spatial tracking module extending Quenty octrees for moving objects, 180 likes, last reply 2026 | Check page |
+| [Mesh Lab](https://devforum.roblox.com/t/mesh-lab-collision-editing-utility/3952220) | - | Studio plugin for viewing and editing mesh and union collision geometry, 180 likes, last reply 2026 | Check page |
+| [Verde](https://devforum.roblox.com/t/verde-a-11-roblox-studio-explorer-properties-window-in-vs-code/4239278) | - | Emulates the Studio Explorer and Properties windows inside VS Code, 180 likes, last reply 2026 | Check page |
+| [Repr](https://devforum.roblox.com/t/repr-%E2%80%93-function-for-printing-tables/276575) | - | Lua function for formatting and printing table contents, 179 likes, last reply 2022 | Check page |
+| [Center-locked mouse camera toggle](https://devforum.roblox.com/t/custom-center-locked-mouse-camera-control-toggle/205323) | - | Locks mouse cursor to screen center with shift lock support, 174 likes, last reply 2026 | Check page |
+| [PlayerPing](https://devforum.roblox.com/t/playerping-get-client-ping-times-on-the-server/813039) | - | Module that measures client network ping times on the server, 174 likes, last reply 2023 | Check page |
+| [Studio Essentials](https://devforum.roblox.com/t/plugin-studio-essentials/450560) | - | Collection of Studio workflow utilities including asset and character loading, 170 likes, last reply 2026 | Check page |
+| [RoBeats Custom Server Template](https://devforum.roblox.com/t/open-source-robeats-rhythm-game-custom-server-template/824563) | - | Uncopylocked rhythm game engine with tools and menus, 169 likes, last reply 2022 | Check page |
+| [Audio Visualizer Bars](https://devforum.roblox.com/t/audio-visualizer-bars/1032002) | - | Module that generates bar visualizers for playing audio, 169 likes, last reply 2023 | Check page |
+| [Footstep WalkSpeed Sync](https://devforum.roblox.com/t/sync-footstep-noise-to-walkspeed/1452034) | - | Modified default character audio script adjusting step pace to movement speed, 169 likes, last reply 2023 | Check page |
+| [Realistic Glass](https://devforum.roblox.com/t/realistic-glass/1008548) | - | Transparent material effect keeping particles and water visible behind it, 168 likes, last reply 2024 | Check page |
+| [MovementHandler](https://devforum.roblox.com/t/movementhandler-crouch-sprint-slide-prone/1539379) | - | Character module adding crouch, sprint, slide, and prone actions, 168 likes, last reply 2023 | Check page |
+| [Dynamic Head to Classic Face](https://devforum.roblox.com/t/dynamic-head-%E2%86%90%E2%86%92-classic-face-automatic-conversion-ugc-support-early-testing/4314228) | - | Automatically converts dynamic faces to classic versions with UGC support, 166 likes, last reply 2026 | Check page |
+| [Rongo](https://devforum.roblox.com/t/%F0%9F%8E%89-210-rongo-mongodb-api-wrapper-for-roblox-with-self-hosting-support/1755615) | - | MongoDB API wrapper for Roblox with self hosting support, 166 likes, last reply 2026 | Check page |
+| [GFlow](https://devforum.roblox.com/t/free-gflow-uigradient-editor/409806) | - | UIGradient editor supporting transparency, color formats, offset, rotation, and sequences, 165 likes, last reply 2023 | Check page |
+| [Nano](https://devforum.roblox.com/t/nano-the-non-intrusive-admin-panel/1734987) | - | Non intrusive admin panel model for Roblox games, 164 likes, last reply 2023 | Check page |
+| [Snap](https://devforum.roblox.com/t/snap-an-advanced-grid-placement-class-v12/2730963) | - | Grid placement class with plot management for Roblox, 162 likes, last reply 2024 | Check page |
+| [RoCurve](https://devforum.roblox.com/t/rocurve-create-smooth-part-curves/1243133) | - | Studio tool for building curved structures from parts, 159 likes, last reply 2023 | Check page |
+| [R6 VR](https://devforum.roblox.com/t/r6-vr-version-3-but-not-really/1703397) | - | Virtual reality character script modeled after Nexus VR, 159 likes, last reply 2026 | Check page |
+| [SFS](https://devforum.roblox.com/t/sfs-cafe-restaurant-order-system/1221163) | - | Item ordering system for cafe and restaurant games, 157 likes, last reply 2024 | Check page |
+| [Custom Walking Sounds](https://devforum.roblox.com/t/custom-walking-sounds-release/2289270) | - | Replicates player footstep audio across clients in multiplayer games, 155 likes, last reply 2025 | Check page |
+| [Sensei's Gun Kit](https://devforum.roblox.com/t/senseis-gun-kit/1714719) | - | Ready to use firearm weapon kit for Roblox games, 154 likes, last reply 2025 | Check page |
+| [Lyxo](https://devforum.roblox.com/t/lyxo-the-modern-loading-screen/2413937) | - | UI loading screen model for Roblox experiences, 154 likes, last reply 2025 | Check page |
+| [Bolt](https://devforum.roblox.com/t/bolt-broad-narrow-phase-collision/4639233) | - | Broad and narrow phase collision detection running on object data, 152 likes, last reply 2026 | Check page |
+| [Service Autocomplete](https://devforum.roblox.com/t/service-autocomplete-code-completions/2034346) | - | Studio plugin providing code completions for Roblox service names, 151 likes, last reply 2026 | Check page |
+| [Scriptbench](https://devforum.roblox.com/t/scriptbench-v310-free-open-source-heavy-duty-graphing-benchmarker/3815286) | - | Studio plugin for graphing and benchmarking script performance, 151 likes, last reply 2026 | Check page |
+| [SimpleCast](https://devforum.roblox.com/t/simplecast-an-alternative-to-fastcast/2271321) | - | Projectile simulation module using custom physics instead of Roblox physics, 150 likes, last reply 2025 | Check page |
+| [Character momentum system](https://devforum.roblox.com/t/updated-open-source-r15r6-character-momentumleaning/943544) | - | Applies movement based tilting to R15 and R6 player rigs, 148 likes, last reply 2023 | Check page |
+| [Administer](https://devforum.roblox.com/t/administer-modern-modular-free-admin-system-12/3179989) | - | Modular administration system for Roblox experiences, 148 likes, last reply 2025 | Check page |
+| [Server Log History](https://devforum.roblox.com/t/server-log-history-released/29006) | - | Views past server logs and remote client logs for debugging, 146 likes, last reply 2022 | Check page |
+| [nickibreeki's FPS Template](https://devforum.roblox.com/t/update-3-nickibreekis-fps-template-overhauled/3037501) | - | Starter template for first person shooter games on Roblox, 145 likes, last reply 2026 | Check page |
+| [Third Person Camera Script](https://devforum.roblox.com/t/third-person-camera-script/137185) | - | Custom orbital camera controller written from scratch, 144 likes, last reply 2021 | Check page |
+| [Explorer+](https://devforum.roblox.com/t/explorer-a-unity-like-explorer/1621949) | - | Studio hierarchy browser modeled after the Unity editor, 144 likes, last reply 2022 | Check page |
+| [Shirt template](https://devforum.roblox.com/t/advanced-shirt-template/2713835) | - | Templates for creating Roblox avatar clothing including an old themed variant, 142 likes, last reply 2026 | Check page |
+| [AutoShade](https://devforum.roblox.com/t/autoshade-make-your-models-standout/1004021) | - | Studio plugin that randomly shades parts across a model, 139 likes, last reply 2022 | Check page |
+| [RobloxStateMachine](https://devforum.roblox.com/t/robloxstatemachine-a-simple-state-machine-implementation/2333194) | - | State machine module implementation for Roblox projects, 138 likes, last reply 2026 | Check page |
+| [DebrisGobbler](https://devforum.roblox.com/t/debrisgobbler-a-much-more-performant-alternative-to-debrisservice/2184366) | - | Strongly typed replacement for DebrisService and task.delay, 138 likes, last reply 2026 | Check page |
+| [Picular](https://devforum.roblox.com/t/picular-back-soon/914148) | - | Searches color swatches by keyword and applies hex colors to objects, 138 likes, last reply 2021 | Check page |
+| [MathAddons+](https://devforum.roblox.com/t/mathaddons-useful-functions-all-in-one-place/1836343) | - | Math module providing over 85 functions including mean and scientific notation, 138 likes, last reply 2026 | Check page |
+| [OTS Gun System](https://devforum.roblox.com/t/open-source-ots-gun-system-no-longer-updated/1576415) | - | Over the shoulder weapon system with aiming, safety toggle, and sounds, 136 likes, last reply 2024 | Check page |
+| [Shift To Sprint Script](https://devforum.roblox.com/t/shift-to-sprint-script/560662) | - | Enables player running with a configurable keyboard trigger, 135 likes, last reply 2023 | Check page |
+| [RbxShader](https://devforum.roblox.com/t/rbxshader-a-robust-shader-engine-for-everyone/2965460) | - | Runs per pixel shader programs using Roblox EditableImage, 134 likes, last reply 2026 | Check page |
+| [Clothing Mannequin](https://devforum.roblox.com/t/clothing-mannequin-buy-try-on/1370928) | - | Display stand letting players preview, try on, and buy outfits, 134 likes, last reply 2022 | Check page |
+| [Area Music Player](https://devforum.roblox.com/t/area-music-player-script-open-source/656954) | - | Script that plays audio tracks when players enter defined zones, 133 likes, last reply 2021 | Check page |
+| [Interactive Midi](https://devforum.roblox.com/t/interactive-midi-midi-parser-player/2892805) | - | Parses MIDI file buffers and plays music with a visualizer, 133 likes, last reply 2025 | Check page |
+| [Lock-On Combat in 3D](https://devforum.roblox.com/t/open-source-lock-on-combat-in-3d/1458506) | - | Target locking combat system for 3D Roblox games, 132 likes, last reply 2025 | Check page |
+| [String Compression](https://devforum.roblox.com/t/string-compression-zlibdeflate/755687) | - | Pure Lua implementation of zlib and deflate data compression, 132 likes, last reply 2026 | Check page |
+| [LootPlan](https://devforum.roblox.com/t/lootplan-random-loot-generation-made-easy/463702) | - | ModuleScript for generating randomized loot drops in Roblox, 131 likes, last reply 2023 | Check page |
+| [Quick Stairs](https://devforum.roblox.com/t/quick-stairs-quickly-create-stairs/1276810) | - | Studio plugin for building staircases using a scale tool interface, 131 likes, last reply 2023 | Check page |
+| [Projectile+](https://devforum.roblox.com/t/projectile-an-all-in-one-projectile-system-10/3932599) | - | Projectile handling module using zone detection for Roblox, 131 likes, last reply 2026 | Check page |
+| [Code Templates](https://devforum.roblox.com/t/code-templates-easily-apply-templates-to-your-scripts/1076922) | - | Studio plugin for inserting reusable boilerplate into scripts, 131 likes, last reply 2024 | Check page |
+| [Nametag and rank system](https://devforum.roblox.com/t/open-source-fully-documented-nametag-and-rank-system/355445) | - | Documented script displaying player labels and rank status, 131 likes, last reply 2021 | Check page |
+| [vLua](https://devforum.roblox.com/t/vlua-loadstring-reimplemented-in-lua/2495756) | - | Pure Lua module reimplementing loadstring for dynamic code execution, 130 likes, last reply 2026 | Check page |
+| [Wall cutout system](https://devforum.roblox.com/t/cutout-wall-with-a-part/1589246) | - | Dynamically cuts openings for doors or windows using a cutter part, 129 likes, last reply 2026 | Check page |
+| [RoRift](https://devforum.roblox.com/t/v2-rorift-create-a-fortnite-like-rift-in-an-instant/2305415) | - | Module that creates Fortnite style rift effects in Roblox, 129 likes, last reply 2025 | Check page |
+| [Cutscene Creator](https://devforum.roblox.com/t/cutscene-creator/511909) | - | Studio plugin for configuring cutscenes with an included playback script, 127 likes, last reply 2020 | Check page |
+| [Projectile ballistics predictor](https://devforum.roblox.com/t/predict-projectile-ballistics-including-gravity-and-motion/1842434) | - | Package for calculating projectile paths accounting for gravity and motion, 125 likes, last reply 2026 | Check page |
+| [BearCode](https://devforum.roblox.com/t/bearcode-dynamic-twitter-codes/872120) | - | Adds dynamic redeemable promo and Twitter codes to games, 125 likes, last reply 2022 | Check page |
+| [Asset Browser](https://devforum.roblox.com/t/asset-browser-quick-easy-asset-management/1452296) | - | Studio plugin for organizing and managing project assets, 125 likes, last reply 2023 | Check page |
+| [Closed captions system](https://devforum.roblox.com/t/simple-closed-captions-system/2882829) | - | Client GUI module for displaying on screen audio subtitles, 125 likes, last reply 2024 | Check page |
+| [Math++](https://devforum.roblox.com/t/make-your-workflow-easier-with-math/1025960) | - | Extends the default Lua math library with additional functions, 124 likes, last reply 2022 | Check page |
+| [BasicState](https://devforum.roblox.com/t/basicstate-simple-state-management/571355) | - | Key value state management module for Roblox projects, 124 likes, last reply 2025 | Check page |
+| [Vex](https://devforum.roblox.com/t/vex-20-remastered-for-your-voxel-destruction-needs/1619456) | - | Module implementing voxel destruction for Roblox games, 124 likes, last reply 2026 | Check page |
+| [Part Pooling](https://devforum.roblox.com/t/part-pooling-increase-performance-with-many-parts/518433) | - | Modules for reusing parts to manage large part counts, 123 likes, last reply 2020 | Check page |
+| [Song Picker](https://devforum.roblox.com/t/song-picker-for-the-new-roblox-sounds/129369) | - | Local HTML tool for browsing and playing Roblox audio tracks, 122 likes, last reply 2019 | Check page |
+| [R15 clothing templates](https://devforum.roblox.com/t/better-r15-clothing-templates/1566713) | - | Revised avatar apparel templates addressing R15 texture blending, 121 likes, last reply 2025 | Check page |
+| [Voxelized Smoke](https://devforum.roblox.com/t/voxelized-smoke/2627924) | - | Module generating CS2 style smoke effects in an uncopylocked place, 121 likes, last reply 2023 | Check page |
 | [Free Datastore & Purchase System for Roblox](https://rblx-essentials.itch.io/datastore-and-purchase-system) | rblx-essentials | Free on itch.io | Check page |
 | [Enterprise Modular Inventory & 3D Drop System (Roblox Studio)](https://elabsurdo1234.itch.io/enterprise-modular-inventory-3d-drop-system-roblox-studio) | elabsurdo1234 | Free on itch.io | Check page |
 | [Free Notifications System for Roblox Studio](https://rblx-essentials.itch.io/roblox-notification-system-gui) | rblx-essentials | Free on itch.io | Check page |
@@ -333,109 +342,107 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [NPC Dialogue System](https://create.roblox.com/store/asset/96842473830175) | Bconggs | 14 scripts, 1,080 triangles, 90% of 40+ votes | Roblox |
 | [Monochrome White UI Icon Pack](https://create.roblox.com/store/asset/110801640375836) | SodaBreadle | No scripts, 1,032 triangles, 97% of 30+ votes | Roblox |
 | [Gui Animations Pack - Agus Fellini2](https://create.roblox.com/store/asset/136376766704443) | Agus\_Fellini2 | 13 scripts, 26 triangles, 92% of 30+ votes | Roblox |
-| [TopbarPlus v3.5.0](https://devforum.roblox.com/t/topbarplus-v350-construct-topbar-icons-with-ease-customise-them-with-themes-dropdowns-captions-labels-and-more/1017485) | - | Construct topbar icons with ease; customise them with themes, dropdowns, captions, labels , 4,585 likes, last reply 2026 | Check page |
-| [Vanilla 3](https://devforum.roblox.com/t/vanilla-3-the-pragmatic-icon-set-for-roblox-studio/935745) | - | The pragmatic icon set for Roblox Studio, 3,086 likes, last reply 2026 | Check page |
-| [AutoScale Lite for GUIs](https://devforum.roblox.com/t/plugin-autoscale-lite-for-guis-scale-your-ui/217704) | - | Scale your UI, 1,240 likes, last reply 2026 | Check page |
-| [Iris](https://devforum.roblox.com/t/iris-immediate-mode-ui-library-based-on-dear-imgui/2302802) | - | Immediate Mode UI library, based on Dear ImGui, 1,152 likes, last reply 2026 | Check page |
-| [Satchel](https://devforum.roblox.com/t/satchel-open-source-modern-backpack-system/2451549) | - | Open-source modern backpack system, 1,028 likes, last reply 2026 | Check page |
-| [Text+](https://devforum.roblox.com/t/text-custom-fonts-advanced-control/3521684) | - | Custom fonts & advanced control, 953 likes, last reply 2026 | Check page |
-| [Advanced Dialogue System + Node Editor](https://devforum.roblox.com/t/advanced-dialogue-system-node-editor/1526346) | - | 912 likes, last reply 2026 | Check page |
-| [Proximity Prompt Customizer](https://devforum.roblox.com/t/proximity-prompt-customizer/1663458) | - | Do you love proximity prompts, 791 likes, last reply 2026 | Check page |
-| [Screen3D](https://devforum.roblox.com/t/screen3d-a-3d-ui-framework-that-just-works/3273671) | - | A 3D UI framework that just works, 669 likes, last reply 2026 | Check page |
-| [Gui Components Library](https://devforum.roblox.com/t/gui-components-library/719287) | - | 638 likes, last reply 2025 | Check page |
-| [FREE! Cartoon UI Pack](https://devforum.roblox.com/t/free-cartoon-ui-pack/219831) | - | Comment down below if you want more of these & any styles you want to see, 616 likes, last reply 2026 | Check page |
-| [Plum's minimap](https://devforum.roblox.com/t/plums-minimap-rotating-map-bordersnapping-blips-and-more/986298) | - | Rotating map, bordersnapping blips and more, 605 likes, last reply 2025 | Check page |
-| [ezVisualz](https://devforum.roblox.com/t/ezvisualz-uigradient-and-uistroke-effects-made-easy/2470313) | - | UIGradient and UIStroke effects made easy, 588 likes, last reply 2026 | Check page |
-| [Circular/Radial Progress](https://devforum.roblox.com/t/circularradial-progress/454443) | - | Yep, you read the Topic, it’s a Circular Progress, 539 likes, last reply 2026 | Check page |
-| [NumberSpinner Module](https://devforum.roblox.com/t/numberspinner-module/1105961) | - | Features: Uses proxies to automatically handle all your changes and va, 502 likes, last reply 2025 | Check page |
-| [SliderService](https://devforum.roblox.com/t/sliderservice-create-easy-and-functional-sliders/1597785) | - | Create easy and functional Sliders, 500 likes, last reply 2026 | Check page |
-| [Epic UI Pack](https://devforum.roblox.com/t/updated-plugin-epic-ui-pack-user-interface-assets/2206337) | - | User Interface Assets, 440 likes, last reply 2026 | Check page |
-| [NovaChat V1.0.7](https://devforum.roblox.com/t/novachat-v107-chat-update-part-2-a-modern-feature-rich-chat-replacement-update/4513813) | - | CHAT UPDATE PART 2 - A Modern, Feature-Rich Chat Replacement, 437 likes, last reply 2026 | Check page |
-| [Banner Notify: Best Way To Notify](https://devforum.roblox.com/t/product-banner-notify-best-way-to-notify/2212832) | - | Previews This Banner Notification is composed with 3 Elements, 408 likes, last reply 2026 | Check page |
-| [Simple Module For Creating Draggable GUI Elements](https://devforum.roblox.com/t/simple-module-for-creating-draggable-gui-elements/230678) | - | About We used to have a property called Draggable which allowed us to enable dragging on GUI objects, 395 likes, last reply 2025 | Check page |
-| [Isometric Minimap Creator](https://devforum.roblox.com/t/release-isometric-minimap-creator/153476) | - | Go Here: Minimap Render ,RoRenderV3, Have a wonderful day, -Widgeon, 380 likes, last reply 2018 | Check page |
-| [UIStrokeAdjuster](https://devforum.roblox.com/t/uistrokeadjuster-properly-scale-your-uistrokes/1889014) | - | Properly scale your UIStrokes, 376 likes, last reply 2025 | Check page |
-| [Radial Sprite Sheet Generator for Circular Progress Indicators](https://devforum.roblox.com/t/radial-sprite-sheet-generator-for-circular-progress-indicators/136282) | - | This is necessary because Roblox doesn’t support clipping masks for images, 374 likes, last reply 2023 | Check page |
-| [Fluency Icon Library](https://devforum.roblox.com/t/fluency-icon-library-smooth-outline-icons-2k-icons/2038503) | - | Smooth Outline Icons, 370 likes, last reply 2026 | Check page |
-| [Social Chat](https://devforum.roblox.com/t/social-chat-enhance-your-experience-with-spectacular-social-chat-features/1921616) | - | Enhance your experience with spectacular social chat features, 355 likes, last reply 2024 | Check page |
-| [EchoChat](https://devforum.roblox.com/t/echochat-custom-chat-gui/1306301) | - | Custom Chat GUI, 353 likes, last reply 2026 | Check page |
-| [NeoHotbar](https://devforum.roblox.com/t/neohotbar-a-modern-customizable-backpack/2738850) | - | A modern, customizable backpack, 346 likes, last reply 2026 | Check page |
-| [Open-Source UI Releases](https://devforum.roblox.com/t/open-source-ui-releases/221186) | - | 345 likes, last reply 2021 | Check page |
-| [UI Blur](https://devforum.roblox.com/t/ui-blur-automatic/2402850) | - | 334 likes, last reply 2026 | Check page |
-| [Proximity Prompt Pack](https://devforum.roblox.com/t/proximity-prompt-pack-wip/944554) | - | Proximity Prompt Pack About Happy holidays everyone, 333 likes, last reply 2021 | Check page |
-| [UI Tools](https://devforum.roblox.com/t/ui-tools-the-all-in-one-interface-design-solution/2166473) | - | The All-In-One Interface Design Solution, 314 likes, last reply 2026 | Check page |
-| [Parallax Corrected 3D SurfaceGUIs](https://devforum.roblox.com/t/parallax-corrected-3d-surfaceguis/3148539) | - | Parallax Corrected Surface GUIs (Module) Anyways, 298 likes, last reply 2026 | Check page |
-| [Custom Bubble Chat](https://devforum.roblox.com/t/open-sourced-custom-bubble-chat/470667) | - | This Custom Bubble Chat took me about 3 days, 295 likes, last reply 2021 | Check page |
-| [Team Chat](https://devforum.roblox.com/t/team-chat-revived-stable/3437049) | - | Revived, 294 likes, last reply 2026 | Check page |
-| [Xocoatl](https://devforum.roblox.com/t/plugin-xocoatl-animate-your-ui-elements-with-keyframes-free/4514586) | - | Animate your UI elements with Keyframes, 288 likes, last reply 2026 | Check page |
-| [RoUI2](https://devforum.roblox.com/t/roui2-gui-animations-made-simple/1164565) | - | GUI animations made simple, 277 likes, last reply 2022 | Check page |
-| [Easy Mobile Buttons](https://devforum.roblox.com/t/easy-mobile-buttons-contextactionutility/804219) | - | ContextActionUtility, 276 likes, last reply 2026 | Check page |
-| [RoUI3](https://devforum.roblox.com/t/roui3-create-beautiful-complex-ui-animations/2077085) | - | Create beautiful & complex UI animations, 275 likes, last reply 2026 | Check page |
-| [LegacyChat ported to TextChatService](https://devforum.roblox.com/t/legacychat-ported-to-textchatservice/3322626) | - | 264 likes, last reply 2026 | Check page |
-| [Hologram](https://devforum.roblox.com/t/hologram-robloxs-first-3d-proximityprompt-system-from-games-like-detroit-become-human-v021/3421356) | - | Roblox's First 3D ProximityPrompt System from games like Detroit: Become Human: v0.2.1, 260 likes, last reply 2026 | Check page |
-| [Custom Inventory or Backpack](https://devforum.roblox.com/t/custom-inventory-or-backpack/1941903) | - | 258 likes, last reply 2026 | Check page |
-| [ExpressivePrompts](https://devforum.roblox.com/t/expressiveprompts-customizable-proximityprompt-ui-with-animation-sound-and-more/4513598) | - | Customizable ProximityPrompt UI, 255 likes, last reply 2026 | Check page |
-| [BanGUI](https://devforum.roblox.com/t/bangui-easily-punish-players/1101130) | - | Easily punish players, 250 likes, last reply 2021 | Check page |
-| [Emitter2D](https://devforum.roblox.com/t/emitter2d-convert-any-particleemitter-to-2d-with-the-click-of-a-button/3742009) | - | Convert any ParticleEmitter to 2D with the click of a button, 244 likes, last reply 2026 | Check page |
-| [Lucide Icon Picker](https://devforum.roblox.com/t/lucide-icon-picker-%E2%80%94-beautiful-open-source-and-free-icons-for-your-work/1507946) | - | Beautiful, Open Source and Free Icons For Your Work, 242 likes, last reply 2025 | Check page |
-| [Custom Fonts Module](https://devforum.roblox.com/t/custom-fonts-module-cfm/2814574) | - | Ever wanted to use your own fonts, 231 likes, last reply 2026 | Check page |
-| [GuiCollisionService](https://devforum.roblox.com/t/v30-guicollisionservice-gui-collisions-done-right/1370948) | - | Gui collisions done right, 229 likes, last reply 2025 | Check page |
-| [Classic Instance Icons Pack for Design Refresh](https://devforum.roblox.com/t/classic-instance-icons-pack-for-design-refresh/2034892) | - | 225 likes, last reply 2025 | Check page |
-| [HyperText v4.3.1](https://devforum.roblox.com/t/hypertext-v431-easily-add-animations-effects-more-to-text-with-this-rich-text-module/4176619) | - | Easily add animations, effects & more to text with this rich text module, 219 likes, last reply 2026 | Check page |
-| [EzUISprings](https://devforum.roblox.com/t/ezuisprings-simple-ui-movement-module/2456446) | - | Simple UI Movement Module, 209 likes, last reply 2025 | Check page |
-| [OpenTextChatService](https://devforum.roblox.com/t/opentextchatservice-open-source-implementation-of-textchatservice/3605944) | - | Open-Source Implementation of TextChatService, 205 likes, last reply 2026 | Check page |
-| [Heightmaster](https://devforum.roblox.com/t/heightmaster-a-way-to-convert-heightmaps-and-texturemaps-into-terrain/228585) | - | A way to convert heightmaps and texturemaps into terrain, 196 likes, last reply 2020 | Check page |
-| [Figma to Roblox (Beta)](https://devforum.roblox.com/t/figma-to-roblox-beta/2272099) | - | 190 likes, last reply 2023 | Check page |
-| [Sketch](https://devforum.roblox.com/t/plugin-sketch-a-figma-like-ui-editor-for-roblox-studio-v177/4570888) | - | A Figma-like UI Editor for Roblox Studio: v1.77, 189 likes, last reply 2026 | Check page |
-| [Liquid Glass](https://devforum.roblox.com/t/%F0%9F%9B%A0%EF%B8%8Fliquid-glass-ui-blur-is-a-thing-of-the-past%F0%9F%9B%A0%EF%B8%8F/4416219) | - | UI Blur Is A Thing Of The Past, 188 likes, last reply 2026 | Check page |
-| [Moon's Main Menu UI](https://devforum.roblox.com/t/moons-main-menu-ui/2047644) | - | 186 likes, last reply 2025 | Check page |
-| [All Roblox Icons](https://devforum.roblox.com/t/all-roblox-icons/1071414) | - | 185 likes, last reply 2023 | Check page |
-| [Bubble Chat Customizer](https://devforum.roblox.com/t/plugin-bubble-chat-customizer-easily-customize-your-games-bubble-chat-with-live-preview/924376) | - | Easily customize your game's bubble chat with live preview, 180 likes, last reply 2026 | Check page |
-| [Neat GUI-Based Purchase Prompters](https://devforum.roblox.com/t/neat-gui-based-purchase-prompters-for-clothing-and-ugc/1451975) | - | For Clothing and UGC, 179 likes, last reply 2024 | Check page |
-| [Figma Importer Assistant (one-click Figma -) Studio sync)](https://devforum.roblox.com/t/free-figma-importer-assistant-one-click-figma-studio-sync/2961561) | - | Features Figma Importer Assistant comes with two modes: sync and opportunistic, each with their, 177 likes, last reply 2026 | Check page |
-| [FREE! Full Game Cartoon UI Pack V2! {PSD & ROBLOX FILE}](https://devforum.roblox.com/t/free-full-game-cartoon-ui-pack-v2-psd-roblox-file/900668) | - | This time it includes the .RBXL file s, 175 likes, last reply 2026 | Check page |
-| [Re:Notify (V1)](https://devforum.roblox.com/t/renotify-v1-simple-clean-notifications-framework/2749009) | - | Simple & Clean Notifications Framework, 172 likes, last reply 2026 | Check page |
-| [Powerful RichText Editor](https://devforum.roblox.com/t/powerful-richtext-editor/1711382) | - | 171 likes, last reply 2025 | Check page |
-| [Material Icons (+1400)](https://devforum.roblox.com/t/plugin-material-icons-1400/906640) | - | you can add imagelabel by just clicking Insert button all icons are processed by PixelFix, 171 likes, last reply 2026 | Check page |
-| [.fnt file to image labels (Custom fonts in Studio)](https://devforum.roblox.com/t/fnt-file-to-image-labels-custom-fonts-in-studio/1684543) | - | This is my approach to allowing custom font files in Roblox, 170 likes, last reply 2026 | Check page |
-| [Dialogue Kit V2 // An easy way to create interactive Dialogues & Event](https://devforum.roblox.com/t/dialogue-kit-v2-an-easy-way-to-create-interactive-dialogues-events/3106134) | - | An easy way to create interactive Dialogues and Events in your Experience, 169 likes, last reply 2025 | Check page |
-| [Rojo UI](https://devforum.roblox.com/t/rojo-ui-a-roblox-style-explorer-properties-view-for-visual-studio-code/635966) | - | A Roblox-style explorer & properties view for Visual Studio Code, 162 likes, last reply 2023 | Check page |
-| [UIParticle](https://devforum.roblox.com/t/uiparticle-a-ui-particle-emitter/1831434) | - | A UI Particle Emitter, 158 likes, last reply 2024 | Check page |
-| [Overhead Rank GUI](https://devforum.roblox.com/t/overhead-rank-gui/470651) | - | 158 likes, last reply 2022 | Check page |
-| [Millions of Royalty-Free Icons](https://devforum.roblox.com/t/millions-of-royalty-free-icons/458848) | - | 153 likes, last reply 2024 | Check page |
-| [UI Shadows 4.3](https://devforum.roblox.com/t/ui-shadows-43-a-lot-of-shadows-for-ui/2607630) | - | A lot of Shadows for UI, 153 likes, last reply 2026 | Check page |
-| [Open Sourced Inventory/Backpack system](https://devforum.roblox.com/t/open-sourced-inventorybackpack-system/405675) | - | The current default Roblox backpack has a max of 10 slots, 149 likes, last reply 2024 | Check page |
-| [Shime // Shimmer for GuiObjects](https://devforum.roblox.com/t/shime-shimmer-for-guiobjects/2272199) | - | About Shime is a module that allows you to create a shimmer effect on any GuiObject easily, 147 likes, last reply 2025 | Check page |
-| [Text Editor](https://devforum.roblox.com/t/text-editor-make-editing-text-fields-much-easier/684771) | - | Make editing "Text" fields much easier, 145 likes, last reply 2023 | Check page |
-| [Dialogue Kit V2.5 // Fast, Easy Interactive Dialogues and Events](https://devforum.roblox.com/t/dialogue-kit-v25-fast-easy-interactive-dialogues-and-events/3548230) | - | Fast, Easy Interactive Dialogues and Events, 143 likes, last reply 2026 | Check page |
-| [Cartoony UI pack](https://devforum.roblox.com/t/cartoony-ui-pack-free/579376) | - | But anyway, here’s the download link and a preview of it, 141 likes, last reply 2020 | Check page |
-| [StoreUI, an animated modern gamepass store UI](https://devforum.roblox.com/t/free-storeui-an-animated-modern-gamepass-store-ui/632073) | - | StoreUI is a modern UI which can be configured to your own gamepasses easily, 138 likes, last reply 2021 | Check page |
-| [Seam](https://devforum.roblox.com/t/v20-seam-beautiful-code-for-ui-and-gameplay/3869559) | - | Beautiful code for UI and gameplay, 138 likes, last reply 2026 | Check page |
-| [Objectual UI Blur](https://devforum.roblox.com/t/objectual-ui-blur-12-revision-2/3626057) | - | My version is structured as a single, type-safe module with around 170 lines of code, 137 likes, last reply 2026 | Check page |
-| [Sticker System](https://devforum.roblox.com/t/1011-sticker-system-animated-emotes-overhead-popups-live-reaction-gui-wheel-selection-and-more/4404672) | - | Animated emotes, overhead popups, live reaction GUI, wheel selection and more, 137 likes, last reply 2026 | Check page |
-| [UIEDITOR](https://devforum.roblox.com/t/uieditor-completely-remade-ui-editor-disables-default-editor/1621666) | - | Completely remade ui editor: disables default editor, 133 likes, last reply 2024 | Check page |
-| [dat.GUI](https://devforum.roblox.com/t/datgui-a-lightweight-graphical-user-interface-and-controller-library/817209) | - | A lightweight graphical user interface and controller library, 129 likes, last reply 2023 | Check page |
-| [Free Gamepass & Badge Icons Pack](https://devforum.roblox.com/t/free-gamepass-badge-icons-pack-vectors-included-100-icons/4603719) | - | Vectors included, 128 likes, last reply 2026 | Check page |
-| [MaterialR](https://devforum.roblox.com/t/materialr-ui-framework/330396) | - | UI Framework, 128 likes, last reply 2020 | Check page |
-| [Cascade UI Animator](https://devforum.roblox.com/t/233-cascade-ui-animator-a-keyframe-based-ui-animator-try-the-free-version/4186565) | - | A Keyframe based UI Animator - Try the free version, 127 likes, last reply 2026 | Check page |
-| [Twinkle](https://devforum.roblox.com/t/twinkle-free-powerful-ui-animator-module/4512304) | - | Free, powerful UI animator module, 126 likes, last reply 2026 | Check page |
-| [DevChat](https://devforum.roblox.com/t/devchat-communicate-using-roblox-studio/1398148) | - | Communicate using Roblox Studio, 126 likes, last reply 2021 | Check page |
-| [VoiceChatSDK](https://devforum.roblox.com/t/voicechatsdk-mute-unmute-set-volume-more/1827641) | - | Mute, Unmute, Set Volume & More, 122 likes, last reply 2024 | Check page |
+| [TopbarPlus](https://devforum.roblox.com/t/topbarplus-v350-construct-topbar-icons-with-ease-customise-them-with-themes-dropdowns-captions-labels-and-more/1017485) | - | Creates customizable topbar icons with themes, dropdowns, captions, and labels, 4,585 likes, last reply 2026 | Check page |
+| [Vanilla](https://devforum.roblox.com/t/vanilla-3-the-pragmatic-icon-set-for-roblox-studio/935745) | - | Custom icon pack designed for Roblox Studio interfaces, 3,086 likes, last reply 2026 | Check page |
+| [AutoScale Lite](https://devforum.roblox.com/t/plugin-autoscale-lite-for-guis-scale-your-ui/217704) | - | Studio plugin converting GUI dimensions between scale and offset with constraints, 1,240 likes, last reply 2026 | Check page |
+| [Iris](https://devforum.roblox.com/t/iris-immediate-mode-ui-library-based-on-dear-imgui/2302802) | - | Immediate mode GUI library modeled after Dear ImGui for debug tools, 1,152 likes, last reply 2026 | Check page |
+| [Satchel](https://devforum.roblox.com/t/satchel-open-source-modern-backpack-system/2451549) | - | Custom backpack system for Roblox games, 1,028 likes, last reply 2026 | Check page |
+| [Text+](https://devforum.roblox.com/t/text-custom-fonts-advanced-control/3521684) | - | Text rendering library supporting custom fonts and display control, 953 likes, last reply 2026 | Check page |
+| [Dialogue system and node editor](https://devforum.roblox.com/t/advanced-dialogue-system-node-editor/1526346) | - | Customizable conversation system paired with a visual graph editor, 912 likes, last reply 2026 | Check page |
+| [Proximity Prompt Customizer](https://devforum.roblox.com/t/proximity-prompt-customizer/1663458) | - | Allows developers to customize Roblox proximity prompts, 791 likes, last reply 2026 | Check page |
+| [Screen3D](https://devforum.roblox.com/t/screen3d-a-3d-ui-framework-that-just-works/3273671) | - | Creates 3D UI without manual RenderStepped loops or offsets, 669 likes, last reply 2026 | Check page |
+| [Rbx Gui](https://devforum.roblox.com/t/gui-components-library/719287) | - | Library providing common UI components with example place files, 638 likes, last reply 2025 | Check page |
+| [Cartoon UI Pack](https://devforum.roblox.com/t/free-cartoon-ui-pack/219831) | - | Provides cartoon style interface assets for Roblox games, 616 likes, last reply 2026 | Check page |
+| [Plum's Minimap](https://devforum.roblox.com/t/plums-minimap-rotating-map-bordersnapping-blips-and-more/986298) | - | Displays a rotating map with border snapping blips, 605 likes, last reply 2025 | Check page |
+| [ezVisualz](https://devforum.roblox.com/t/ezvisualz-uigradient-and-uistroke-effects-made-easy/2470313) | - | Library for adding UIGradient and UIStroke effects with presets, 588 likes, last reply 2026 | Check page |
+| [Circular progress model](https://devforum.roblox.com/t/circularradial-progress/454443) | - | Displays circular radial progress indicators as a Roblox model, 539 likes, last reply 2026 | Check page |
+| [NumberSpinner](https://devforum.roblox.com/t/numberspinner-module/1105961) | - | Module that automatically updates number spinners using proxies, 502 likes, last reply 2025 | Check page |
+| [SliderService](https://devforum.roblox.com/t/sliderservice-create-easy-and-functional-sliders/1597785) | - | Module for creating custom sliders in Roblox, 500 likes, last reply 2026 | Check page |
+| [Epic UI Pack](https://devforum.roblox.com/t/updated-plugin-epic-ui-pack-user-interface-assets/2206337) | - | Studio plugin offering hundreds of predesigned user interface elements, 440 likes, last reply 2026 | Check page |
+| [NovaChat](https://devforum.roblox.com/t/novachat-v107-chat-update-part-2-a-modern-feature-rich-chat-replacement-update/4513813) | - | Replaces default Roblox chat with custom channels and commands, 437 likes, last reply 2026 | Check page |
+| [Banner Notify](https://devforum.roblox.com/t/product-banner-notify-best-way-to-notify/2212832) | - | Displays banner notifications with a header, description, and animated icon, 408 likes, last reply 2026 | Check page |
+| [Draggable GUI module](https://devforum.roblox.com/t/simple-module-for-creating-draggable-gui-elements/230678) | - | Replaces the deprecated Draggable property for GUI objects, 395 likes, last reply 2025 | Check page |
+| [Isometric Minimap Creator](https://devforum.roblox.com/t/release-isometric-minimap-creator/153476) | - | Creates and renders isometric maps for Roblox games, 380 likes, last reply 2018 | Check page |
+| [UIStrokeAdjuster](https://devforum.roblox.com/t/uistrokeadjuster-properly-scale-your-uistrokes/1889014) | - | Scales UIStroke thickness relative to screen resolution and camera, 376 likes, last reply 2025 | Check page |
+| [Radial Sprite Sheet Generator](https://devforum.roblox.com/t/radial-sprite-sheet-generator-for-circular-progress-indicators/136282) | - | Web app that generates circular progress indicators from source images, 374 likes, last reply 2023 | Check page |
+| [Fluency Icon Library](https://devforum.roblox.com/t/fluency-icon-library-smooth-outline-icons-2k-icons/2038503) | - | Provides two thousand outlined, colored, and 3D Microsoft icons, 370 likes, last reply 2026 | Check page |
+| [Social Chat](https://devforum.roblox.com/t/social-chat-enhance-your-experience-with-spectacular-social-chat-features/1921616) | - | Adds chat features for player socializing in Roblox games, 355 likes, last reply 2024 | Check page |
+| [EchoChat](https://devforum.roblox.com/t/echochat-custom-chat-gui/1306301) | - | Custom chat GUI inspired by Discord and Roblox, 353 likes, last reply 2026 | Check page |
+| [NeoHotbar](https://devforum.roblox.com/t/neohotbar-a-modern-customizable-backpack/2738850) | - | Customizable backpack and hotbar supporting full UI overriding, 346 likes, last reply 2026 | Check page |
+| [UI Releases Collection](https://devforum.roblox.com/t/open-source-ui-releases/221186) | - | Collection with a Material account page, feedback system, and UI kit, 345 likes, last reply 2021 | Check page |
+| [UI Blur](https://devforum.roblox.com/t/ui-blur-automatic/2402850) | - | Applies automatic direct blurring with configurable intensity to interfaces, 334 likes, last reply 2026 | Check page |
+| [Proximity Prompt Pack](https://devforum.roblox.com/t/proximity-prompt-pack-wip/944554) | - | Collection of Roblox models built with proximity prompts, 333 likes, last reply 2021 | Check page |
+| [UI Tools](https://devforum.roblox.com/t/ui-tools-the-all-in-one-interface-design-solution/2166473) | - | Plugin with unit conversion, anchor editor, and custom properties widget, 314 likes, last reply 2026 | Check page |
+| [Parallax Corrected SurfaceGUIs](https://devforum.roblox.com/t/parallax-corrected-3d-surfaceguis/3148539) | - | Module creating fake 3D depth with ImageLabels and Frames, 298 likes, last reply 2026 | Check page |
+| [Custom Bubble Chat](https://devforum.roblox.com/t/open-sourced-custom-bubble-chat/470667) | - | Replaces default bubble chat with a custom implementation, 295 likes, last reply 2021 | Check page |
+| [Team Chat Revived](https://devforum.roblox.com/t/team-chat-revived-stable/3437049) | - | Studio plugin restoring deprecated team chat with typing indicators, 294 likes, last reply 2026 | Check page |
+| [Xocoatl](https://devforum.roblox.com/t/plugin-xocoatl-animate-your-ui-elements-with-keyframes-free/4514586) | - | UI animator plugin with keyframe timelines, easing, particles, and layout tools, 288 likes, last reply 2026 | Check page |
+| [RoUI2](https://devforum.roblox.com/t/roui2-gui-animations-made-simple/1164565) | - | Creates 2D GUI animations without manually writing multiple tweens, 277 likes, last reply 2022 | Check page |
+| [ContextActionUtility](https://devforum.roblox.com/t/easy-mobile-buttons-contextactionutility/804219) | - | Module for creating mobile buttons in Roblox games, 276 likes, last reply 2026 | Check page |
+| [RoUI3](https://devforum.roblox.com/t/roui3-create-beautiful-complex-ui-animations/2077085) | - | Studio plugin for creating complex animations for Roblox GUIs, 275 likes, last reply 2026 | Check page |
+| [LegacyChat TextChatService Port](https://devforum.roblox.com/t/legacychat-ported-to-textchatservice/3322626) | - | Full port of the older chat system using the task library, 264 likes, last reply 2026 | Check page |
+| [Hologram](https://devforum.roblox.com/t/hologram-robloxs-first-3d-proximityprompt-system-from-games-like-detroit-become-human-v021/3421356) | - | Provides a 3D ProximityPrompt system for Roblox games, 260 likes, last reply 2026 | Check page |
+| [Custom Inventory System](https://devforum.roblox.com/t/custom-inventory-or-backpack/1941903) | - | Client side backpack and inventory model for Roblox, 258 likes, last reply 2026 | Check page |
+| [ExpressivePrompts](https://devforum.roblox.com/t/expressiveprompts-customizable-proximityprompt-ui-with-animation-sound-and-more/4513598) | - | Customizable ProximityPrompt UI library with animations and sound, 255 likes, last reply 2026 | Check page |
+| [BanGUI](https://devforum.roblox.com/t/bangui-easily-punish-players/1101130) | - | Interface model for punishing and banning players using EZBAN, 250 likes, last reply 2021 | Check page |
+| [Emitter2D](https://devforum.roblox.com/t/emitter2d-convert-any-particleemitter-to-2d-with-the-click-of-a-button/3742009) | - | Plugin and module converting ParticleEmitters into 2D UI particles, 244 likes, last reply 2026 | Check page |
+| [Lucide Icon Picker](https://devforum.roblox.com/t/lucide-icon-picker-%E2%80%94-beautiful-open-source-and-free-icons-for-your-work/1507946) | - | Community port providing open source icons for Roblox projects, 242 likes, last reply 2025 | Check page |
+| [Custom Fonts Module](https://devforum.roblox.com/t/custom-fonts-module-cfm/2814574) | - | Generates text rendered with user supplied fonts in Roblox, 231 likes, last reply 2026 | Check page |
+| [GuiCollisionService](https://devforum.roblox.com/t/v30-guicollisionservice-gui-collisions-done-right/1370948) | - | Detects collisions between GUI elements in Roblox, 229 likes, last reply 2025 | Check page |
+| [Classic Instance Icons Pack](https://devforum.roblox.com/t/classic-instance-icons-pack-for-design-refresh/2034892) | - | Zip pack restoring classic Instance icons in Roblox Studio, 225 likes, last reply 2025 | Check page |
+| [HyperText](https://devforum.roblox.com/t/hypertext-v431-easily-add-animations-effects-more-to-text-with-this-rich-text-module/4176619) | - | Rich text module for rendering styled text with animations and effects, 219 likes, last reply 2026 | Check page |
+| [EzUISprings](https://devforum.roblox.com/t/ezuisprings-simple-ui-movement-module/2456446) | - | Module for animating UI movement in Roblox games, 209 likes, last reply 2025 | Check page |
+| [OpenTextChatService](https://devforum.roblox.com/t/opentextchatservice-open-source-implementation-of-textchatservice/3605944) | - | Client side reimplementation of default chat using the TextChatService API, 205 likes, last reply 2026 | Check page |
+| [Heightmaster](https://devforum.roblox.com/t/heightmaster-a-way-to-convert-heightmaps-and-texturemaps-into-terrain/228585) | - | Plugin that converts heightmaps and texturemaps into Roblox terrain, 196 likes, last reply 2020 | Check page |
+| [Figma to Roblox](https://devforum.roblox.com/t/figma-to-roblox-beta/2272099) | - | Plugin that exports UI designs from Figma into Studio, 190 likes, last reply 2023 | Check page |
+| [Sketch](https://devforum.roblox.com/t/plugin-sketch-a-figma-like-ui-editor-for-roblox-studio-v177/4570888) | - | Visual UI editor plugin for Roblox Studio, 189 likes, last reply 2026 | Check page |
+| [Liquid Glass](https://devforum.roblox.com/t/%F0%9F%9B%A0%EF%B8%8Fliquid-glass-ui-blur-is-a-thing-of-the-past%F0%9F%9B%A0%EF%B8%8F/4416219) | - | Applies mesh based UI blur effects without modifying existing interfaces, 188 likes, last reply 2026 | Check page |
+| [Moon's Main Menu UI](https://devforum.roblox.com/t/moons-main-menu-ui/2047644) | - | Premade GUI template for game main menus, 186 likes, last reply 2025 | Check page |
+| [All Roblox Icons](https://devforum.roblox.com/t/all-roblox-icons/1071414) | - | Folder containing built in icons extracted from Roblox, 185 likes, last reply 2023 | Check page |
+| [Bubble Chat Customizer](https://devforum.roblox.com/t/plugin-bubble-chat-customizer-easily-customize-your-games-bubble-chat-with-live-preview/924376) | - | Plugin for changing bubble chat colors and fonts with live preview, 180 likes, last reply 2026 | Check page |
+| [GUI Purchase Prompters](https://devforum.roblox.com/t/neat-gui-based-purchase-prompters-for-clothing-and-ugc/1451975) | - | System for selling clothing and UGC items in games, 179 likes, last reply 2024 | Check page |
+| [Figma Importer Assistant](https://devforum.roblox.com/t/free-figma-importer-assistant-one-click-figma-studio-sync/2961561) | - | Imports and syncs Figma designs into Studio with two modes, 177 likes, last reply 2026 | Check page |
+| [Full Game Cartoon UI Pack](https://devforum.roblox.com/t/free-full-game-cartoon-ui-pack-v2-psd-roblox-file/900668) | - | Includes PSD and RBXL files of cartoon interface assets, 175 likes, last reply 2026 | Check page |
+| [Re:Notify](https://devforum.roblox.com/t/renotify-v1-simple-clean-notifications-framework/2749009) | - | Framework for displaying notifications in Roblox games, 172 likes, last reply 2026 | Check page |
+| [RichText Editor](https://devforum.roblox.com/t/powerful-richtext-editor/1711382) | - | Studio plugin for editing RichText tags on text classes, 171 likes, last reply 2025 | Check page |
+| [Material Icons](https://devforum.roblox.com/t/plugin-material-icons-1400/906640) | - | Plugin inserting over 1400 PixelFix processed ImageLabel icons without dark outlines, 171 likes, last reply 2026 | Check page |
+| [FNT to ImageLabel Converter](https://devforum.roblox.com/t/fnt-file-to-image-labels-custom-fonts-in-studio/1684543) | - | Converts .fnt font files into ImageLabels for custom Studio fonts, 170 likes, last reply 2026 | Check page |
+| [Dialogue Kit](https://devforum.roblox.com/t/dialogue-kit-v2-an-easy-way-to-create-interactive-dialogues-events/3106134) | - | Creates interactive dialogues and events in Roblox experiences, 169 likes, last reply 2025 | Check page |
+| [Rojo UI](https://devforum.roblox.com/t/rojo-ui-a-roblox-style-explorer-properties-view-for-visual-studio-code/635966) | - | Visual Studio Code extension adding Roblox style explorer and properties views, 162 likes, last reply 2023 | Check page |
+| [UIParticle](https://devforum.roblox.com/t/uiparticle-a-ui-particle-emitter/1831434) | - | Replicates ParticleEmitter behavior for 2D GUI elements, 158 likes, last reply 2024 | Check page |
+| [Overhead Rank GUI](https://devforum.roblox.com/t/overhead-rank-gui/470651) | - | Scripted overhead display showing player ranks for group games, 158 likes, last reply 2022 | Check page |
+| [UI Shadows](https://devforum.roblox.com/t/ui-shadows-43-a-lot-of-shadows-for-ui/2607630) | - | Creates shadow effects for user interface elements in one click, 153 likes, last reply 2026 | Check page |
+| [Inventory and Backpack System](https://devforum.roblox.com/t/open-sourced-inventorybackpack-system/405675) | - | Replaces the default 10 slot Roblox backpack with customizable slots, 149 likes, last reply 2024 | Check page |
+| [Shime](https://devforum.roblox.com/t/shime-shimmer-for-guiobjects/2272199) | - | Module that adds animated gradient shimmer effects to GuiObjects, 147 likes, last reply 2025 | Check page |
+| [Text Editor](https://devforum.roblox.com/t/text-editor-make-editing-text-fields-much-easier/684771) | - | Studio plugin offering a larger workspace for editing UI Text properties, 145 likes, last reply 2023 | Check page |
+| [Cartoony UI Pack](https://devforum.roblox.com/t/cartoony-ui-pack-free/579376) | - | Downloadable pack of cartoon styled interface graphics, 141 likes, last reply 2020 | Check page |
+| [StoreUI](https://devforum.roblox.com/t/free-storeui-an-animated-modern-gamepass-store-ui/632073) | - | Configurable animated interface for gamepass stores with transitions, 138 likes, last reply 2021 | Check page |
+| [Seam](https://devforum.roblox.com/t/v20-seam-beautiful-code-for-ui-and-gameplay/3869559) | - | Library for writing UI and gameplay code declaratively, 138 likes, last reply 2026 | Check page |
+| [Objectual UI Blur](https://devforum.roblox.com/t/objectual-ui-blur-12-revision-2/3626057) | - | Single type safe module for applying blur effects to UI, 137 likes, last reply 2026 | Check page |
+| [Sticker System](https://devforum.roblox.com/t/1011-sticker-system-animated-emotes-overhead-popups-live-reaction-gui-wheel-selection-and-more/4404672) | - | Animated emotes, overhead popups, reaction GUI, and wheel placement modes, 137 likes, last reply 2026 | Check page |
+| [Aeroooo UI](https://devforum.roblox.com/t/uieditor-completely-remade-ui-editor-disables-default-editor/1621666) | - | Replacement Studio UI editor that disables the default editor, 133 likes, last reply 2024 | Check page |
+| [dat.GUI](https://devforum.roblox.com/t/datgui-a-lightweight-graphical-user-interface-and-controller-library/817209) | - | Controller interface library for modifying variables and calling functions live, 129 likes, last reply 2023 | Check page |
+| [Gamepass and Badge Icons Pack](https://devforum.roblox.com/t/free-gamepass-badge-icons-pack-vectors-included-100-icons/4603719) | - | Includes over 100 styled gamepass, badge, and bonus vector icons, 128 likes, last reply 2026 | Check page |
+| [MaterialR](https://devforum.roblox.com/t/materialr-ui-framework/330396) | - | UI framework with built in elements for creating interface libraries, 128 likes, last reply 2020 | Check page |
+| [Cascade UI Animator](https://devforum.roblox.com/t/233-cascade-ui-animator-a-keyframe-based-ui-animator-try-the-free-version/4186565) | - | Timeline editor for creating reusable keyframe animations for Roblox UI, 127 likes, last reply 2026 | Check page |
+| [Twinkle](https://devforum.roblox.com/t/twinkle-free-powerful-ui-animator-module/4512304) | - | UI animation module designed to remove boilerplate tween code, 126 likes, last reply 2026 | Check page |
+| [DevChat](https://devforum.roblox.com/t/devchat-communicate-using-roblox-studio/1398148) | - | Studio plugin for real time messaging with other developers, 126 likes, last reply 2021 | Check page |
+| [VoiceChatSDK](https://devforum.roblox.com/t/voicechatsdk-mute-unmute-set-volume-more/1827641) | - | Controls voice chat features including muting, unmuting, and volume, 122 likes, last reply 2024 | Check page |
 | [Purse](https://github.com/ryanlua/purse) | ryanlua | A CoreGui-decoupled fork of Roblox's default backpack, 23 stars | Apache-2.0 |
 | [Satchel](https://github.com/ryanlua/satchel) | ryanlua | A modern alternative to Roblox's default backpack, 149 stars | MPL-2.0 |
-| [TopbarPlus](https://github.com/1ForeverHD/TopbarPlus) | 1ForeverHD | Construct dynamic and intuitive topbar icons. Enhance the appearance and behaviour of these ico, 260 stars | Check page |
+| [TopbarPlus](https://github.com/1ForeverHD/TopbarPlus) | 1ForeverHD | Construct dynamic and intuitive topbar icons. Enhance the appearance and behaviour of these, 260 stars | Check page |
 | [Lydie](https://github.com/7kayoh/Lydie) | 7kayoh | Beautiful UI components for Fusion, 30 stars | Check page |
 | [OnyxUI](https://github.com/loneka/onyx-ui) | loneka | Quick, customizable components for Fusion, 60 stars | MIT |
 | [fluid](https://github.com/ffrostfall/fluid) | ffrostfall | A declarative UI framework for Roblox, 45 stars | MIT |
 | [Fusion](https://github.com/dphfox/Fusion) | dphfox | Futuristic Luau for every universe, 837 stars | MIT |
 | [React Luau](https://github.com/Roblox/react-luau) | Roblox | A comprehensive, but not exhaustive, translation of ReactJS 17.x into Luau. This is a read-only, 611 stars | MIT |
 | [Vide](https://github.com/centau/vide) | centau | A reactive Luau library for creating UI, 377 stars | MIT |
-| [GitHub repo](https://github.com/nidorx/roblox-dat-gui) | nidorx | A lightweight graphical user interface and controller library that allows you to easily manipul, 18 stars | MIT |
+| [GitHub repo](https://github.com/nidorx/roblox-dat-gui) | nidorx | A lightweight graphical user interface and controller library that allows you to easily, 18 stars | MIT |
 | [GitHub](https://github.com/ok-nick/LayoutUtil) | ok-nick | A Luau library for managing UILayouts, 19 stars | Check page |
 | [GitHub repo](https://github.com/arch4ic/rblxguilib) | arch4ic | easy to use gui elements for plugin widgets, 20 stars | Apache-2.0 |
-| [Iris](https://github.com/SirMallard/Iris) | SirMallard | Iris is an Immediate-Mode GUI Library for Roblox for creating debug and visualisation UI and to, 376 stars | MIT |
+| [Iris](https://github.com/SirMallard/Iris) | SirMallard | Iris is an Immediate-Mode GUI Library for Roblox for creating debug and visualisation UI, 376 stars | MIT |
 | [steal-a-template](https://github.com/imafreakandyalldontknowit67/steal-a-template) | imafreakandyalldontknowit67 | Free Roblox asset packs for developers and their AI agents. Editable UI kits first. Models, VFX, 13 stars | MIT |
-| [Stud-UI-Clean-Roblox](https://github.com/TemporaryLooker22/Stud-UI-Clean-Roblox) | TemporaryLooker22 | Stud UI Clean Roblox: Agent Skill + tested Luau kit to build Roblox UI in the chunky 3D stud si, 133 stars | MIT |
+| [Stud-UI-Clean-Roblox](https://github.com/TemporaryLooker22/Stud-UI-Clean-Roblox) | TemporaryLooker22 | Stud UI Clean Roblox: Agent Skill + tested Luau kit to build Roblox UI in the chunky 3D stud, 133 stars | MIT |
 | [Free Icon Pack](https://gvesster.itch.io/free-icon-pack) | gvesster | Free on itch.io | Check page |
 | [1,340 All-Purpose Minimal Game Icons](https://sungraphica.itch.io/minimal-game-icons-pack) | sungraphica | Free on itch.io | Check page |
 | [Free Icon Pack by zxgly](https://zxgly.itch.io/icon-pack) | zxgly | Free on itch.io | Check page |
@@ -576,83 +583,83 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 
 | Name | By | Details | License |
 |---|---|---|---|
-| [ProfileService](https://devforum.roblox.com/t/save-your-player-data-with-profileservice-datastore-module/667805) | - | 3,635 likes, last reply 2025 | Check page |
-| [Raycast Hitbox 4.01](https://devforum.roblox.com/t/raycast-hitbox-401-for-all-your-melee-needs/374482) | - | For all your melee needs, 3,317 likes, last reply 2026 | Check page |
-| [FastCast](https://devforum.roblox.com/t/making-a-combat-game-with-ranged-weapons-fastcast-may-be-the-module-for-you/133474) | - | 3,254 likes, last reply 2026 | Check page |
-| [CanvasDraw](https://devforum.roblox.com/t/canvasdraw-a-fast-and-powerful-graphics-library-draw-pixels-lines-triangles-readmodify-image-data-and-much-more/1624633) | - | A fast and powerful graphics library, 1,547 likes, last reply 2026 | Check page |
-| [SimplePath](https://devforum.roblox.com/t/simplepath-pathfinding-module/1196762) | - | Pathfinding Module, 900 likes, last reply 2026 | Check page |
-| [Packet](https://devforum.roblox.com/t/packet-networking-library/3573907) | - | Networking library, 785 likes, last reply 2026 | Check page |
-| [VoxBreaker](https://devforum.roblox.com/t/voxbreaker-an-oop-voxel-destruction-module/2935099) | - | An OOP Voxel Destruction module, 784 likes, last reply 2026 | Check page |
-| [BridgeNet](https://devforum.roblox.com/t/bridgenet-insanely-optimized-easy-to-use-networking-library-full-of-utilities-now-with-roblox-ts-v199-beta/1909935) | - | Insanely optimized, easy-to-use networking library full of utilities, now with roblox-ts!:, 777 likes, last reply 2025 | Check page |
-| [Suphi's DataStore Module](https://devforum.roblox.com/t/suphis-datastore-module/2425597) | - | 750 likes, last reply 2025 | Check page |
-| [ReplicaService](https://devforum.roblox.com/t/replicate-your-states-with-replicaservice-networking-system/894736) | - | Madwork - ReplicaService ReplicaService on GitHub ReplicaSe, 748 likes, last reply 2024 | Check page |
-| [ClientCast](https://devforum.roblox.com/t/v2-clientcast-a-client-based-hitbox-system/895217) | - | A Client-based Hitbox System, 718 likes, last reply 2026 | Check page |
-| [Chrono](https://devforum.roblox.com/t/chrono-drop-in-custom-physics-replication-library/3873294) | - | Drop-in custom physics replication library, 712 likes, last reply 2026 | Check page |
-| [BloxyLibrary](https://devforum.roblox.com/t/bloxylibrary-collection-of-high-quality-and-safe-development-resources/913536) | - | Collection of high-quality and safe development resources, 635 likes, last reply 2025 | Check page |
-| [BridgeNet2, v1.0.0](https://devforum.roblox.com/t/bridgenet2-v100-a-blazing-fast-networking-library-for-roblox/2189165) | - | A blazing fast networking library for Roblox, 617 likes, last reply 2026 | Check page |
-| [Replica](https://devforum.roblox.com/t/replica-server-to-client-state-replication-module/3216980) | - | Server to client state replication, 576 likes, last reply 2026 | Check page |
-| [FastCast2](https://devforum.roblox.com/t/fastcast2-an-improved-version-of-fastcast-with-parallel-scripting-more-extensions-and-statically-typed-a-powerful-modern-projectile-library/4093890) | - | An improved version of FastCast with Parallel scripting, more extensions, and statically t, 567 likes, last reply 2026 | Check page |
-| [Tween+](https://devforum.roblox.com/t/v2-tween-advanced-performant-tweening/3599638) | - | Advanced & performant tweening, 497 likes, last reply 2026 | Check page |
-| [ByteNet](https://devforum.roblox.com/t/bytenet-advanced-networking-library-w-buffer-serialization-strict-luau-absurd-optimization-and-rbxts-support-043/2733365) | - | Advanced networking library w/ buffer serialization, strict Luau, absurd optimization, and, 482 likes, last reply 2026 | Check page |
-| [TweenService V2](https://devforum.roblox.com/t/tweenservice-v2/199815) | - | TweenService V2 is a module that helps with efficiently replicating tweens between the server and client, 474 likes, last reply 2023 | Check page |
-| [Text compression](https://devforum.roblox.com/t/text-compression/163637) | - | It’s based on the LZW algorithm and uses the 127 different characters from /1 to /127 that datastores support, 446 likes, last reply 2025 | Check page |
-| [VPF Replay Module](https://devforum.roblox.com/t/vpf-replay-module/523112) | - | 418 likes, last reply 2025 | Check page |
-| [Warp](https://devforum.roblox.com/t/warp-very-fast-powerful-networking-library/2779813) | - | very fast & powerful networking library, 411 likes, last reply 2026 | Check page |
-| [ShapecastHitbox](https://devforum.roblox.com/t/shapecasthitbox-for-all-your-melee-needs-v025/3624241) | - | For all your melee needs, 396 likes, last reply 2026 | Check page |
-| [Graph Module- Easily draw graphs of your data](https://devforum.roblox.com/t/graph-module-easily-draw-graphs-of-your-data/828982) | - | 387 likes, last reply 2026 | Check page |
-| [Image Clipping Module](https://devforum.roblox.com/t/image-clipping-module/293014) | - | One of my smaller projects, but useful enough to share, 365 likes, last reply 2025 | Check page |
-| [Spring-driven motion](https://devforum.roblox.com/t/spring-driven-motion-spr/714728) | - | spr, 365 likes, last reply 2026 | Check page |
-| [Signal+](https://devforum.roblox.com/t/signal-super-fast-elegant-signals/3552231) | - | Super fast & elegant signals, 365 likes, last reply 2026 | Check page |
-| [WCS](https://devforum.roblox.com/t/25-wcs-a-combat-system-framework/2843521) | - | A combat system framework, 356 likes, last reply 2026 | Check page |
-| [BetterReplication](https://devforum.roblox.com/t/betterreplication-vastly-improve-your-combat-experience-by-fighting-lag/3260027) | - | Vastly improve your combat experience by fighting LAG, 342 likes, last reply 2026 | Check page |
-| [HitboxClass](https://devforum.roblox.com/t/hitboxclass-v11b-a-powerful-oop-based-hitbox-module/2790395) | - | v1.1B: A Powerful OOP-based Hitbox Module, 341 likes, last reply 2026 | Check page |
-| [EasyNetwork](https://devforum.roblox.com/t/easynetwork-creates-remote-functionsevents-for-you-so-you-dont-have-to/571258) | - | Creates remote functions/events for you so you don't have to, 333 likes, last reply 2025 | Check page |
-| [Jecs](https://devforum.roblox.com/t/jecs-optimizing-declarative-scene-graphs-with-ecs/3263203) | - | Optimizing declarative scene graphs with ECS, 328 likes, last reply 2026 | Check page |
-| [FormatNumber](https://devforum.roblox.com/t/311-formatnumber-a-module-for-formatting-numbers/527979) | - | A module for formatting numbers, 325 likes, last reply 2026 | Check page |
-| [TimeModule](https://devforum.roblox.com/t/timemodule-reverse-and-speed-upslow-down-time-with-ease/794554) | - | Reverse and speed up/slow down time with ease, 311 likes, last reply 2025 | Check page |
-| [QuickNet v0.4.0](https://devforum.roblox.com/t/quicknet-v040-up-to-10x-faster-than-remoteevents-drop-in-networking-library/4624342) | - | Up to 10x Faster than RemoteEvents: Drop-in Networking Library, 311 likes, last reply 2026 | Check page |
-| [Rotated Region 3 Module](https://devforum.roblox.com/t/rotated-region-3-module/334068) | - | 290 likes, last reply 2021 | Check page |
-| [Physics Based Spring Module V2.0](https://devforum.roblox.com/t/physics-based-spring-module-v20/1287742) | - | This module creates a general solution to a second order differential equation given some inputs, 287 likes, last reply 2026 | Check page |
-| [VoxelDestruct 2.1](https://devforum.roblox.com/t/voxeldestruct-21-voxelated-destruction-physics-with-greedy-meshing-hitboxes-and-more/3044264) | - | Voxelated destruction physics with greedy meshing, hitboxes, and more, 285 likes, last reply 2026 | Check page |
-| [OSGL](https://devforum.roblox.com/t/osgl-editableimage-graphics-library/3066757) | - | EditableImage graphics library, 284 likes, last reply 2025 | Check page |
-| [Jolt](https://devforum.roblox.com/t/jolt-a-high-performance-type-safe-and-developer-friendly-networking-library-for-roblox/4095212) | - | A high-performance, type-safe, and developer-friendly networking library for Roblox, 282 likes, last reply 2026 | Check page |
-| [NetRay](https://devforum.roblox.com/t/netray-high-performance-roblox-networking-library/3592849) | - | High-Performance Roblox Networking Library, 279 likes, last reply 2026 | Check page |
-| [Blink](https://devforum.roblox.com/t/blink-an-idl-compiler-written-in-luau-for-roblox-buffer-networking-0185/2959671) | - | An IDL compiler written in Luau for ROBLOX buffer networking.: 0.18.5, 270 likes, last reply 2026 | Check page |
-| [SmoothScroll Module](https://devforum.roblox.com/t/smoothscroll-module-superseded-by-roblox-update-421/313619) | - | This module is no longer needed, 259 likes, last reply 2020 | Check page |
-| [BezierPath, an easy to use and optimized spline path module for TD gam](https://devforum.roblox.com/t/bezierpath-an-easy-to-use-and-optimized-spline-path-module-for-td-games-and-general-paths/2742194) | - | Code example local BezierPath = "Path to the module" local Positio, 259 likes, last reply 2025 | Check page |
-| [Bhristt's Bezier Curve Module (Tween support)](https://devforum.roblox.com/t/bhristts-bezier-curve-module-tween-support/1510751) | - | This module can return the position, 254 likes, last reply 2026 | Check page |
-| [Yucon Framework](https://devforum.roblox.com/t/yucon-framework-optimization-organization-and-high-level-security/630895) | - | : Optimization, organization, and high-level security, 251 likes, last reply 2023 | Check page |
-| [Perlin Noise library Module! (4D and octaves!)](https://devforum.roblox.com/t/perlin-noise-library-module-4d-and-octaves/600192) | - | 241 likes, last reply 2026 | Check page |
-| [Sera](https://devforum.roblox.com/t/sera-low-level-schematized-serialization-library/3304206) | - | Low-level schematized serialization library, 234 likes, last reply 2026 | Check page |
-| [ByteNet Max](https://devforum.roblox.com/t/bytenet-max-upgraded-networking-library-w-buffer-serialisation-strict-luau-and-remotefunction-support-v021/3268469) | - | Upgraded networking library w/ buffer serialisation, strict Luau and RemoteFunction suppor, 223 likes, last reply 2026 | Check page |
-| [InventoryMaker](https://devforum.roblox.com/t/inventorymaker-a-framework-to-help-you-create-your-own-inventory-system/3619173) | - | A framework to help you create your own inventory system, 221 likes, last reply 2026 | Check page |
-| [Ceive ImGizmo](https://devforum.roblox.com/t/ceive-imgizmo-a-debug-gizmo-library/2470790) | - | A debug gizmo library, 220 likes, last reply 2025 | Check page |
-| [TweenService Plus+](https://devforum.roblox.com/t/tweenservice-plus-update-v11/716025) | - | Introducing TweenService+, a module that is focused solely on server and client tween replication, 213 likes, last reply 2024 | Check page |
-| [Module3D V6.1 (ViewportFrame Implementation)](https://devforum.roblox.com/t/module3d-v61-viewportframe-implementation/207383) | - | With Roblox’s new ViewportFrames comes a bett, 201 likes, last reply 2025 | Check page |
-| [CullingService V2](https://devforum.roblox.com/t/cullingservice-v2-custom-client-sided-cullingstreaming-module/1343667) | - | Custom Client Sided Culling/Streaming Module, 199 likes, last reply 2025 | Check page |
-| [Misc Scripts & Modules](https://devforum.roblox.com/t/misc-scripts-modules-my-smaller-projects/383771) | - | My smaller projects, 196 likes, last reply 2021 | Check page |
-| [Fastest Cryptography Library for Roblox](https://devforum.roblox.com/t/fastest-cryptography-library-for-roblox/3680271) | - | 193 likes, last reply 2026 | Check page |
-| [LiveCharacter (Module)](https://devforum.roblox.com/t/livecharacter-module-live-characteravatar-updates-while-in-game-no-more-resetting/980376) | - | Live character/avatar updates while in-game, 190 likes, last reply 2021 | Check page |
-| [Smooth Terrain swimming but inside of parts](https://devforum.roblox.com/t/smooth-terrain-swimming-but-inside-of-partsv30/1766401) | - | 189 likes, last reply 2026 | Check page |
-| [ECS-Lua](https://devforum.roblox.com/t/ecs-lua-a-tiny-and-easy-to-use-ecs-entity-component-system-engine/841175) | - | A tiny and easy to use ECS (Entity Component System) engine, 179 likes, last reply 2022 | Check page |
-| [Cross-Server Matchmaking Module](https://devforum.roblox.com/t/cross-server-matchmaking-module/255142) | - | If you encounter any issues my c, 171 likes, last reply 2022 | Check page |
-| [Red](https://devforum.roblox.com/t/red-a-simple-fast-and-powerful-networking-library/2302865) | - | A simple, fast, and powerful networking library, 171 likes, last reply 2026 | Check page |
-| [Time Scale Framework](https://devforum.roblox.com/t/time-scale-framework/861231) | - | Time Scale Framework Summary Ever wanted to speed up time or slow it down, 164 likes, last reply 2025 | Check page |
-| [CameraModule API Public Override](https://devforum.roblox.com/t/cameramodule-api-public-override/835428) | - | Ever since this change developers have been complaining about being unable to access camera API:, 161 likes, last reply 2026 | Check page |
-| [FractureGlass Module](https://devforum.roblox.com/t/fractureglass-module-realistic-glass-breaking-in-roblox/2504118) | - | Realistic Glass Breaking in Roblox, 156 likes, last reply 2025 | Check page |
-| [Global Framework](https://devforum.roblox.com/t/global-framework/3277887) | - | 155 likes, last reply 2025 | Check page |
-| [Scribe v2.9.0](https://devforum.roblox.com/t/scribe-v290-persistent-typed-auto-replicated-player-data-built-on-profilestore/4738905) | - | Persistent, typed, auto-replicated player data built on ProfileStore, 150 likes, last reply 2026 | Check page |
-| [MockDataStoreService](https://devforum.roblox.com/t/mockdatastoreservice-seamless-local-development-testing-with-datastores/140654) | - | seamless local development & testing with datastores, 146 likes, last reply 2022 | Check page |
-| [CRSplineModules (v2.0.0) (Smooth curve that goes through control point](https://devforum.roblox.com/t/crsplinemodules-v200-smooth-curve-that-goes-through-control-points/1568205) | - | Although these curves are extremely useful, there, 144 likes, last reply 2024 | Check page |
-| [Parallel Scheduler](https://devforum.roblox.com/t/parallel-scheduler-parallel-lua-made-easy-and-performant/2535929) | - | Parallel lua made easy and performant, 143 likes, last reply 2025 | Check page |
-| [Epoxyish, a modern spring solution](https://devforum.roblox.com/t/epoxyish-a-modern-spring-solution/2272633) | - | 140 likes, last reply 2026 | Check page |
-| [BufferModule](https://devforum.roblox.com/t/buffermodule-a-system-built-to-help-combat-input-latency-on-roblox/954045) | - | A system built to help combat input latency on Roblox, 130 likes, last reply 2024 | Check page |
-| [BézierTweening](https://devforum.roblox.com/t/b%C3%A9ziertweening-simple-tweening-along-bezier-curves/1471655) | - | Simple tweening along bezier curves, 130 likes, last reply 2026 | Check page |
-| [Model Tween (Position,Orientation and Scale)](https://devforum.roblox.com/t/model-tween-positionorientation-and-scale/1582970) | - | 129 likes, last reply 2024 | Check page |
-| [Hitbox Service, easily create Accurate Hitboxes using minimal scriptin](https://devforum.roblox.com/t/hitbox-service-easily-create-accurate-hitboxes-using-minimal-scripting/1592978) | - | Are you tired of using .touched hitboxes, constantly not working, 129 likes, last reply 2025 | Check page |
-| [HTML to Roblox (Html Module Rendering Utility)](https://devforum.roblox.com/t/html-to-roblox-html-module-rendering-utility/3761410) | - | ARCHIVED This project is currently archived, 129 likes, last reply 2026 | Check page |
-| [Libraries+, a library extension module](https://devforum.roblox.com/t/libraries-a-library-extension-module/409035) | - | This module is deprecated, use the new one: Libraries++ ▶ AAA, 124 likes, last reply 2020 | Check page |
-| [FragmentSmasher](https://devforum.roblox.com/t/fragmentsmasher-windowother-object-obliterator-module/627655) | - | Window/other object obliterator Module, 123 likes, last reply 2022 | Check page |
+| [ProfileService](https://devforum.roblox.com/t/save-your-player-data-with-profileservice-datastore-module/667805) | - | DataStore module for saving player data in Roblox games, 3,635 likes, last reply 2025 | Check page |
+| [Raycast Hitbox](https://devforum.roblox.com/t/raycast-hitbox-401-for-all-your-melee-needs/374482) | - | Melee combat hitbox library for Roblox games, 3,317 likes, last reply 2026 | Check page |
+| [FastCast](https://devforum.roblox.com/t/making-a-combat-game-with-ranged-weapons-fastcast-may-be-the-module-for-you/133474) | - | Module for building ranged weapons in combat games, 3,254 likes, last reply 2026 | Check page |
+| [CanvasDraw](https://devforum.roblox.com/t/canvasdraw-a-fast-and-powerful-graphics-library-draw-pixels-lines-triangles-readmodify-image-data-and-much-more/1624633) | - | Graphics library for drawing pixels, lines, triangles, and editing image data, 1,547 likes, last reply 2026 | Check page |
+| [SimplePath](https://devforum.roblox.com/t/simplepath-pathfinding-module/1196762) | - | Pathfinding module supporting humanoids and non humanoids, 900 likes, last reply 2026 | Check page |
+| [Packet](https://devforum.roblox.com/t/packet-networking-library/3573907) | - | Networking library that batches events and serializes transmitted data, 785 likes, last reply 2026 | Check page |
+| [VoxBreaker](https://devforum.roblox.com/t/voxbreaker-an-oop-voxel-destruction-module/2935099) | - | Object oriented voxel destruction module with included documentation, 784 likes, last reply 2026 | Check page |
+| [BridgeNet](https://devforum.roblox.com/t/bridgenet-insanely-optimized-easy-to-use-networking-library-full-of-utilities-now-with-roblox-ts-v199-beta/1909935) | - | Networking library with utilities and TypeScript support, 777 likes, last reply 2025 | Check page |
+| [Suphi's DataStore Module](https://devforum.roblox.com/t/suphis-datastore-module/2425597) | - | Manages Roblox DataStores with built in session locking, 750 likes, last reply 2025 | Check page |
+| [ReplicaService](https://devforum.roblox.com/t/replicate-your-states-with-replicaservice-networking-system/894736) | - | Networking system for replicating states in Roblox games, 748 likes, last reply 2024 | Check page |
+| [ClientCast](https://devforum.roblox.com/t/v2-clientcast-a-client-based-hitbox-system/895217) | - | Client side hitbox system for melee combat, 718 likes, last reply 2026 | Check page |
+| [Chrono](https://devforum.roblox.com/t/chrono-drop-in-custom-physics-replication-library/3873294) | - | Custom physics replication library replacing default 20hz replication, 712 likes, last reply 2026 | Check page |
+| [BloxyLibrary](https://devforum.roblox.com/t/bloxylibrary-collection-of-high-quality-and-safe-development-resources/913536) | - | Website catalog for browsing Roblox development assets and resources, 635 likes, last reply 2025 | Check page |
+| [BridgeNet2](https://devforum.roblox.com/t/bridgenet2-v100-a-blazing-fast-networking-library-for-roblox/2189165) | - | Networking library that reduces RemoteEvent header data by 7 bytes, 617 likes, last reply 2026 | Check page |
+| [Replica](https://devforum.roblox.com/t/replica-server-to-client-state-replication-module/3216980) | - | Module for server to client state replication, 576 likes, last reply 2026 | Check page |
+| [FastCast2](https://devforum.roblox.com/t/fastcast2-an-improved-version-of-fastcast-with-parallel-scripting-more-extensions-and-statically-typed-a-powerful-modern-projectile-library/4093890) | - | Statically typed projectile simulation library supporting parallel scripting and extensions, 567 likes, last reply 2026 | Check page |
+| [Tween+](https://devforum.roblox.com/t/v2-tween-advanced-performant-tweening/3599638) | - | Tweening library with additional datatypes, customization, and interpolation, 497 likes, last reply 2026 | Check page |
+| [ByteNet](https://devforum.roblox.com/t/bytenet-advanced-networking-library-w-buffer-serialization-strict-luau-absurd-optimization-and-rbxts-support-043/2733365) | - | Buffer serialization networking library with strict Luau and rbxts support, 482 likes, last reply 2026 | Check page |
+| [Tween replication module](https://devforum.roblox.com/t/tweenservice-v2/199815) | - | Plays server triggered tweens on clients instead of the server, 474 likes, last reply 2023 | Check page |
+| [LZW text compressor](https://devforum.roblox.com/t/text-compression/163637) | - | Compresses text using 127 supported characters to fit DataStore keys, 446 likes, last reply 2025 | Check page |
+| [VPF Replay Module](https://devforum.roblox.com/t/vpf-replay-module/523112) | - | Creates replays inside a ViewportFrame in Roblox, 418 likes, last reply 2025 | Check page |
+| [Warp](https://devforum.roblox.com/t/warp-very-fast-powerful-networking-library/2779813) | - | Strictly typed networking library for Roblox games, 411 likes, last reply 2026 | Check page |
+| [ShapecastHitbox](https://devforum.roblox.com/t/shapecasthitbox-for-all-your-melee-needs-v025/3624241) | - | Melee hitbox detection module succeeding RaycastHitbox, 396 likes, last reply 2026 | Check page |
+| [Graph Module](https://devforum.roblox.com/t/graph-module-easily-draw-graphs-of-your-data/828982) | - | Visualizes data results by drawing graphs in Roblox, 387 likes, last reply 2026 | Check page |
+| [Image Clipping Module](https://devforum.roblox.com/t/image-clipping-module/293014) | - | Creates masked images using ViewportFrames, MeshParts, and Decals, 365 likes, last reply 2025 | Check page |
+| [spr](https://devforum.roblox.com/t/spring-driven-motion-spr/714728) | - | Library for creating physically based spring driven motion, 365 likes, last reply 2026 | Check page |
+| [Signal+](https://devforum.roblox.com/t/signal-super-fast-elegant-signals/3552231) | - | Luau signal library with generic types and documentation, 365 likes, last reply 2026 | Check page |
+| [WCS](https://devforum.roblox.com/t/25-wcs-a-combat-system-framework/2843521) | - | Framework providing abstractions for building combat systems, 356 likes, last reply 2026 | Check page |
+| [BetterReplication](https://devforum.roblox.com/t/betterreplication-vastly-improve-your-combat-experience-by-fighting-lag/3260027) | - | Combat replication module with lag compensation support, 342 likes, last reply 2026 | Check page |
+| [HitboxClass](https://devforum.roblox.com/t/hitboxclass-v11b-a-powerful-oop-based-hitbox-module/2790395) | - | Object oriented hitbox module for fighting games and RPGs, 341 likes, last reply 2026 | Check page |
+| [EasyNetwork](https://devforum.roblox.com/t/easynetwork-creates-remote-functionsevents-for-you-so-you-dont-have-to/571258) | - | Shared network module that automatically creates RemoteFunctions and RemoteEvents, 333 likes, last reply 2025 | Check page |
+| [Jecs](https://devforum.roblox.com/t/jecs-optimizing-declarative-scene-graphs-with-ecs/3263203) | - | Type safe Luau Entity Component System with entity relationships, 328 likes, last reply 2026 | Check page |
+| [FormatNumber](https://devforum.roblox.com/t/311-formatnumber-a-module-for-formatting-numbers/527979) | - | Module for formatting numbers for readable display, 325 likes, last reply 2026 | Check page |
+| [TimeModule](https://devforum.roblox.com/t/timemodule-reverse-and-speed-upslow-down-time-with-ease/794554) | - | Reverses time with adjustable playback speed in reverse, 311 likes, last reply 2025 | Check page |
+| [QuickNet](https://devforum.roblox.com/t/quicknet-v040-up-to-10x-faster-than-remoteevents-drop-in-networking-library/4624342) | - | Networking library built as an alternative to RemoteEvents, 311 likes, last reply 2026 | Check page |
+| [Rotated Region3 Module](https://devforum.roblox.com/t/rotated-region-3-module/334068) | - | Performs rotated spatial region queries in Roblox, 290 likes, last reply 2021 | Check page |
+| [Physics Based Spring Module](https://devforum.roblox.com/t/physics-based-spring-module-v20/1287742) | - | Simulates one dimensional spring motion using a differential equation, 287 likes, last reply 2026 | Check page |
+| [VoxelDestruct](https://devforum.roblox.com/t/voxeldestruct-21-voxelated-destruction-physics-with-greedy-meshing-hitboxes-and-more/3044264) | - | Voxel destruction system with greedy meshing and hitboxes, 285 likes, last reply 2026 | Check page |
+| [OSGL](https://devforum.roblox.com/t/osgl-editableimage-graphics-library/3066757) | - | Graphics library built on EditableImage for Roblox, 284 likes, last reply 2025 | Check page |
+| [Jolt](https://devforum.roblox.com/t/jolt-a-high-performance-type-safe-and-developer-friendly-networking-library-for-roblox/4095212) | - | Type safe networking library with binary buffer serialization and frame batching, 282 likes, last reply 2026 | Check page |
+| [NetRay](https://devforum.roblox.com/t/netray-high-performance-roblox-networking-library/3592849) | - | Networking library for Roblox games, 279 likes, last reply 2026 | Check page |
+| [Blink](https://devforum.roblox.com/t/blink-an-idl-compiler-written-in-luau-for-roblox-buffer-networking-0185/2959671) | - | Luau IDL compiler for buffer networking in Roblox, 270 likes, last reply 2026 | Check page |
+| [SmoothScroll](https://devforum.roblox.com/t/smoothscroll-module-superseded-by-roblox-update-421/313619) | - | Adds smooth scrolling behavior to Roblox ScrollingFrames, 259 likes, last reply 2020 | Check page |
+| [BezierPath](https://devforum.roblox.com/t/bezierpath-an-easy-to-use-and-optimized-spline-path-module-for-td-games-and-general-paths/2742194) | - | Bezier spline module for tower defense and general paths, 259 likes, last reply 2025 | Check page |
+| [Bhristt's Bezier Curve Module](https://devforum.roblox.com/t/bhristts-bezier-curve-module-tween-support/1510751) | - | Creates nth degree curves from Vector3s and BaseParts with tween support, 254 likes, last reply 2026 | Check page |
+| [Yucon Framework](https://devforum.roblox.com/t/yucon-framework-optimization-organization-and-high-level-security/630895) | - | General purpose game framework focused on organization and security, 251 likes, last reply 2023 | Check page |
+| [Perlin Noise Module](https://devforum.roblox.com/t/perlin-noise-library-module-4d-and-octaves/600192) | - | Library generating 4D noise with octaves for terrain, 241 likes, last reply 2026 | Check page |
+| [Sera](https://devforum.roblox.com/t/sera-low-level-schematized-serialization-library/3304206) | - | Schematized serialization library for primitive type dictionaries, 234 likes, last reply 2026 | Check page |
+| [ByteNet Max](https://devforum.roblox.com/t/bytenet-max-upgraded-networking-library-w-buffer-serialisation-strict-luau-and-remotefunction-support-v021/3268469) | - | Typed buffer serialization networking library adding RemoteFunction support, 223 likes, last reply 2026 | Check page |
+| [InventoryMaker](https://devforum.roblox.com/t/inventorymaker-a-framework-to-help-you-create-your-own-inventory-system/3619173) | - | Container based inventory framework supporting PC and mobile, 221 likes, last reply 2026 | Check page |
+| [Ceive ImGizmo](https://devforum.roblox.com/t/ceive-imgizmo-a-debug-gizmo-library/2470790) | - | Immediate and retained mode debug gizmo library, 220 likes, last reply 2025 | Check page |
+| [TweenService+](https://devforum.roblox.com/t/tweenservice-plus-update-v11/716025) | - | Replicates server triggered tweens so clients play them locally, 213 likes, last reply 2024 | Check page |
+| [Module3D](https://devforum.roblox.com/t/module3d-v61-viewportframe-implementation/207383) | - | ViewportFrame based 3D display module for Roblox, 201 likes, last reply 2025 | Check page |
+| [CullingService](https://devforum.roblox.com/t/cullingservice-v2-custom-client-sided-cullingstreaming-module/1343667) | - | Client side culling and streaming module with five animation presets, 199 likes, last reply 2025 | Check page |
+| [Misc Scripts and Modules](https://devforum.roblox.com/t/misc-scripts-modules-my-smaller-projects/383771) | - | Collection of smaller utility projects for Roblox development, 196 likes, last reply 2021 | Check page |
+| [Roblox Cryptography Library](https://devforum.roblox.com/t/fastest-cryptography-library-for-roblox/3680271) | - | Provides cryptographic functions for game security in Roblox, 193 likes, last reply 2026 | Check page |
+| [LiveCharacter](https://devforum.roblox.com/t/livecharacter-module-live-characteravatar-updates-while-in-game-no-more-resetting/980376) | - | Updates player avatars live in game without resetting, 190 likes, last reply 2021 | Check page |
+| [Part Water Swimming Module](https://devforum.roblox.com/t/smooth-terrain-swimming-but-inside-of-partsv30/1766401) | - | Enables voxel terrain style water swimming inside regular parts, 189 likes, last reply 2026 | Check page |
+| [ECS-Lua](https://devforum.roblox.com/t/ecs-lua-a-tiny-and-easy-to-use-ecs-entity-component-system-engine/841175) | - | Entity Component System engine for Roblox game development, 179 likes, last reply 2022 | Check page |
+| [Cross-Server Matchmaking Module](https://devforum.roblox.com/t/cross-server-matchmaking-module/255142) | - | Matches players across live servers using MessagingService, 171 likes, last reply 2022 | Check page |
+| [Red](https://devforum.roblox.com/t/red-a-simple-fast-and-powerful-networking-library/2302865) | - | Networking library for Roblox games, 171 likes, last reply 2026 | Check page |
+| [Time Scale Framework](https://devforum.roblox.com/t/time-scale-framework/861231) | - | Speeds up or slows down time in Roblox games, 164 likes, last reply 2025 | Check page |
+| [CameraModule API Override](https://devforum.roblox.com/t/cameramodule-api-public-override/835428) | - | Restores public access to the PlayerScripts camera API, 161 likes, last reply 2026 | Check page |
+| [FractureGlass](https://devforum.roblox.com/t/fractureglass-module-realistic-glass-breaking-in-roblox/2504118) | - | Simulates glass breaking effects for Roblox games, 156 likes, last reply 2025 | Check page |
+| [Global Framework](https://devforum.roblox.com/t/global-framework/3277887) | - | Plugin and library sharing global types and variables across scripts, 155 likes, last reply 2025 | Check page |
+| [Scribe](https://devforum.roblox.com/t/scribe-v290-persistent-typed-auto-replicated-player-data-built-on-profilestore/4738905) | - | Typed auto replicated player data library built on ProfileStore, 150 likes, last reply 2026 | Check page |
+| [MockDataStoreService](https://devforum.roblox.com/t/mockdatastoreservice-seamless-local-development-testing-with-datastores/140654) | - | Emulates DataStores in Lua for offline testing and local development, 146 likes, last reply 2022 | Check page |
+| [CRSplineModules](https://devforum.roblox.com/t/crsplinemodules-v200-smooth-curve-that-goes-through-control-points/1568205) | - | Generates curved splines passing directly through control points, 144 likes, last reply 2024 | Check page |
+| [Parallel Scheduler](https://devforum.roblox.com/t/parallel-scheduler-parallel-lua-made-easy-and-performant/2535929) | - | Schedules and manages parallel Lua execution in Roblox, 143 likes, last reply 2025 | Check page |
+| [Epoxyish](https://devforum.roblox.com/t/epoxyish-a-modern-spring-solution/2272633) | - | Provides a spring system for Roblox projects, 140 likes, last reply 2026 | Check page |
+| [BufferModule](https://devforum.roblox.com/t/buffermodule-a-system-built-to-help-combat-input-latency-on-roblox/954045) | - | System for reducing physics input latency in Roblox, 130 likes, last reply 2024 | Check page |
+| [BézierTweening](https://devforum.roblox.com/t/b%C3%A9ziertweening-simple-tweening-along-bezier-curves/1471655) | - | Library mimicking TweenService to move parts along bezier curves, 130 likes, last reply 2026 | Check page |
+| [Model Tween](https://devforum.roblox.com/t/model-tween-positionorientation-and-scale/1582970) | - | Tweens the position, orientation, and scale of Roblox models, 129 likes, last reply 2024 | Check page |
+| [Hitbox Service](https://devforum.roblox.com/t/hitbox-service-easily-create-accurate-hitboxes-using-minimal-scripting/1592978) | - | Module for creating hitboxes without relying on Touched events, 129 likes, last reply 2025 | Check page |
+| [HTML to Roblox](https://devforum.roblox.com/t/html-to-roblox-html-module-rendering-utility/3761410) | - | Module utility for rendering HTML content inside Roblox, 129 likes, last reply 2026 | Check page |
+| [Libraries+](https://devforum.roblox.com/t/libraries-a-library-extension-module/409035) | - | Module providing library extensions for Roblox scripts, 124 likes, last reply 2020 | Check page |
+| [FragmentSmasher](https://devforum.roblox.com/t/fragmentsmasher-windowother-object-obliterator-module/627655) | - | Module for shattering windows and other objects in Roblox, 123 likes, last reply 2022 | Check page |
 | [Adonis](https://github.com/Epix-Incorporated/Adonis) | Epix-Incorporated | Roblox Server Administration System, 530 stars | MIT |
 | [Centurion](https://github.com/paradoxuum/centurion) | paradoxuum | A flexible and extensible command framework for Roblox, 63 stars | MIT |
 | [Cmdr](https://github.com/evaera/Cmdr) | evaera | Extensible command console for Roblox developers, 565 stars | MIT |
@@ -669,15 +676,15 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [Jecs](https://github.com/Ukendio/jecs) | Ukendio | A fast, portable Entity Component System for Luau, 491 stars | MIT |
 | [Planck](https://github.com/YetAnotherClown/planck) | YetAnotherClown | An Agnostic Scheduler for ECS, 57 stars | MIT |
 | [Replecs](https://github.com/PepeElToro41/replecs) | PepeElToro41 | Agnostic Replication Library for ECS, 67 stars | MIT |
-| [Flamework](https://github.com/rbxts-flamework/core) | rbxts-flamework | Flamework is an extensible game framework. It requires typescript and offers many useful featur, 163 stars | MIT |
+| [Flamework](https://github.com/rbxts-flamework/core) | rbxts-flamework | Flamework is an extensible game framework. It requires typescript and offers many useful, 163 stars | MIT |
 | [Prvd 'M Wrong](https://github.com/rniraclefire/prvdmwrong) | rniraclefire | Intuitive and extendable Luau provider framework, 37 stars | MPL-2.0 |
 | [Blink](https://github.com/1Axen/blink) | 1Axen | An IDL compiler written in Luau for ROBLOX buffer networking, 210 stars | MIT |
 | [ByteNet](https://github.com/ffrostfall/ByteNet) | ffrostfall | An advanced, modern networking library for Luau/Roblox, 191 stars | MIT |
 | [RbxNet](https://github.com/roblox-aurora/rbx-net) | roblox-aurora | Advanced multi-language networking framework for Roblox, 109 stars | MIT |
 | [Zap](https://github.com/red-blox/zap) | red-blox | A lightning fast networking solution for roblox, 194 stars | MIT |
-| [ZonePlus](https://github.com/1ForeverHD/ZonePlus) | 1ForeverHD | Construct dynamic zones that utilise region checking, raycasting and the new BasePart.CanTouch , 103 stars | MIT |
+| [ZonePlus](https://github.com/1ForeverHD/ZonePlus) | 1ForeverHD | Construct dynamic zones that utilise region checking, raycasting and the new BasePart.CanTouch, 103 stars | MIT |
 | [Janitor](https://github.com/howmanysmall/Janitor) | howmanysmall | Janitor library, 158 stars | MIT |
-| [Nevermore](https://github.com/Quenty/NevermoreEngine) | Quenty | ModuleScript loader with reusable and easy unified server-client modules for faster game develo, 654 stars | MIT |
+| [Nevermore](https://github.com/Quenty/NevermoreEngine) | Quenty | ModuleScript loader with reusable and easy unified server-client modules for faster game, 654 stars | MIT |
 | [RbxUtil](https://github.com/Sleitnick/RbxUtil) | Sleitnick | A collection of utility modules for Roblox, 486 stars | MIT |
 | [t](https://github.com/osyrisrblx/t) | osyrisrblx | A Runtime Typechecker for Roblox, 338 stars | MIT |
 | [GitHub repo](https://github.com/MadStudioRoblox/ProfileService) | MadStudioRoblox | Universal session-locked savable table API, 333 stars | Apache-2.0 |
@@ -747,66 +754,65 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [RigWrap - NPC Optimization & Clothing](https://create.roblox.com/store/asset/71774011419996) | oohypr | 6 scripts, 97% of 30+ votes | Roblox |
 | [(ALPHA) Tree Generator](https://create.roblox.com/store/asset/5482498131) | aaxtatious | 5 scripts, 95% of 30+ votes | Roblox |
 | [Decal Projector](https://create.roblox.com/store/asset/136155880256310) | Maximum\_ADHD | 280 scripts, 94% of 30+ votes | Roblox |
-| [Photobooth Plugin](https://devforum.roblox.com/t/photobooth-plugin/3401720) | - | It features the ability to remove skyboxes / backgrounds from images, tools to automate the capture, 1,210 likes, last reply 2026 | Check page |
-| [Visual scripting plugin](https://devforum.roblox.com/t/visual-scripting-plugin-eventblocks/1825579) | - | EventBlocks, 1,184 likes, last reply 2025 | Check page |
-| [City Loader Plugin](https://devforum.roblox.com/t/city-loader-plugin-templates-for-real-life-buildingscities-in-studio/696886) | - | Templates for Real Life Buildings/Cities in Studio, 886 likes, last reply 2025 | Check page |
-| [Interface Tools](https://devforum.roblox.com/t/plugin-interface-tools/404423) | - | The new Interface Tools has now been released, 877 likes, last reply 2026 | Check page |
-| [TweenSequence Editor](https://devforum.roblox.com/t/tweensequence-editor/218976) | - | 748 likes, last reply 2026 | Check page |
-| [SimpleComplete](https://devforum.roblox.com/t/simplecomplete-all-scripting-plugins-in-1-more/3565169) | - | All scripting plugins in 1 + more, 678 likes, last reply 2026 | Check page |
-| [Infinite Terrain Plugin](https://devforum.roblox.com/t/infinite-terrain-plugin/1405906) | - | 633 likes, last reply 2026 | Check page |
-| [Codify](https://devforum.roblox.com/t/codify-convert-anything-to-luau-typescript-vide-fusion-react-rojo-and-more/473076) | - | Convert anything to Luau, TypeScript, Vide, Fusion, React, Rojo and more, 621 likes, last reply 2026 | Check page |
-| [Roundify plugin](https://devforum.roblox.com/t/roundify-plugin/168608) | - | Roundify has surpassed 10,000 installs, 617 likes, last reply 2025 | Check page |
-| [Power Selectors](https://devforum.roblox.com/t/plugin-power-selectors-selecting-parts-made-easy/1503783) | - | Selecting parts made easy, 569 likes, last reply 2021 | Check page |
-| [An alternative, cheap Datastore Editor plugin](https://devforum.roblox.com/t/an-alternative-cheap-datastore-editor-plugin-thousands-of-installs-available-on-github/894063) | - | Or… get it for free on Github, 551 likes, last reply 2026 | Check page |
-| [Dialogue Maker Plugin](https://devforum.roblox.com/t/dialogue-maker-plugin-beta/537321) | - | A new plugin is available: The original post is below, but information may be outdated, 540 likes, last reply 2025 | Check page |
-| [Studio Tweaks](https://devforum.roblox.com/t/studio-tweaks-disable-selection-box-disable-ui-editor-anchor-new-parts-show-selection-faces-and-more/735827) | - | Disable selection box, disable UI Editor, anchor new parts, show selection faces, and more, 507 likes, last reply 2025 | Check page |
-| [RopeMaster](https://devforum.roblox.com/t/plugin-ropemaster-create-ropes-fast/321850) | - | Create Ropes Fast, 469 likes, last reply 2024 | Check page |
-| [DataDelve](https://devforum.roblox.com/t/datadelve-%E2%80%94-easy-free-datastore-editor/3067950) | - | easy, free datastore editor, 448 likes, last reply 2026 | Check page |
-| [Jexplorer](https://devforum.roblox.com/t/jexplorer-the-first-production-ready-explorer-plugin-made-with-jecs/3788801) | - | The First Production-Ready Explorer Plugin, made with JECS, 410 likes, last reply 2026 | Check page |
-| [Decal Surface Displacement Plugin](https://devforum.roblox.com/t/decal-surface-displacement-plugin/1123313) | - | 408 likes, last reply 2025 | Check page |
-| [ThreeDText 2 Plugin](https://devforum.roblox.com/t/threedtext-2-plugin-create-text-with-meshparts/290144) | - | Create Text With MeshParts, 384 likes, last reply 2026 | Check page |
-| [Collaborative Notes Plugin (Not a chat!)](https://devforum.roblox.com/t/collaborative-notes-plugin-not-a-chat/357518) | - | Introducing… Collaborative Notes, 381 likes, last reply 2025 | Check page |
-| [Brushtool 2.0 Plugin](https://devforum.roblox.com/t/brushtool-20-plugin-clone-and-place-models-onto-your-map-with-ease/255053) | - | Clone and place models onto your map with ease, 371 likes, last reply 2026 | Check page |
-| [Introducing Archimedes 3](https://devforum.roblox.com/t/introducing-archimedes-3-a-building-plugin/1610366) | - | A building plugin, 360 likes, last reply 2026 | Check page |
-| [Elttob Relight](https://devforum.roblox.com/t/elttob-relight-%E2%80%94-laser-fast-light-painting/2923482) | - | laser-fast light painting, 341 likes, last reply 2026 | Check page |
-| [AutoVehicle](https://devforum.roblox.com/t/autovehicle-automatic-vehicle-rigging-plugin/825198) | - | Automatic vehicle rigging plugin, 339 likes, last reply 2024 | Check page |
-| [Redupe v1.0 Studio Plugin](https://devforum.roblox.com/t/redupe-v10-studio-plugin-create-arrays-of-duplicates-by-dragging/4194569) | - | Create arrays of duplicates by dragging, 332 likes, last reply 2026 | Check page |
-| [UiDesign plugins](https://devforum.roblox.com/t/uidesign-plugins/401173) | - | 329 likes, last reply 2024 | Check page |
-| [Local File Importer (Import Images from your Computer!)](https://devforum.roblox.com/t/plugin-local-file-importer-import-images-from-your-computer/310300) | - | Did you want to keep images such as map layout references hidden to prevent leaks, 318 likes, last reply 2026 | Check page |
-| [The Pipe Placer Plugin](https://devforum.roblox.com/t/the-pipe-placer-plugin/572687) | - | Introducing the greatest plugin ever created, the Pipe Placer Plugin, 306 likes, last reply 2025 | Check page |
-| [Modern Rig Editor Plugin](https://devforum.roblox.com/t/modern-rig-editor-plugin/260728) | - | These rigs then needed to be animated using Roblox’s Animation Editor, 292 likes, last reply 2026 | Check page |
-| [Fork3X](https://devforum.roblox.com/t/fork3x-a-solo-driven-and-open-source-f3x-btools-mod/3622698) | - | A solo-driven and open-source F3X (BTools) mod, 268 likes, last reply 2026 | Check page |
-| [LightUp! The perfect plugin to fix your lighting](https://devforum.roblox.com/t/lightup-the-perfect-plugin-to-fix-your-lighting/1554790) | - | Let me introduce youm LightUp, 262 likes, last reply 2024 | Check page |
-| [Resurface Converter](https://devforum.roblox.com/t/resurface-converter-apply-classic-studs-and-more-to-parts-meshes-and-unions/1226536) | - | Apply classic studs and more to parts, meshes and unions, 255 likes, last reply 2025 | Check page |
-| [The Better BasePlate Plugin](https://devforum.roblox.com/t/the-better-baseplate-plugin/144892) | - | Changes/Fixes: Fixed Gui Scaling Fixed Over-lapping text, 240 likes, last reply 2020 | Check page |
-| [UI Labs](https://devforum.roblox.com/t/ui-labs-modern-storybook-plugin-for-roblox/3109174) | - | Modern Storybook Plugin for Roblox, 238 likes, last reply 2026 | Check page |
-| [Radial Building Tool](https://devforum.roblox.com/t/radial-building-tool-shortcuts-for-building/907688) | - | Shortcuts for building, 234 likes, last reply 2021 | Check page |
-| [Advanced modular VFX Plugin (10,000+ assets & add-ons)](https://devforum.roblox.com/t/beziers-advanced-modular-vfx-plugin-10000-assets-add-ons/4180222) | - | 230 likes, last reply 2026 | Check page |
-| [New GeomTools Plugin](https://devforum.roblox.com/t/new-geomtools-plugin-quickroad-is-finally-here/2024127) | - | QuickRoad is finally here, 229 likes, last reply 2025 | Check page |
-| [Studio Clock](https://devforum.roblox.com/t/studio-clock-the-most-innovative-plugin-on-the-roblox-platform/2503264) | - | The most innovative plugin on the roblox platform, 226 likes, last reply 2023 | Check page |
-| [6to15](https://devforum.roblox.com/t/6to15-r6-to-r15-animation-converter-plugin/2662256) | - | R6 to R15 Animation Converter Plugin, 225 likes, last reply 2026 | Check page |
-| [Mesh Editor Plugin](https://devforum.roblox.com/t/mesh-editor-plugin/598950) | - | 223 likes, last reply 2022 | Check page |
-| [Volumetric Lighting Plugin](https://devforum.roblox.com/t/volumetric-lighting-plugin-no-longer-updating/874449) | - | Again, this is not designed for any games, please don’t place this into your game and expe, 223 likes, last reply 2021 | Check page |
-| [Realistic Clouds Plugin (ALPHA) 0.5](https://devforum.roblox.com/t/realistic-clouds-plugin-alpha-05/581755) | - | 220 likes, last reply 2021 | Check page |
-| [Elttob Reclass](https://devforum.roblox.com/t/elttob-reclass-%E2%80%94-flow-between-instance-types/3119767) | - | flow between instance types, 212 likes, last reply 2026 | Check page |
-| [Documentation Reader](https://devforum.roblox.com/t/documentation-reader-a-plugin-for-scripters/128825) | - | A Plugin for Scripters, 199 likes, last reply 2023 | Check page |
-| [The World's Best Particle Editor Plugin! (99% SURE)](https://devforum.roblox.com/t/the-worlds-best-particle-editor-plugin-99-sure/1668424) | - | 197 likes, last reply 2026 | Check page |
-| [MoodBlox](https://devforum.roblox.com/t/moodblox-%E2%80%94-a-plugin-to-make-your-coding-sessions-cozy/2920040) | - | A plugin to make your coding sessions cozy, 191 likes, last reply 2026 | Check page |
-| [New "Dev Chat" Plugin](https://devforum.roblox.com/t/new-dev-chat-plugin/1691718) | - | 176 likes, last reply 2025 | Check page |
-| [UI Previewer Plugin](https://devforum.roblox.com/t/ui-previewer-plugin/1709967) | - | Do you wish it was possible to preview any UI, regardless of what folder it’s in, 172 likes, last reply 2023 | Check page |
-| [UIBlox Plugin](https://devforum.roblox.com/t/uiblox-plugin-1900-icons-in-one-place-free/1968827) | - | 1900+ Icons in one place, 167 likes, last reply 2026 | Check page |
-| [VFX Scripter Pro](https://devforum.roblox.com/t/vfx-scripter-pro-%E2%80%94-an-essential-plugin-for-vfx-scripters/2961973) | - | an essential plugin for VFX scripters, 166 likes, last reply 2025 | Check page |
-| [MeshCreator](https://devforum.roblox.com/t/meshcreator-edit-meshes-easily-with-free-plugin/2788604) | - | Edit meshes easily with free plugin, 163 likes, last reply 2025 | Check page |
-| [VFX Editor](https://devforum.roblox.com/t/vfx-editor-all-your-vfx-needs-in-one/3103467) | - | all your VFX needs, in one, 162 likes, last reply 2026 | Check page |
-| [Scripting+](https://devforum.roblox.com/t/scripting-the-best-all-in-one-scripting-plugin-its-free/4679477) | - | The BEST all in one scripting plugin, 149 likes, last reply 2026 | Check page |
-| [Plugin to toggle built-in UI Editor on the fly](https://devforum.roblox.com/t/plugin-to-toggle-built-in-ui-editor-on-the-fly/180721) | - | Tired of the UI Editor getting in the way of your work, and the fact that Roblox has not implement, 146 likes, last reply 2018 | Check page |
-| [OBJ Collision Generator Plugin](https://devforum.roblox.com/t/obj-collision-generator-plugin/304170) | - | 142 likes, last reply 2025 | Check page |
-| [Studio Macro Widget Plugin](https://devforum.roblox.com/t/studio-macro-widget-plugin/206099) | - | 140 likes, last reply 2025 | Check page |
-| [Texture Library Plugin](https://devforum.roblox.com/t/texture-library-plugin/1180912) | - | It was fairly easy to copy and pa, 136 likes, last reply 2025 | Check page |
-| [Movie Lighting Plugin](https://devforum.roblox.com/t/movie-lighting-plugin-professional-pre-made-lighting/1430274) | - | Professional pre-made lighting, 135 likes, last reply 2023 | Check page |
-| [GraphEditor Plugin(Create custom easing styles)](https://devforum.roblox.com/t/grapheditor-plugincreate-custom-easing-styles/2073831) | - | With this tool you can create any curve you want, and the exported modulescript has a function, 134 likes, last reply 2024 | Check page |
-| [Liftoff](https://devforum.roblox.com/t/liftoff-a-case-study/468266) | - | A Case Study, 130 likes, last reply 2020 | Check page |
-| [Performance Heatmap](https://devforum.roblox.com/t/performance-heatmap-plugin-tool/3416936) | - | Plugin Tool, 125 likes, last reply 2026 | Check page |
+| [Photobooth](https://devforum.roblox.com/t/photobooth-plugin/3401720) | - | Studio plugin capturing workspace or UI images with background removal, 1,210 likes, last reply 2026 | Check page |
+| [EventBlocks](https://devforum.roblox.com/t/visual-scripting-plugin-eventblocks/1825579) | - | Visual scripting plugin for Roblox Studio, 1,184 likes, last reply 2025 | Check page |
+| [City Loader](https://devforum.roblox.com/t/city-loader-plugin-templates-for-real-life-buildingscities-in-studio/696886) | - | Studio plugin loading real life building and city templates, 886 likes, last reply 2025 | Check page |
+| [Interface Tools](https://devforum.roblox.com/t/plugin-interface-tools/404423) | - | Studio plugin providing hundreds of icons, patterns, and gradients for UI, 877 likes, last reply 2026 | Check page |
+| [TweenSequence Editor](https://devforum.roblox.com/t/tweensequence-editor/218976) | - | Editor for creating TweenService animation sequences on instance properties, 748 likes, last reply 2026 | Check page |
+| [SimpleComplete](https://devforum.roblox.com/t/simplecomplete-all-scripting-plugins-in-1-more/3565169) | - | Command bar scripting utility plugin for Roblox Studio, 678 likes, last reply 2026 | Check page |
+| [Infinite Terrain](https://devforum.roblox.com/t/infinite-terrain-plugin/1405906) | - | Studio plugin for creating and editing endless terrain, 633 likes, last reply 2026 | Check page |
+| [Codify](https://devforum.roblox.com/t/codify-convert-anything-to-luau-typescript-vide-fusion-react-rojo-and-more/473076) | - | Converts Roblox Instances into Luau, TypeScript, React, Fusion, and Vide code, 621 likes, last reply 2026 | Check page |
+| [Roundify](https://devforum.roblox.com/t/roundify-plugin/168608) | - | Roblox Studio plugin for rounding, 617 likes, last reply 2025 | Check page |
+| [Power Selectors](https://devforum.roblox.com/t/plugin-power-selectors-selecting-parts-made-easy/1503783) | - | Studio plugin for selecting parts with tools like Circle Select, 569 likes, last reply 2021 | Check page |
+| [DataStore Editor Plugin](https://devforum.roblox.com/t/an-alternative-cheap-datastore-editor-plugin-thousands-of-installs-available-on-github/894063) | - | Studio plugin for editing Roblox DataStores, 551 likes, last reply 2026 | Check page |
+| [Dialogue Maker](https://devforum.roblox.com/t/dialogue-maker-plugin-beta/537321) | - | Studio plugin for creating and editing NPC dialogue, 540 likes, last reply 2025 | Check page |
+| [Studio Tweaks](https://devforum.roblox.com/t/studio-tweaks-disable-selection-box-disable-ui-editor-anchor-new-parts-show-selection-faces-and-more/735827) | - | Plugin adding visualizers, gizmos, and toggles for default Studio behavior, 507 likes, last reply 2025 | Check page |
+| [RopeMaster](https://devforum.roblox.com/t/plugin-ropemaster-create-ropes-fast/321850) | - | Studio plugin for creating and customizing ropes, 469 likes, last reply 2024 | Check page |
+| [DataDelve](https://devforum.roblox.com/t/datadelve-%E2%80%94-easy-free-datastore-editor/3067950) | - | Studio plugin providing a graphical interface for the DataStore API, 448 likes, last reply 2026 | Check page |
+| [Jexplorer](https://devforum.roblox.com/t/jexplorer-the-first-production-ready-explorer-plugin-made-with-jecs/3788801) | - | Customizable Studio explorer plugin built with JECS, 410 likes, last reply 2026 | Check page |
+| [Decal Surface Displacement](https://devforum.roblox.com/t/decal-surface-displacement-plugin/1123313) | - | Studio plugin that projects decals onto complex surfaces, 408 likes, last reply 2025 | Check page |
+| [ThreeDText](https://devforum.roblox.com/t/threedtext-2-plugin-create-text-with-meshparts/290144) | - | Studio plugin generating MeshPart text in twelve multilingual fonts, 384 likes, last reply 2026 | Check page |
+| [Collaborative Notes](https://devforum.roblox.com/t/collaborative-notes-plugin-not-a-chat/357518) | - | Studio plugin syncing work notes across Team Create in real time, 381 likes, last reply 2025 | Check page |
+| [Brushtool](https://devforum.roblox.com/t/brushtool-20-plugin-clone-and-place-models-onto-your-map-with-ease/255053) | - | Studio plugin for cloning and placing models onto maps, 371 likes, last reply 2026 | Check page |
+| [Archimedes](https://devforum.roblox.com/t/introducing-archimedes-3-a-building-plugin/1610366) | - | Building plugin for creating curved arcs in Roblox Studio, 360 likes, last reply 2026 | Check page |
+| [Elttob Relight](https://devforum.roblox.com/t/elttob-relight-%E2%80%94-laser-fast-light-painting/2923482) | - | Tool for light painting in Roblox projects, 341 likes, last reply 2026 | Check page |
+| [AutoVehicle](https://devforum.roblox.com/t/autovehicle-automatic-vehicle-rigging-plugin/825198) | - | Studio plugin that automatically rigs cars and vehicles, 339 likes, last reply 2024 | Check page |
+| [Redupe](https://devforum.roblox.com/t/redupe-v10-studio-plugin-create-arrays-of-duplicates-by-dragging/4194569) | - | Studio plugin creating arrays of duplicate objects by dragging handles, 332 likes, last reply 2026 | Check page |
+| [uiDesign](https://devforum.roblox.com/t/uidesign-plugins/401173) | - | Studio plugin suite for developing Roblox user interfaces, 329 likes, last reply 2024 | Check page |
+| [Local File Importer](https://devforum.roblox.com/t/plugin-local-file-importer-import-images-from-your-computer/310300) | - | Loads image references from a computer directly into Roblox Studio, 318 likes, last reply 2026 | Check page |
+| [Pipe Placer](https://devforum.roblox.com/t/the-pipe-placer-plugin/572687) | - | Creates angle-snapping tubing with adjustable color, material, and size, 306 likes, last reply 2025 | Check page |
+| [Modern Rig Editor](https://devforum.roblox.com/t/modern-rig-editor-plugin/260728) | - | Builds custom Humanoid characters for animating in Roblox Studio, 292 likes, last reply 2026 | Check page |
+| [Fork3X](https://devforum.roblox.com/t/fork3x-a-solo-driven-and-open-source-f3x-btools-mod/3622698) | - | Open-source modification of the F3X building tools model, 268 likes, last reply 2026 | Check page |
+| [LightUp](https://devforum.roblox.com/t/lightup-the-perfect-plugin-to-fix-your-lighting/1554790) | - | Calculates surface light bounces to adjust scene illumination, 262 likes, last reply 2024 | Check page |
+| [Resurface Converter](https://devforum.roblox.com/t/resurface-converter-apply-classic-studs-and-more-to-parts-meshes-and-unions/1226536) | - | Applies classic stud surfaces to parts, models, meshes, and unions, 255 likes, last reply 2025 | Check page |
+| [Better BasePlate](https://devforum.roblox.com/t/the-better-baseplate-plugin/144892) | - | Studio plugin for setting up an alternative baseplate, 240 likes, last reply 2020 | Check page |
+| [UI Labs](https://devforum.roblox.com/t/ui-labs-modern-storybook-plugin-for-roblox/3109174) | - | Storybook plugin for previewing declarative Roact and Fusion interfaces, 238 likes, last reply 2026 | Check page |
+| [Radial Building Tool](https://devforum.roblox.com/t/radial-building-tool-shortcuts-for-building/907688) | - | Opens hotkey menus with construction shortcuts in Roblox Studio, 234 likes, last reply 2021 | Check page |
+| [Modular VFX plugin](https://devforum.roblox.com/t/beziers-advanced-modular-vfx-plugin-10000-assets-add-ons/4180222) | - | Plays visual effects with a runtime module and 10,000-asset library, 230 likes, last reply 2026 | Check page |
+| [QuickRoad](https://devforum.roblox.com/t/new-geomtools-plugin-quickroad-is-finally-here/2024127) | - | GeomTools plugin for building persistent roads in Roblox Studio, 229 likes, last reply 2025 | Check page |
+| [Studio Clock](https://devforum.roblox.com/t/studio-clock-the-most-innovative-plugin-on-the-roblox-platform/2503264) | - | Displays the current time inside the Roblox editor, 226 likes, last reply 2023 | Check page |
+| [6to15](https://devforum.roblox.com/t/6to15-r6-to-r15-animation-converter-plugin/2662256) | - | Studio plugin that converts R6 animations into R15 format, 225 likes, last reply 2026 | Check page |
+| [Mesh Editor](https://devforum.roblox.com/t/mesh-editor-plugin/598950) | - | Studio plugin for creating and modifying 3D geometry and terrain, 223 likes, last reply 2022 | Check page |
+| [Volumetric lighting plugin](https://devforum.roblox.com/t/volumetric-lighting-plugin-no-longer-updating/874449) | - | Experimental unmaintained Studio tool for volumetric light effects, 223 likes, last reply 2021 | Check page |
+| [Realistic Clouds](https://devforum.roblox.com/t/realistic-clouds-plugin-alpha-05/581755) | - | Studio plugin for adding cloud effects, temporarily removed from sale, 220 likes, last reply 2021 | Check page |
+| [Elttob Reclass](https://devforum.roblox.com/t/elttob-reclass-%E2%80%94-flow-between-instance-types/3119767) | - | Converts Roblox Studio instances between different class types, 212 likes, last reply 2026 | Check page |
+| [Documentation Reader](https://devforum.roblox.com/t/documentation-reader-a-plugin-for-scripters/128825) | - | Studio plugin for viewing ModuleScript function references without opening scripts, 199 likes, last reply 2023 | Check page |
+| [ROS Particle Editor](https://devforum.roblox.com/t/the-worlds-best-particle-editor-plugin-99-sure/1668424) | - | Studio plugin for adjusting particle emitter properties, 197 likes, last reply 2026 | Check page |
+| [MoodBlox](https://devforum.roblox.com/t/moodblox-%E2%80%94-a-plugin-to-make-your-coding-sessions-cozy/2920040) | - | Plays background audio tracks and local sound files in Studio, 191 likes, last reply 2026 | Check page |
+| [Dev Chat](https://devforum.roblox.com/t/new-dev-chat-plugin/1691718) | - | Connects developers to cross-place messaging servers inside Roblox Studio, 176 likes, last reply 2025 | Check page |
+| [UI Previewer](https://devforum.roblox.com/t/ui-previewer-plugin/1709967) | - | Displays ScreenGui layouts from any folder inside Roblox Studio, 172 likes, last reply 2023 | Check page |
+| [UIBlox Plugin](https://devforum.roblox.com/t/uiblox-plugin-1900-icons-in-one-place-free/1968827) | - | Unofficial Studio tool providing over 1900 interface icons, 167 likes, last reply 2026 | Check page |
+| [VFX Scripter Pro](https://devforum.roblox.com/t/vfx-scripter-pro-%E2%80%94-an-essential-plugin-for-vfx-scripters/2961973) | - | Visualizes and scripts visual effects live without running the game, 166 likes, last reply 2025 | Check page |
+| [MeshCreator](https://devforum.roblox.com/t/meshcreator-edit-meshes-easily-with-free-plugin/2788604) | - | Studio plugin for creating and modifying EditableMesh geometry, 163 likes, last reply 2025 | Check page |
+| [VFX Editor](https://devforum.roblox.com/t/vfx-editor-all-your-vfx-needs-in-one/3103467) | - | Studio plugin combining visual effect authoring tools in one workspace, 162 likes, last reply 2026 | Check page |
+| [Scripting+](https://devforum.roblox.com/t/scripting-the-best-all-in-one-scripting-plugin-its-free/4679477) | - | Studio plugin providing configurable code autocomplete and editing tools, 149 likes, last reply 2026 | Check page |
+| [UI Editor Toggle](https://devforum.roblox.com/t/plugin-to-toggle-built-in-ui-editor-on-the-fly/180721) | - | Turns the built-in Studio interface editor on or off, 146 likes, last reply 2018 | Check page |
+| [OBJ Collision Generator](https://devforum.roblox.com/t/obj-collision-generator-plugin/304170) | - | Creates usable collision meshes for MeshPart level geometry, 142 likes, last reply 2025 | Check page |
+| [Macro Manager](https://devforum.roblox.com/t/studio-macro-widget-plugin/206099) | - | Stores and runs reusable command bar scripts from a widget, 140 likes, last reply 2025 | Check page |
+| [Texture Library](https://devforum.roblox.com/t/texture-library-plugin/1180912) | - | Studio plugin for copying and applying part textures, 136 likes, last reply 2025 | Check page |
+| [Movie Lighting](https://devforum.roblox.com/t/movie-lighting-plugin-professional-pre-made-lighting/1430274) | - | Inserts premade lighting packages into Roblox places with one click, 135 likes, last reply 2023 | Check page |
+| [GraphEditor](https://devforum.roblox.com/t/grapheditor-plugincreate-custom-easing-styles/2073831) | - | Creates custom animation easing curves exported as ModuleScripts, 134 likes, last reply 2024 | Check page |
+| [Performance Heatmap](https://devforum.roblox.com/t/performance-heatmap-plugin-tool/3416936) | - | Studio plugin for diagnosing and fixing game performance issues, 125 likes, last reply 2026 | Check page |
 | [flipbook](https://github.com/flipbook-labs/flipbook) | flipbook-labs | Storybook plugin for Roblox UI, 131 stars | MIT |
 | [Roblox-Plugins](https://github.com/MaximumADHD/Roblox-Plugins) | MaximumADHD | A collection of Roblox plugins I've developed!, 152 stars | MIT |
 | [UI Labs](https://github.com/PepeElToro41/ui-labs) | PepeElToro41 | UI Labs is a storybook plugin for Roblox, 209 stars | GPL-3.0 |
@@ -823,18 +829,18 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 
 | Name | By | Details | License |
 |---|---|---|---|
-| [Argon](https://devforum.roblox.com/t/argon-full-featured-tool-for-roblox-development/2021776) | - | Full featured tool for Roblox development, 1,134 likes, last reply 2026 | Check page |
-| [Grapejuice](https://devforum.roblox.com/t/grapejuice-easily-run-roblox-on-linux/262949) | - | Easily run Roblox on Linux, 869 likes, last reply 2023 | Check page |
-| [Roblox LSP](https://devforum.roblox.com/t/roblox-lsp-full-intellisense-for-roblox-and-luau/717745) | - | Full Intellisense for Roblox and Luau, 785 likes, last reply 2025 | Check page |
-| [Azul](https://devforum.roblox.com/t/azul-%E2%80%94-easy-powerful-studio-first-two-way-sync/4159808) | - | Easy & Powerful Studio-first Two-Way Sync, 426 likes, last reply 2026 | Check page |
-| [RBX Toolbox (Free Blender Addon)](https://devforum.roblox.com/t/rbx-toolbox-free-blender-addon/2170259) | - | Now it is 99% polished versio, 312 likes, last reply 2026 | Check page |
-| [Roblox Studio MCP](https://devforum.roblox.com/t/v260-roblox-studio-mcp-speed-up-your-workflow-by-letting-ai-read-paths-and-properties/3707071) | - | Speed up your workflow by letting AI read paths and properties, 279 likes, last reply 2026 | Check page |
-| [OpenCloudTools](https://devforum.roblox.com/t/opencloudtools-open-source-datastoremessagingservice-tools/1818516) | - | Open Source Datastore/MessagingService Tools, 277 likes, last reply 2025 | Check page |
-| [Roblox Explorer in VS Code](https://devforum.roblox.com/t/roblox-explorer-in-vs-code/4161237) | - | Roblox Explorer in VS Code Bring your Roblox Studio Explorer directly into VS Code - no need for Rojo, 219 likes, last reply 2026 | Check page |
-| [Vinegar](https://devforum.roblox.com/t/vinegar-the-better-way-to-run-roblox-on-linux/2224394) | - | The Better Way to Run Roblox on Linux, 186 likes, last reply 2025 | Check page |
-| [Roblox Studio Mod Manager](https://github.com/MaximumADHD/Roblox-Studio-Mod-Manager) | MaximumADHD | An open-source custom bootstrapper for Roblox Studio that allows you to override files in Roblo, 403 stars | MIT |
+| [Argon](https://devforum.roblox.com/t/argon-full-featured-tool-for-roblox-development/2021776) | - | Roblox development suite combining a CLI, VS Code extension, and plugin, 1,134 likes, last reply 2026 | Check page |
+| [Grapejuice](https://devforum.roblox.com/t/grapejuice-easily-run-roblox-on-linux/262949) | - | Runs Roblox Studio and Roblox Player on Linux through Wine, 869 likes, last reply 2023 | Check page |
+| [Roblox LSP](https://devforum.roblox.com/t/roblox-lsp-full-intellisense-for-roblox-and-luau/717745) | - | Visual Studio Code extension providing Luau and Roblox language IntelliSense, 785 likes, last reply 2025 | Check page |
+| [Azul](https://devforum.roblox.com/t/azul-%E2%80%94-easy-powerful-studio-first-two-way-sync/4159808) | - | Synchronizes code both ways between Roblox Studio and local files, 426 likes, last reply 2026 | Check page |
+| [RBX Toolbox](https://devforum.roblox.com/t/rbx-toolbox-free-blender-addon/2170259) | - | Blender addon built to assist Roblox UGC modeling workflows, 312 likes, last reply 2026 | Check page |
+| [Roblox Studio MCP](https://devforum.roblox.com/t/v260-roblox-studio-mcp-speed-up-your-workflow-by-letting-ai-read-paths-and-properties/3707071) | - | Server letting AI assistants read instance paths and properties, 279 likes, last reply 2026 | Check page |
+| [OpenCloudTools](https://devforum.roblox.com/t/opencloudtools-open-source-datastoremessagingservice-tools/1818516) | - | Desktop app for accessing Roblox Open Cloud DataStore and MessagingService, 277 likes, last reply 2025 | Check page |
+| [Roblox Explorer in VS Code](https://devforum.roblox.com/t/roblox-explorer-in-vs-code/4161237) | - | Views live Studio services, folders, and scripts without Rojo, 219 likes, last reply 2026 | Check page |
+| [Vinegar](https://devforum.roblox.com/t/vinegar-the-better-way-to-run-roblox-on-linux/2224394) | - | Configurable launcher for running Roblox on Linux systems, 186 likes, last reply 2025 | Check page |
+| [Roblox Studio Mod Manager](https://github.com/MaximumADHD/Roblox-Studio-Mod-Manager) | MaximumADHD | An open-source custom bootstrapper for Roblox Studio that allows you to override files, 403 stars | MIT |
 | [Vinegar](https://github.com/vinegarhq/vinegar) | vinegarhq | Run Roblox Studio on Linux, 842 stars | GPL-3.0 |
-| [Openblox](https://github.com/cameronpcampbell/openblox) | cameronpcampbell | An API wrapper for Roblox, written in Typescript. Fully typesafe, optional caching, use any htt, 42 stars | MIT |
+| [Openblox](https://github.com/cameronpcampbell/openblox) | cameronpcampbell | An API wrapper for Roblox, written in Typescript. Fully typesafe, optional caching, use any, 42 stars | MIT |
 | [ro.py](https://github.com/ro-py/ro.py) | ro-py | ro.py is a modern, asynchronous Python 3 wrapper for the Roblox API, 131 stars | MIT |
 | [rbxcloud](https://github.com/Sleitnick/rbxcloud) | Sleitnick | CLI and library for Roblox Open Cloud API, 144 stars | MIT |
 | [darklua](https://github.com/seaofvoices/darklua) | seaofvoices | A command line tool that transforms Lua code, 259 stars | MIT |
@@ -848,7 +854,7 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [selene](https://github.com/Kampfkarren/selene) | Kampfkarren | A blazing-fast modern Lua linter written in Rust, 863 stars | MPL-2.0 |
 | [StyLua](https://github.com/JohnnyMorganz/StyLua) | JohnnyMorganz | A Lua code formatter, 2,382 stars | MPL-2.0 |
 | [Mantle](https://github.com/blake-mealey/mantle) | blake-mealey | An infrastructure-as-code and deployment tool for Roblox, 119 stars | MIT |
-| [pesde](https://github.com/pesde-pkg/pesde) | pesde-pkg | A package manager for the Luau programming language, supporting multiple runtimes including Rob, 141 stars | MIT |
+| [pesde](https://github.com/pesde-pkg/pesde) | pesde-pkg | A package manager for the Luau programming language, supporting multiple runtimes including, 141 stars | MIT |
 | [Wally](https://github.com/UpliftGames/wally) | UpliftGames | Wally is a modern package manager for Roblox projects inspired by Cargo, 532 stars | MPL-2.0 |
 | [Azul](https://github.com/Ransomwave/azul) | Ransomwave | Finally, an easy to use two-way sync tool where Roblox Studio is the source of truth, 149 stars | GPL-3.0 |
 | [Argon](https://github.com/argon-rbx/argon) | argon-rbx | Argon - Full featured tool for Roblox development, 159 stars | Apache-2.0 |
@@ -863,10 +869,10 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [tarmac](https://github.com/Roblox/tarmac) | Roblox | Command line tool to manage Roblox assets, 144 stars | MIT |
 | [modelrender](https://github.com/OttoHatt/modelrender) | OttoHatt | Batch rendering, downscaling, and upload of Roblox asset icons, 42 stars | GPL-3.0 |
 | [tungsten](https://github.com/pwnwrkz/tungsten) | pwnwrkz | Another command line tool to handle Roblox assets similar to Tarmac and Asphalt, 19 stars | GPL-3.0 |
-| [roblox-brain](https://github.com/TabooHarmony/roblox-brain) | TabooHarmony | The Roblox Studio knowledge your coding agent is missing. Skill library for Roblox Studio game , 284 stars | MIT |
-| [roblox-skills](https://github.com/EL4CTEO/roblox-skills) | EL4CTEO | 23 Agent Skills that keep AI-written Roblox code current, secure and correct. Claude Code, Code, 254 stars | MIT |
-| [robloxstudio-mcp](https://github.com/Chrrxs/robloxstudio-mcp) | Chrrxs | MCP server for Roblox Studio runtime debugging, playtest control, screenshots/input, multiplaye, 440 stars | MIT |
-| [roblox-dev-skill](https://github.com/MSayib/roblox-dev-skill) | MSayib | An agent skill that turns AI coding assistants into Roblox development experts: Luau, engine AP, 170 stars | MIT |
+| [roblox-brain](https://github.com/TabooHarmony/roblox-brain) | TabooHarmony | The Roblox Studio knowledge your coding agent is missing. Skill library for Roblox Studio game, 284 stars | MIT |
+| [roblox-skills](https://github.com/EL4CTEO/roblox-skills) | EL4CTEO | 23 Agent Skills that keep AI-written Roblox code current, secure and correct. Claude Code, 254 stars | MIT |
+| [robloxstudio-mcp](https://github.com/Chrrxs/robloxstudio-mcp) | Chrrxs | MCP server for Roblox Studio runtime debugging, playtest control, screenshots/input, 440 stars | MIT |
+| [roblox-dev-skill](https://github.com/MSayib/roblox-dev-skill) | MSayib | An agent skill that turns AI coding assistants into Roblox development experts: Luau, engine, 170 stars | MIT |
 | [jest-roblox](https://github.com/Roblox/jest-roblox) | Roblox | Delightful testing for Luau, 57 stars | MIT |
 
 ## Characters, NPCs and pets
@@ -878,7 +884,6 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [Drooling Zombie (Rthro)](https://create.roblox.com/store/asset/3924238625) | Roblox | 7 scripts, 8,576 triangles, 89% of 3,000+ votes | Roblox |
 | [NPC Dialogue System](https://create.roblox.com/store/asset/80608769509945) | supdoggyDev | 4 scripts, 1,080 triangles, 96% of 2,000+ votes | Roblox |
 | [Sleeping Cat](https://create.roblox.com/store/asset/11295847899) | lolprogamer7079 | No scripts, 7,512 triangles, 99% of 1,000+ votes | Roblox |
-| [cat](https://create.roblox.com/store/asset/7128039262) | pug1003 | No scripts, 7,512 triangles, 97% of 1,000+ votes | Roblox |
 | [R6 Rig](https://create.roblox.com/store/asset/9983142905) | Paficent | No scripts, 1,066 triangles, 93% of 1,000+ votes | Roblox |
 | [Walking and talking NPC](https://create.roblox.com/store/asset/7315192066) | Victional101 | 2 scripts, 8,080 triangles, 89% of 1,000+ votes | Roblox |
 | [Noob Dummy](https://create.roblox.com/store/asset/235400037) | lJokes | No scripts, 1,066 triangles, 88% of 1,000+ votes | Roblox |
@@ -896,7 +901,6 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [Dog NPC](https://create.roblox.com/store/asset/5192647128) | Resurrected\_Dove | 3 scripts, 1,734 triangles, 93% of 400+ votes | Roblox |
 | [Noob NPC KILLER](https://create.roblox.com/store/asset/11746719877) | tsshara360MIL | 3 scripts, 1,066 triangles, 86% of 400+ votes | Roblox |
 | [Classic Cat Rigged](https://create.roblox.com/store/asset/18314616360) | pawfishy | 1 script, 3,238 triangles, 96% of 300+ votes | Roblox |
-| [Cat Food](https://create.roblox.com/store/asset/9566704069) | troiscentxmille | No scripts, 696 triangles, 96% of 300+ votes | Roblox |
 | [Synty Dungeon Pack: Basement & Goblin Camp](https://create.roblox.com/store/asset/6933905899) | Roblox | No scripts, 102,885 triangles, 96% of 300+ votes | Roblox |
 | [Knight Enemy NPC (5K+ Sales)](https://create.roblox.com/store/asset/10040398076) | ElMundo2611 | 4 scripts, 13,689 triangles, 95% of 300+ votes | Roblox |
 | [Cat](https://create.roblox.com/store/asset/1718821907) | thzmmy | No scripts, 3,788 triangles, 94% of 300+ votes | Roblox |
@@ -932,7 +936,6 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [Wandering Rat NPC](https://create.roblox.com/store/asset/16729347983) | Disgustedorito | 1 script, 426 triangles, 98% of 80+ votes | Roblox |
 | [Boss Fight](https://create.roblox.com/store/asset/7893877383) | IRDoggo\_Fun | 1 script, 846 triangles, 96% of 80+ votes | Roblox |
 | [Robot StarterCharacter](https://create.roblox.com/store/asset/8528773847) | TvHeoD | No scripts, 30,384 triangles, 94% of 80+ votes | Roblox |
-| [Bear alpha Morph](https://create.roblox.com/store/asset/7283189910) | arturoinespanhole | 3 scripts, 110 triangles, 96% of 70+ votes | Roblox |
 | [Pet Pack](https://create.roblox.com/store/asset/11184377456) | brawlxsamet3 | No scripts, 197,242 triangles, 96% of 70+ votes | Roblox |
 | [Sea Dragon (Rigged)](https://create.roblox.com/store/asset/9171712297) | pizzaandalemonade | No scripts, 36,194 triangles, 94% of 70+ votes | Roblox |
 | [Dog House](https://create.roblox.com/store/asset/447532293) | ToughGhost145 | No scripts, 2,866 triangles, 92% of 70+ votes | Roblox |
@@ -967,12 +970,12 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [Robot](https://create.roblox.com/store/asset/8838630565) | ImNotReal5529 | No scripts, 4,434 triangles, 92% of 30+ votes | Roblox |
 | [Horse System (Public Release FIX)](https://create.roblox.com/store/asset/5020201980) | Omnisxiii2 | 5 scripts, 26,330 triangles, 91% of 30+ votes | Roblox |
 | [Knighted Painting](https://create.roblox.com/store/asset/56447288) | Roblox | No scripts, 14 triangles, 93% of 10+ votes | Roblox |
-| [~100 Good quality, simulator pets](https://devforum.roblox.com/t/100-good-quality-simulator-pets/426398) | - | 676 likes, last reply 2024 | Check page |
-| [Justice, the awesome NPC system](https://devforum.roblox.com/t/justice-the-awesome-npc-system/1026927) | - | 508 likes, last reply 2025 | Check page |
-| [300+ Free Simulator Pets](https://devforum.roblox.com/t/300-free-simulator-pets/692024) | - | We've accumulated around 20m+ visits on our games total, 333 likes, last reply 2024 | Check page |
-| [RigWrap](https://devforum.roblox.com/t/rigwrap-%E2%80%94-dress-npcs-without-humanoids-ultimate-optimization/3751017) | - | Dress NPCs without Humanoids: Ultimate Optimization, 315 likes, last reply 2026 | Check page |
-| [Lightweight NPCs](https://devforum.roblox.com/t/lightweight-npcs/4224897) | - | 247 likes, last reply 2026 | Check page |
-| [Pet follow module](https://devforum.roblox.com/t/pet-follow-module-simulator-style/901913) | - | System in action (Ignore bad gif quality) API: :AddPet(Pla, 193 likes, last reply 2023 | Check page |
+| [Simulator pet pack](https://devforum.roblox.com/t/100-good-quality-simulator-pets/426398) | - | Model collection containing around 100 distinct pets without recolors, 676 likes, last reply 2024 | Check page |
+| [Justice](https://devforum.roblox.com/t/justice-the-awesome-npc-system/1026927) | - | Pre-release script system for creating non-player characters, 508 likes, last reply 2025 | Check page |
+| [Interbyte pet pack](https://devforum.roblox.com/t/300-free-simulator-pets/692024) | - | Open-source collection of over 300 simulator pet models, 333 likes, last reply 2024 | Check page |
+| [RigWrap](https://devforum.roblox.com/t/rigwrap-%E2%80%94-dress-npcs-without-humanoids-ultimate-optimization/3751017) | - | Applies clothing and animations to NPCs without using Humanoids, 315 likes, last reply 2026 | Check page |
+| [Lightweight NPCs](https://devforum.roblox.com/t/lightweight-npcs/4224897) | - | Framework supporting hundreds or thousands of active characters in worlds, 247 likes, last reply 2026 | Check page |
+| [Pet follow module](https://devforum.roblox.com/t/pet-follow-module-simulator-style/901913) | - | Script making simulator-style pets move behind players through an API, 193 likes, last reply 2023 | Check page |
 | [PSX Christmas Horror, Free Sample (8 Low Poly PS1 Props + 1 Animated Character)](https://fanix3d.itch.io/psx-christmas-horror-free-sample) | fanix3d | Free sample of a paid pack | Check page |
 | [Blocky Pet Sim Asset Pack: 45 Pets, 15 Eggs, 6 Biomes](https://somanana2011.itch.io/blocky-pet-sim-asset-pack-45-pets-15-eggs-6-biomes) | somanana2011 | Free on itch.io | Check page |
 | [Grug Characters: General 1, 30 Rigged R6 Characters](https://polysw.itch.io/grug-characters-general-1) | polysw | Free on itch.io | Check page |
@@ -1028,48 +1031,48 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [R6 Gun Animations](https://create.roblox.com/store/asset/13884860505) | Sweazy Studios | No scripts, 11,410 triangles, 91% of 50+ votes | Roblox |
 | [Face Pack #1](https://create.roblox.com/store/asset/10979355041) | MonkeyTheHungryBoy | No scripts, 252 triangles, 97% of 30+ votes | Roblox |
 | [R15 Crouch Animation](https://create.roblox.com/store/asset/134326820545987) | ReavanNawxy | No scripts, 5,524 triangles, 91% of 30+ votes | Roblox |
-| [R6 IK + FK Blender Rig](https://devforum.roblox.com/t/r6-ik-fk-blender-rig-v25/3586405) | - | V2.5, 837 likes, last reply 2026 | Check page |
-| [Dogu15 Rig](https://devforum.roblox.com/t/dogu15-rig-layered/532832) | - | News Layered clothing support is here, 790 likes, last reply 2026 | Check page |
-| [R15 / Rthro Ragdolls](https://devforum.roblox.com/t/r15-rthro-ragdolls/338580) | - | 770 likes, last reply 2026 | Check page |
-| [RagdollService](https://devforum.roblox.com/t/ragdollservice-all-in-one-high-quality-ragdoll-solution/4255978) | - | All in one high quality ragdoll solution, 709 likes, last reply 2026 | Check page |
-| [RigEdit](https://devforum.roblox.com/t/rigedit-create-and-edit-animation-rigs/70840) | - | Create and edit animation rigs, 463 likes, last reply 2026 | Check page |
-| [High-Quality R15 Gun Animations](https://devforum.roblox.com/t/high-quality-r15-gun-animations/405218) | - | 438 likes, last reply 2024 | Check page |
-| [Moon2Cutscene](https://devforum.roblox.com/t/v2-moon2cutscene-play-moon-animator-2-files/3001411) | - | Play Moon Animator 2 Files, 418 likes, last reply 2026 | Check page |
-| [Leg Controller (IK Included)](https://devforum.roblox.com/t/leg-controller-ik-included-a-quality-solution-to-leg-movement/2617356) | - | A quality solution to leg movement, 408 likes, last reply 2026 | Check page |
-| [CCDIKController](https://devforum.roblox.com/t/ccdikcontroller-alternate-inverse-kinematics-method-for-motor6d-rigs/968275) | - | Alternate inverse kinematics method for Motor6D rigs, 398 likes, last reply 2024 | Check page |
-| [rFrameAnimator](https://devforum.roblox.com/t/rframeanimator-a-brand-new-animation-editor/1406100) | - | A brand new Animation Editor, 395 likes, last reply 2026 | Check page |
-| [Run + Walk Animations](https://devforum.roblox.com/t/r6-run-walk-animations/2484804) | - | Walk’s animation priority is core and the run’s animation priority is idle You m, 389 likes, last reply 2025 | Check page |
-| [R6 Inverse Kinematics](https://devforum.roblox.com/t/r6-inverse-kinematics/2278937) | - | 377 likes, last reply 2026 | Check page |
-| [Visulie](https://devforum.roblox.com/t/visulie-%E2%94%80-a-novel-all-purpose-animation-data-and-effects-suite/3582453) | - | A Novel, All-Purpose Animation, Data, and Effects Suite, 337 likes, last reply 2026 | Check page |
-| [R6 IKPF (Inverse Kinematics Procedural Footplanting)](https://devforum.roblox.com/t/r6-ikpf-inverse-kinematics-procedural-footplanting/1472311) | - | Due to request from the original post for an R6 version and @PysephDEV from my CCDIKContr, 329 likes, last reply 2025 | Check page |
-| [Experimental Inverse Kinematic and Procedural Animations](https://devforum.roblox.com/t/experimental-inverse-kinematic-and-procedural-animations/518798) | - | 327 likes, last reply 2025 | Check page |
-| [R6 to R15 Animation Pack! (All R6 Player Animations Remaked into R15)](https://devforum.roblox.com/t/r6-to-r15-animation-pack-all-r6-player-animations-remaked-into-r15/1896861) | - | If you’re a Roblox Developer an, 294 likes, last reply 2025 | Check page |
-| [Camera Manipulation Rig + Effects Module](https://devforum.roblox.com/t/camera-manipulation-rig-effects-module/1001900) | - | 290 likes, last reply 2025 | Check page |
-| [Classic Blocky S15 Rigs](https://devforum.roblox.com/t/classic-blocky-s15-rigs-skinned-meshes/2334337) | - | 285 likes, last reply 2026 | Check page |
-| [Roblox Animation Pack IDs (Walk, Run, Jump etc.)](https://devforum.roblox.com/t/roblox-animation-pack-ids-walk-run-jump-etc/417725) | - | Disclaimer: If you’re looking to play these animations on a character check out the official Roblox docs, 273 likes, last reply 2026 | Check page |
-| [Smooth R6 Ragdoll for Players and NPCs (Plug-and-Play)](https://devforum.roblox.com/t/smooth-r6-ragdoll-for-players-and-npcs-plug-and-play/1580486) | - | 262 likes, last reply 2025 | Check page |
-| [Rthro Rig Height Scale Normalizer](https://devforum.roblox.com/t/rthro-rig-height-scale-normalizer/1114031) | - | Rthro has added a wide array of choice for players when dressing up avatars, 254 likes, last reply 2025 | Check page |
-| [Ragdoll Solution -- R15/Customizable ragdolls for use with Layered Clo](https://devforum.roblox.com/t/ragdoll-solution-r15customizable-ragdolls-for-use-with-layered-clothing/1738685) | - | Not using R15 for your game, 245 likes, last reply 2026 | Check page |
-| [SimpleAnimate](https://devforum.roblox.com/t/simpleanimate-an-easy-to-use-flexible-module-replacement-for-the-default-animate-script/3366018) | - | An easy-to-use & flexible module replacement for the default Animate script, 235 likes, last reply 2026 | Check page |
-| [BetterAnimate alternative to Animate script](https://devforum.roblox.com/t/v1315-module-betteranimate-alternative-to-animate-script/2871306) | - | 212 likes, last reply 2026 | Check page |
-| [Ragdoll Script R15 and R6](https://devforum.roblox.com/t/ragdoll-script-r15-and-r6-pc-mobile-xbox/1446787) | - | 201 likes, last reply 2026 | Check page |
-| [Animation Tree](https://devforum.roblox.com/t/animation-tree-blueprint-driven-runtime-animation-editing/2521323) | - | Blueprint-Driven Runtime Animation Editing, 198 likes, last reply 2026 | Check page |
-| [Smart Animations](https://devforum.roblox.com/t/smart-animations-animating-movement/2502394) | - | Animating Movement, 197 likes, last reply 2026 | Check page |
-| [P6 Rig](https://devforum.roblox.com/t/p6-rig-a-minecraft-like-rig-that-works-with-64x64-textures-and-r6-animations/1464854) | - | A Minecraft-Like rig that works with 64x64 Textures and R6 Animations, 195 likes, last reply 2026 | Check page |
-| [Inverse Kinematics Module](https://devforum.roblox.com/t/inverse-kinematics-module-easy-solver/790559) | - | Easy Solver, 168 likes, last reply 2021 | Check page |
-| [Free High-Quality Animations](https://devforum.roblox.com/t/free-high-quality-animations/1542515) | - | 168 likes, last reply 2025 | Check page |
-| [Moon Animator 2 to In Game Animations](https://devforum.roblox.com/t/module-script-moon-animator-2-to-in-game-animations/3178584) | - | 166 likes, last reply 2026 | Check page |
-| [Ragdoll module for all character](https://devforum.roblox.com/t/ragdoll-module-for-all-character/1747109) | - | It works with every single rig (R6,R15 and custom characters), 163 likes, last reply 2025 | Check page |
-| [R6 Ragdoll System](https://devforum.roblox.com/t/r6-ragdoll-system/772660) | - | 162 likes, last reply 2023 | Check page |
-| [Modifiers Animation](https://devforum.roblox.com/t/modifiers-animation-import-modifiers-animation-from-blender-to-roblox-studio/1240603) | - | Import modifiers animation from Blender to Roblox Studio, 160 likes, last reply 2024 | Check page |
-| [RoMixamo](https://devforum.roblox.com/t/plugin-romixamo-use-mixamo-animations-in-roblox-easily-as-one-click-v600/3655115) | - | Use Mixamo Animations in Roblox Easily as ONE Click, 157 likes, last reply 2026 | Check page |
-| [Anima; Tame your animations](https://devforum.roblox.com/t/v2-anima-tame-your-animations/3771727) | - | Animations that don’t fight back, 150 likes, last reply 2026 | Check page |
-| [Animation Pack](https://devforum.roblox.com/t/r15-animation-pack/2690333) | - | This animation pack has: Walk Animation Run Animation Jum, 149 likes, last reply 2025 | Check page |
-| [IKB](https://devforum.roblox.com/t/ikb-inverse-kinematics-bundle/1909984) | - | Inverse Kinematics Bundle, 144 likes, last reply 2025 | Check page |
-| [Alternative R6 Animations](https://devforum.roblox.com/t/alternative-r6-animations/1684667) | - | 141 likes, last reply 2026 | Check page |
-| [Animate Module -- The New Animate Script](https://devforum.roblox.com/t/animate-module-the-new-animate-script/263358) | - | Animate Local Script, why it’s limited The Animate LocalScript is limited, but why, 140 likes, last reply 2025 | Check page |
-| [New Roblox 3D Anime Rig](https://devforum.roblox.com/t/new-roblox-3d-anime-rig/1929256) | - | im here to introduce to you, the newest roblox anime face rig util, 136 likes, last reply 2026 | Check page |
-| [R15 Rig for Blender 4.0+ (FK/IK switching)](https://devforum.roblox.com/t/r15-rig-for-blender-40-fkik-switching/3606878) | - | It includes both FK and IK kinematics, intuitive parent switching, and comes bundled with, 136 likes, last reply 2026 | Check page |
+| [R6 IK and FK Blender rig](https://devforum.roblox.com/t/r6-ik-fk-blender-rig-v25/3586405) | - | Character armature with forward and inverse kinematics for animating, 837 likes, last reply 2026 | Check page |
+| [Dogu15 Rig](https://devforum.roblox.com/t/dogu15-rig-layered/532832) | - | Custom character model supporting Roblox layered clothing, 790 likes, last reply 2026 | Check page |
+| [R15 and Rthro ragdolls](https://devforum.roblox.com/t/r15-rthro-ragdolls/338580) | - | Character physics models using BallSocketConstraints with joint twist limits, 770 likes, last reply 2026 | Check page |
+| [RagdollService](https://devforum.roblox.com/t/ragdollservice-all-in-one-high-quality-ragdoll-solution/4255978) | - | Ragdoll module supporting R6, R15, custom rigs, players, and NPCs, 709 likes, last reply 2026 | Check page |
+| [RigEdit](https://devforum.roblox.com/t/rigedit-create-and-edit-animation-rigs/70840) | - | Studio plugin for creating and editing character animation rigs, 463 likes, last reply 2026 | Check page |
+| [R15 gun animations](https://devforum.roblox.com/t/high-quality-r15-gun-animations/405218) | - | Set of firearm character animations for R15 avatars, 438 likes, last reply 2024 | Check page |
+| [Moon2Cutscene](https://devforum.roblox.com/t/v2-moon2cutscene-play-moon-animator-2-files/3001411) | - | Plays Moon Animator 2 cutscene files at runtime, 418 likes, last reply 2026 | Check page |
+| [Leg Controller](https://devforum.roblox.com/t/leg-controller-ik-included-a-quality-solution-to-leg-movement/2617356) | - | Object-oriented module animating character leg movement with inverse kinematics, 408 likes, last reply 2026 | Check page |
+| [CCDIKController](https://devforum.roblox.com/t/ccdikcontroller-alternate-inverse-kinematics-method-for-motor6d-rigs/968275) | - | Inverse kinematics solver module for Motor6D character rigs, 398 likes, last reply 2024 | Check page |
+| [rFrameAnimator](https://devforum.roblox.com/t/rframeanimator-a-brand-new-animation-editor/1406100) | - | Animation editor combining Roblox Studio and Blender editing styles, 395 likes, last reply 2026 | Check page |
+| [R6 run and walk animations](https://devforum.roblox.com/t/r6-run-walk-animations/2484804) | - | Core walk and idle-priority run animations for R6 characters, 389 likes, last reply 2025 | Check page |
+| [R6 IK module](https://devforum.roblox.com/t/r6-inverse-kinematics/2278937) | - | Solves inverse kinematics for R6 character rigs, 377 likes, last reply 2026 | Check page |
+| [Visulie](https://devforum.roblox.com/t/visulie-%E2%94%80-a-novel-all-purpose-animation-data-and-effects-suite/3582453) | - | Studio plugin that animates properties on nearly any Roblox instance, 337 likes, last reply 2026 | Check page |
+| [R6 IKPF](https://devforum.roblox.com/t/r6-ikpf-inverse-kinematics-procedural-footplanting/1472311) | - | Procedural inverse kinematics footplanting system for R6 characters, 329 likes, last reply 2025 | Check page |
+| [IK and procedural animation modules](https://devforum.roblox.com/t/experimental-inverse-kinematic-and-procedural-animations/518798) | - | Two experimental scripting modules for inverse kinematics and procedural motion, 327 likes, last reply 2025 | Check page |
+| [R6 to R15 animation pack](https://devforum.roblox.com/t/r6-to-r15-animation-pack-all-r6-player-animations-remaked-into-r15/1896861) | - | Remakes default R6 movement actions and emotes for R15 avatars, 294 likes, last reply 2025 | Check page |
+| [Camera manipulation rig](https://devforum.roblox.com/t/camera-manipulation-rig-effects-module/1001900) | - | Controls in-game camera movement and effects using animation tracks, 290 likes, last reply 2025 | Check page |
+| [Classic Blocky S15 Rigs](https://devforum.roblox.com/t/classic-blocky-s15-rigs-skinned-meshes/2334337) | - | Skinned mesh R15 character bundles shaped like blocky R6 avatars, 285 likes, last reply 2026 | Check page |
+| [Roblox animation pack IDs](https://devforum.roblox.com/t/roblox-animation-pack-ids-walk-run-jump-etc/417725) | - | Catalog asset IDs for official Roblox movement animations, 273 likes, last reply 2026 | Check page |
+| [R6 ragdoll script](https://devforum.roblox.com/t/smooth-r6-ragdoll-for-players-and-npcs-plug-and-play/1580486) | - | Plug-and-play ragdoll physics for R6 players and NPCs, 262 likes, last reply 2025 | Check page |
+| [Rthro height scale normalizer](https://devforum.roblox.com/t/rthro-rig-height-scale-normalizer/1114031) | - | Standardizes character heights across varied Rthro player avatars, 254 likes, last reply 2025 | Check page |
+| [Layered clothing ragdoll system](https://devforum.roblox.com/t/ragdoll-solution-r15customizable-ragdolls-for-use-with-layered-clothing/1738685) | - | Configurable character ragdoll module compatible with R15 and layered apparel, 245 likes, last reply 2026 | Check page |
+| [SimpleAnimate](https://devforum.roblox.com/t/simpleanimate-an-easy-to-use-flexible-module-replacement-for-the-default-animate-script/3366018) | - | Module replacing the default Roblox character Animate script, 235 likes, last reply 2026 | Check page |
+| [BetterAnimate](https://devforum.roblox.com/t/v1315-module-betteranimate-alternative-to-animate-script/2871306) | - | Open-source module alternative to the default character Animate script, 212 likes, last reply 2026 | Check page |
+| [R15 and R6 ragdoll script](https://devforum.roblox.com/t/ragdoll-script-r15-and-r6-pc-mobile-xbox/1446787) | - | Open-source ragdoll physics supporting PC, mobile, and Xbox devices, 201 likes, last reply 2026 | Check page |
+| [Animation Tree](https://devforum.roblox.com/t/animation-tree-blueprint-driven-runtime-animation-editing/2521323) | - | Node-based plugin for blueprint-driven runtime animation editing, 198 likes, last reply 2026 | Check page |
+| [Smart Animations](https://devforum.roblox.com/t/smart-animations-animating-movement/2502394) | - | Updates character position directly from animations such as vaulting, 197 likes, last reply 2026 | Check page |
+| [P6 Rig](https://devforum.roblox.com/t/p6-rig-a-minecraft-like-rig-that-works-with-64x64-textures-and-r6-animations/1464854) | - | Minecraft-style character rig supporting 64x64 textures and R6 animations, 195 likes, last reply 2026 | Check page |
+| [Inverse kinematics solver](https://devforum.roblox.com/t/inverse-kinematics-module-easy-solver/790559) | - | Configurable module for building custom character IK controllers, 168 likes, last reply 2021 | Check page |
+| [Animation collection](https://devforum.roblox.com/t/free-high-quality-animations/1542515) | - | Set of developer-shared animations for Roblox projects, 168 likes, last reply 2025 | Check page |
+| [In-game cutscene module](https://devforum.roblox.com/t/module-script-moon-animator-2-to-in-game-animations/3178584) | - | Plays Moon Animator 2 animations during Roblox game cutscenes, 166 likes, last reply 2026 | Check page |
+| [Universal ragdoll module](https://devforum.roblox.com/t/ragdoll-module-for-all-character/1747109) | - | Rigs R6, R15, and custom characters for ragdolling while keeping accessories, 163 likes, last reply 2025 | Check page |
+| [R6 ragdoll system](https://devforum.roblox.com/t/r6-ragdoll-system/772660) | - | Adds physics-based ragdoll behavior to R6 avatars, 162 likes, last reply 2023 | Check page |
+| [Modifiers Animation](https://devforum.roblox.com/t/modifiers-animation-import-modifiers-animation-from-blender-to-roblox-studio/1240603) | - | Blender addon importing modifier-driven animations into Roblox Studio, 160 likes, last reply 2024 | Check page |
+| [RoMixamo](https://devforum.roblox.com/t/plugin-romixamo-use-mixamo-animations-in-roblox-easily-as-one-click-v600/3655115) | - | Studio plugin providing 2,484 Mixamo animations for Roblox characters, 157 likes, last reply 2026 | Check page |
+| [Anima](https://devforum.roblox.com/t/v2-anima-tame-your-animations/3771727) | - | Animation system for managing predictable blended playback in Roblox, 150 likes, last reply 2026 | Check page |
+| [R15 animation pack](https://devforum.roblox.com/t/r15-animation-pack/2690333) | - | Provides walk, run, and jump animations for R15 characters, 149 likes, last reply 2025 | Check page |
+| [IKB](https://devforum.roblox.com/t/ikb-inverse-kinematics-bundle/1909984) | - | Bundle of inverse kinematics modules supporting R6 and R15 rigs, 144 likes, last reply 2025 | Check page |
+| [Alternative R6 animations](https://devforum.roblox.com/t/alternative-r6-animations/1684667) | - | Place file containing replacement animations for default R6 movements, 141 likes, last reply 2026 | Check page |
+| [Animate Module](https://devforum.roblox.com/t/animate-module-the-new-animate-script/263358) | - | Replaces the default character animation LocalScript with scriptable controls, 140 likes, last reply 2025 | Check page |
+| [3D anime face rig](https://devforum.roblox.com/t/new-roblox-3d-anime-rig/1929256) | - | Character model featuring a 3D anime-style facial armature, 136 likes, last reply 2026 | Check page |
+| [R15 Blender rig](https://devforum.roblox.com/t/r15-rig-for-blender-40-fkik-switching/3606878) | - | Blender 4.0 character armature with FK, IK, and parent switching, 136 likes, last reply 2026 | Check page |
 | [R6 Movement & Parkour Animation Pack](https://ublns.itch.io/r6-movement-parkour-animation-pack) | ublns | Free on itch.io | Check page |
 | [R6 & R15 Combat & Movement Animation Pack (30+ Animations)](https://beanystudios.itch.io/free-sample-r6-r15-combat-movement-animation-pack-20-animations) | beanystudios | Free on itch.io | Check page |
 | [Cool Sword Animation](https://ublns.itch.io/cool-sword-animation) | ublns | Free on itch.io | Check page |
@@ -1113,7 +1116,7 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [Green Hyper Laser gun Giver](https://create.roblox.com/store/asset/10010958897) | giulian1332 | 1 script, 3,188 triangles, 92% of 30+ votes | Roblox |
 | [Cute pink bow](https://create.roblox.com/store/asset/15078609625) | Toxicity彡 | No scripts, 968 triangles, 91% of 30+ votes | Roblox |
 | [Red Hyper Laser Gun](https://create.roblox.com/store/asset/340119806) | Reset28221125 | 3 scripts, 1,354 triangles, 91% of 30+ votes | Roblox |
-| [Advanced Flashlight (Horror Game)](https://devforum.roblox.com/t/advanced-flashlight-horror-game/1972508) | - | 148 likes, last reply 2026 | Check page |
+| [Horror flashlight module](https://devforum.roblox.com/t/advanced-flashlight-horror-game/1972508) | - | Adds a camera-following ringed light beam for horror games, 148 likes, last reply 2026 | Check page |
 | [Arsenal, Cartoon Weapon Pack](https://bloxbits.itch.io/cartoon-weapon-pack) | bloxbits | Free on itch.io | Check page |
 | [Low Poly Melee Weapon Pack, Stylized Game Ready](https://eluki.itch.io/low-poly-weapon-pack-stylized-game-ready) | eluki | Free on itch.io | Check page |
 | [Magic Swords](https://zitsiel.itch.io/magic-swords) | zitsiel | Free on itch.io | Check page |
@@ -1196,12 +1199,12 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [Pirate ship](https://create.roblox.com/store/asset/7137210839) | ACE\_X16 | No scripts, 76,482 triangles, 92% of 30+ votes | Roblox |
 | [Cargo Ship](https://create.roblox.com/store/asset/9573107443) | zaragosa126 | No scripts, 9,960 triangles, 90% of 30+ votes | Roblox |
 | [Mini spaceship fleet](https://create.roblox.com/store/asset/879489079) | matrx50 | No scripts, 439,992 triangles, 90% of 30+ votes | Roblox |
-| [BoatTween module](https://devforum.roblox.com/t/boattween-module/540277) | - | (Because @SteadyOn already took the name TweenServ, 668 likes, last reply 2024 | Check page |
-| [Giving out my bike system](https://devforum.roblox.com/t/giving-out-my-bike-system/132716) | - | Use it for whatever you want warning nothing is documented very well (at all), 512 likes, last reply 2024 | Check page |
-| [Constraint Chassis](https://devforum.roblox.com/t/constraint-chassis/221717) | - | 309 likes, last reply 2023 | Check page |
-| [100% Physics Based Cart System](https://devforum.roblox.com/t/100-physics-based-cart-system-v20-update/1430285) | - | 306 likes, last reply 2024 | Check page |
-| [MotorVehicle](https://devforum.roblox.com/t/motorvehicle-chassis-programming-made-easy/2136669) | - | Chassis Programming Made Easy, 139 likes, last reply 2026 | Check page |
-| [29+ free vehicles](https://devforum.roblox.com/t/29-free-vehicles-fixes/769842) | - | Here are 29 free vehicles, 123 likes, last reply 2022 | Check page |
+| [BoatTween](https://devforum.roblox.com/t/boattween-module/540277) | - | Alternative tweening module extending Roblox TweenService capabilities, 668 likes, last reply 2024 | Check page |
+| [Bike system](https://devforum.roblox.com/t/giving-out-my-bike-system/132716) | - | Undocumented open-source bicycle implementation shared for Roblox games, 512 likes, last reply 2024 | Check page |
+| [Constraint Chassis](https://devforum.roblox.com/t/constraint-chassis/221717) | - | Open-source vehicle chassis with suspension and mobile support, 309 likes, last reply 2023 | Check page |
+| [Physics-based cart system](https://devforum.roblox.com/t/100-physics-based-cart-system-v20-update/1430285) | - | Provides a physics-driven cart model and demo place file, 306 likes, last reply 2024 | Check page |
+| [MotorVehicle](https://devforum.roblox.com/t/motorvehicle-chassis-programming-made-easy/2136669) | - | Library for programming vehicle chassis behavior in Roblox, 139 likes, last reply 2026 | Check page |
+| [Modified vehicle pack](https://devforum.roblox.com/t/29-free-vehicles-fixes/769842) | - | Place file containing 29 vehicles adapted from Roblox template models, 123 likes, last reply 2022 | Check page |
 | [Low-Poly Town 3D Models: Houses, Shops, School & Cars (221 free GLB)](https://shurikenstudio.itch.io/roleplay-town-3d-models) | shurikenstudio | Free on itch.io | Check page |
 | [Air & Sea Fleet Pro, 12 3D Vehicles Pack (GLB & FBX)](https://mami-reyis.itch.io/air-sea-fleet-pro-12-3d-vehicles-pack-glb-fbx) | mami-reyis | Free on itch.io | Check page |
 | [Low Poly Vehicles, 19 Game-Ready Vehicles (Free)](https://lothbroklabs.itch.io/low-poly-vehicles) | lothbroklabs | Free on itch.io | Check page |
@@ -1413,7 +1416,6 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [Office Desk](https://create.roblox.com/store/asset/6953148218) | Paradoxcited | No scripts, 144 triangles, 95% of 100+ votes | Roblox |
 | [Desk and computer](https://create.roblox.com/store/asset/5297864495) | MURMELI678 | No scripts, 1,560 triangles, 95% of 100+ votes | Roblox |
 | [Office Desk](https://create.roblox.com/store/asset/10823681576) | Drgametime3d | No scripts, 209,426 triangles, 95% of 100+ votes | Roblox |
-| [Office Table](https://create.roblox.com/store/asset/4896733934) | BornInHale | No scripts, 209,426 triangles, 95% of 100+ votes | Roblox |
 | [Bar table](https://create.roblox.com/store/asset/8512695421) | RussianAndRobloxer | No scripts, 500 triangles, 94% of 100+ votes | Roblox |
 | [working tv but with stand](https://create.roblox.com/store/asset/16620436905) | mklrd4evr | 1 script, 2,468 triangles, 94% of 100+ votes | Roblox |
 | [Shelf](https://create.roblox.com/store/asset/849477924) | mariogiver | No scripts, 36 triangles, 93% of 100+ votes | Roblox |
@@ -1640,8 +1642,8 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [Food PBR Tool Pack](https://create.roblox.com/store/asset/12158403463) | DesiredDestinyx1 | 20 scripts, 119,954 triangles, 90% of 30+ votes | Roblox |
 | [The Statue Of Freedom](https://create.roblox.com/store/asset/8680202115) | Macpyas | No scripts, 9,999 triangles, 90% of 30+ votes | Roblox |
 | [Torch](https://create.roblox.com/store/asset/56447717) | Roblox | No scripts, 60 triangles, 83% of 20+ votes | Roblox |
-| [Optimized Road Pack](https://devforum.roblox.com/t/optimized-road-pack/1244715) | - | This is a continuation of my Optimized Forest Pack, 137 likes, last reply 2024 | Check page |
-| [Free Cafe Asset Pack](https://devforum.roblox.com/t/free-cafe-asset-pack/990395) | - | Decided to give it all away for free, 128 likes, last reply 2023 | Check page |
+| [Optimized Road Pack](https://devforum.roblox.com/t/optimized-road-pack/1244715) | - | Reworked version of the official Roblox road asset collection, 137 likes, last reply 2024 | Check page |
+| [Cafe asset pack](https://devforum.roblox.com/t/free-cafe-asset-pack/990395) | - | Models of coffee mugs, dispensers, soda, coffee, and ice cream machines, 128 likes, last reply 2023 | Check page |
 | [Stylized Food & Culinary Pack](https://newlua-studios.itch.io/free-stylized-food) | newlua-studios | Free on itch.io | Check page |
 | [VOLUMIKA for Roblox](https://dphfox.itch.io/volumika) | dphfox | Free on itch.io | Check page |
 | [Logistics, Cartoon Warehouse Pack](https://bloxbits.itch.io/logistics-cartoon-warehouse-pack) | bloxbits | Free on itch.io | Check page |
@@ -1833,18 +1835,18 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [realistic tree mesh](https://create.roblox.com/store/asset/9187075645) | omarllollo | No scripts, 9,218 triangles, 91% of 30+ votes | Roblox |
 | [Mesh Sand/Mountain](https://create.roblox.com/store/asset/9907776142) | ZackLackBrightMODELS | No scripts, 187 triangles, 91% of 30+ votes | Roblox |
 | [Low-Poly Mushroom V2](https://create.roblox.com/store/asset/13411585468) | DinosaurioLOCOOvd0s | No scripts, 1,324 triangles, 91% of 30+ votes | Roblox |
-| [SkinnedGrass](https://devforum.roblox.com/t/skinnedgrass-performant-interactive-foliage/3364812) | - | Performant interactive foliage, 533 likes, last reply 2026 | Check page |
-| [MeshToTerrain V2.0](https://devforum.roblox.com/t/meshtoterrain-v20-convert-your-meshes-to-terrain/2576245) | - | Convert your meshes to terrain, 383 likes, last reply 2026 | Check page |
-| [Optimized Forest Pack](https://devforum.roblox.com/t/optimized-forest-pack/1228976) | - | This forest pack is MUCh more optimized, 352 likes, last reply 2025 | Check page |
-| [Realistic tree pack, suitable for several biomes](https://devforum.roblox.com/t/realistic-tree-pack-suitable-for-several-biomes-two-more-tree-packs-added/695936) | - | 254 likes, last reply 2023 | Check page |
-| [A Surplus Of Open-Sourced Terrain Maps](https://devforum.roblox.com/t/a-surplus-of-open-sourced-terrain-maps/837081) | - | You probably have seen me around with my huge, ridiculously sized showcases, 229 likes, last reply 2022 | Check page |
-| [Free Huge Terrain map](https://devforum.roblox.com/t/free-huge-terrain-map/814976) | - | 225 likes, last reply 2026 | Check page |
-| [Low Poly Nature Pack](https://devforum.roblox.com/t/low-poly-nature-pack/556814) | - | 222 likes, last reply 2021 | Check page |
-| [TerrainPaths](https://devforum.roblox.com/t/v30-terrainpaths-create-smooth-roadspaths-for-terrain/2983354) | - | Create smooth roads/paths for terrain, 214 likes, last reply 2026 | Check page |
-| [Icey's Low-Poly Asset Pack](https://devforum.roblox.com/t/iceys-low-poly-asset-pack/1113256) | - | 194 likes, last reply 2021 | Check page |
-| [Stylized Assets by orcaenvironments](https://devforum.roblox.com/t/free-stylized-assets-by-orcaenvironments/2737986) | - | 194 likes, last reply 2025 | Check page |
-| [Free, Large-Scale Frozen Terrain Map](https://devforum.roblox.com/t/free-large-scale-frozen-terrain-map/666905) | - | You come across a stormy, frozen planet with eternal blizzards and sharp plateaus, 135 likes, last reply 2021 | Check page |
-| [TerrainPainter2](https://devforum.roblox.com/t/update-terrainpainter2-fast-terrain-painting-tool/2424741) | - | Fast terrain painting tool, 128 likes, last reply 2024 | Check page |
+| [SkinnedGrass](https://devforum.roblox.com/t/skinnedgrass-performant-interactive-foliage/3364812) | - | Interactive foliage system built with skinned mesh grass assets, 533 likes, last reply 2026 | Check page |
+| [MeshToTerrain](https://devforum.roblox.com/t/meshtoterrain-v20-convert-your-meshes-to-terrain/2576245) | - | Converts owned MeshParts into Roblox terrain using EditableMesh, 383 likes, last reply 2026 | Check page |
+| [Optimized Forest Pack](https://devforum.roblox.com/t/optimized-forest-pack/1228976) | - | Reworked version of the official Roblox forest model collection, 352 likes, last reply 2025 | Check page |
+| [Multi-biome tree pack](https://devforum.roblox.com/t/realistic-tree-pack-suitable-for-several-biomes-two-more-tree-packs-added/695936) | - | Collection of modified tree models suited for multiple biomes, 254 likes, last reply 2023 | Check page |
+| [Terrain map collection](https://devforum.roblox.com/t/a-surplus-of-open-sourced-terrain-maps/837081) | - | Open-source showcase terrain maps shared by a terrain artist, 229 likes, last reply 2022 | Check page |
+| [Large handmade terrain map](https://devforum.roblox.com/t/free-huge-terrain-map/814976) | - | Hand-sculpted Roblox terrain environment created without plugins, 225 likes, last reply 2026 | Check page |
+| [Low Poly Nature Pack](https://devforum.roblox.com/t/low-poly-nature-pack/556814) | - | Collection of Blender-modeled low-poly natural environment assets, 222 likes, last reply 2021 | Check page |
+| [TerrainPaths](https://devforum.roblox.com/t/v30-terrainpaths-create-smooth-roadspaths-for-terrain/2983354) | - | Studio plugin generating spline-based roads and paths across terrain, 214 likes, last reply 2026 | Check page |
+| [Icey's Low-Poly Asset Pack](https://devforum.roblox.com/t/iceys-low-poly-asset-pack/1113256) | - | Pack of low-poly 3D assets for Roblox environments, 194 likes, last reply 2021 | Check page |
+| [Orcaenvironments stylized assets](https://devforum.roblox.com/t/free-stylized-assets-by-orcaenvironments/2737986) | - | Ghibli-style rock models and anime-style tree assets, 194 likes, last reply 2025 | Check page |
+| [Frozen terrain map](https://devforum.roblox.com/t/free-large-scale-frozen-terrain-map/666905) | - | Large terrain map featuring frozen plateaus and blizzard weather, 135 likes, last reply 2021 | Check page |
+| [TerrainPainter2](https://devforum.roblox.com/t/update-terrainpainter2-fast-terrain-painting-tool/2424741) | - | Dockable Studio plugin for painting terrain materials with noise, 128 likes, last reply 2024 | Check page |
 | [Forest, Stylized Nature Pack](https://bloxbits.itch.io/stylized-nature-pack) | bloxbits | Free on itch.io | Check page |
 | [BlueBox's Nature Pack](https://blueb0x.itch.io/blueboxs-nature-pack) | blueb0x | Free on itch.io | Check page |
 | [Chie Waters Ocean Starter Pack (FREE)](https://chiewaters.itch.io/chie-waters-ocean-starter-pack-free) | chiewaters | Free on itch.io | Check page |
@@ -1877,13 +1879,11 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 |---|---|---|---|
 | [Forest with Houses](https://create.roblox.com/store/asset/4751140181) | Macpyas | 15 scripts, 748,516 triangles, 93% of 1,000+ votes | Roblox |
 | [City Map](https://create.roblox.com/store/asset/11486778910) | ItsTermi45 | No scripts, 711,233 triangles, 93% of 600+ votes | Roblox |
-| [City map modified for car crashes](https://create.roblox.com/store/asset/10116855561) | RCarCrash | No scripts, 711,233 triangles, 91% of 500+ votes | Roblox |
 | [Forest Map](https://create.roblox.com/store/asset/6431260688) | ScriptedHed | No scripts, 561,654 triangles, 94% of 400+ votes | Roblox |
 | [Goblin Town Map](https://create.roblox.com/store/asset/897595038) | UndoneBuilder | No scripts, 194,690 triangles, 96% of 300+ votes | Roblox |
 | [The Generic Park Bench with Seats](https://create.roblox.com/store/asset/741384218) | FoxyTheSaphradite | No scripts, 5,644 triangles, 94% of 300+ votes | Roblox |
 | [Synty Dungeon Pack: Weapons & Props](https://create.roblox.com/store/asset/6933790012) | Roblox | No scripts, 141,121 triangles, 94% of 300+ votes | Roblox |
 | [Simulator Map](https://create.roblox.com/store/asset/9691684450) | lotus\_lass | No scripts, 45,366 triangles, 96% of 200+ votes | Roblox |
-| [CITY MAP](https://create.roblox.com/store/asset/11420888914) | ClownZEET | No scripts, 711,233 triangles, 94% of 200+ votes | Roblox |
 | [Realistic Canyon Map Modern Nature Forest RP](https://create.roblox.com/store/asset/18742002770) | Manestronomer | No scripts, 1,726,073 triangles, 99% of 100+ votes | Roblox |
 | [Lobby](https://create.roblox.com/store/asset/9398475440) | FirelyyDevv | No scripts, 601,332 triangles, 99% of 100+ votes | Roblox |
 | [Realistic Forest Map](https://create.roblox.com/store/asset/90896795257560) | demauri’s hub | 18 scripts, 1,185,190 triangles, 98% of 100+ votes | Roblox |
@@ -1932,15 +1932,15 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [Floating Lobby](https://create.roblox.com/store/asset/95512398319263) | MISUKEMA\_YT | No scripts, 9,264 triangles, 100% of 30+ votes | Roblox |
 | [Snow Simulator Map](https://create.roblox.com/store/asset/10150148904) | Esko\_Cayden | No scripts, 16,192 triangles, 94% of 30+ votes | Roblox |
 | [Tower Defense Map](https://create.roblox.com/store/asset/10599281173) | SayHelloToLazar | No scripts, 17,168 triangles, 91% of 30+ votes | Roblox |
-| [Ruddev's Battle Royale Open Sourced](https://devforum.roblox.com/t/os-game-ruddevs-battle-royale-open-sourced/340548) | - | Quickly, our intentions here are to make our previous project, Ruddev’s Battle Ro, 1,056 likes, last reply 2026 | Check page |
-| [Miner's Haven open-sourced](https://devforum.roblox.com/t/miners-haven-open-sourced-everything-you-need-to-make-your-own-factory-game/350767) | - | everything you need to make your own factory game, 684 likes, last reply 2024 | Check page |
-| [Vesteria Open-Source](https://devforum.roblox.com/t/vesteria-open-source/842436) | - | In early 2020, Vesteria winded down and the team underwent a huge effort to convert the, 597 likes, last reply 2022 | Check page |
-| [Dysymmetrical](https://devforum.roblox.com/t/dysymmetrical-an-open-source-asymmetrical-game-engine-framework/4007783) | - | An open-source, asymmetrical game engine, 360 likes, last reply 2026 | Check page |
-| [Semi-Realistic Storm Chasing Kit](https://devforum.roblox.com/t/semi-realistic-storm-chasing-kit/2968791) | - | This is no longer being worked on, 359 likes, last reply 2026 | Check page |
-| [Open Source Environments](https://devforum.roblox.com/t/open-source-environments/1175958) | - | 235 likes, last reply 2022 | Check page |
-| [I've open-sourced Dungeon Life](https://devforum.roblox.com/t/ive-open-sourced-dungeon-life/419980) | - | If you want a fairly advanced, complicated project, 223 likes, last reply 2023 | Check page |
-| [Open Source City Explorer Game](https://devforum.roblox.com/t/open-source-city-explorer-game/588000) | - | 205 likes, last reply 2022 | Check page |
-| [Polylands Open Sourced Survival Game](https://devforum.roblox.com/t/os-game-polylands-open-sourced-survival-game/347122) | - | This means that you do give credit t, 204 likes, last reply 2021 | Check page |
+| [Ruddev's Battle Royale](https://devforum.roblox.com/t/os-game-ruddevs-battle-royale-open-sourced/340548) | - | Complete Roblox game project released as open source, 1,056 likes, last reply 2026 | Check page |
+| [Miner's Haven](https://devforum.roblox.com/t/miners-haven-open-sourced-everything-you-need-to-make-your-own-factory-game/350767) | - | Apache-licensed scripts and place file for a factory-building game, 684 likes, last reply 2024 | Check page |
+| [Vesteria](https://devforum.roblox.com/t/vesteria-open-source/842436) | - | Open-source release of a fantasy MMORPG built on Roblox, 597 likes, last reply 2022 | Check page |
+| [Dysymmetrical](https://devforum.roblox.com/t/dysymmetrical-an-open-source-asymmetrical-game-engine-framework/4007783) | - | Open-source framework for creating asymmetrical games in Roblox, 360 likes, last reply 2026 | Check page |
+| [Storm chasing kit](https://devforum.roblox.com/t/semi-realistic-storm-chasing-kit/2968791) | - | Discontinued starter kit for building storm chasing games, 359 likes, last reply 2026 | Check page |
+| [Terrain environment places](https://devforum.roblox.com/t/open-source-environments/1175958) | - | Open Roblox places demonstrating specific terrain building styles, 235 likes, last reply 2022 | Check page |
+| [Dungeon Life](https://devforum.roblox.com/t/ive-open-sourced-dungeon-life/419980) | - | Open-sourced Roblox game project shared for developer reference, 223 likes, last reply 2023 | Check page |
+| [City Explorer](https://devforum.roblox.com/t/open-source-city-explorer-game/588000) | - | Open-source demo rendering real-world cities at runtime using map tiles, 205 likes, last reply 2022 | Check page |
+| [Polylands](https://devforum.roblox.com/t/os-game-polylands-open-sourced-survival-game/347122) | - | MIT-licensed open-source survival game project for Roblox, 204 likes, last reply 2021 | Check page |
 | [FISHING BAY, Low Poly Fishing Pack](https://harmashyn.itch.io/fishing-bay) | harmashyn | Free on itch.io | Check page |
 | [MINING DEPTHS, Low Poly Mining Pack](https://harmashyn.itch.io/mining-depths) | harmashyn | Free on itch.io | Check page |
 | [Low-Poly World 3D Models: Pirate, Fantasy, Sci-Fi & more (368 free GLB)](https://shurikenstudio.itch.io/world-kits-3d-models) | shurikenstudio | Free on itch.io | Check page |
@@ -1986,7 +1986,6 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [PBR TEXTURE PACK](https://create.roblox.com/store/asset/8446461431) | alvarito32 | 1 script, 9,400 triangles, 94% of 1,000+ votes | Roblox |
 | [Cartoon Obby Sky](https://create.roblox.com/store/asset/6216752998) | xWheel | No scripts, 92% of 1,000+ votes | Roblox |
 | [(11,000+ PBR) Ultimate Material Pack Plus (8K UHD)](https://create.roblox.com/store/asset/13538302090) | walmartgamchair | No scripts, 91% of 1,000+ votes | Roblox |
-| [Realistic Lighting by 10 1F](https://create.roblox.com/store/asset/5427152789) | 10\_1F | No scripts, 91% of 1,000+ votes | Roblox |
 | [(ST) PBR Material/Texture MEGA Pack](https://create.roblox.com/store/asset/11143672263) | DerSteavi | No scripts, 96% of 900+ votes | Roblox |
 | [Snow Skybox](https://create.roblox.com/store/asset/4604073339) | DovysCleveri | No scripts, 93% of 800+ votes | Roblox |
 | [Cartoon Sky](https://create.roblox.com/store/asset/10594688909) | xor25th | No scripts, 93% of 700+ votes | Roblox |
@@ -2014,10 +2013,8 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [Sparkling Night Sky](https://create.roblox.com/store/asset/10610570551) | MaliceOni | No scripts, 97% of 200+ votes | Roblox |
 | [Cold Winter Night Sky](https://create.roblox.com/store/asset/5347171525) | Vupatu | No scripts, 97% of 200+ votes | Roblox |
 | [Realistic Space Skybox](https://create.roblox.com/store/asset/136402262) | Hydrablox | No scripts, 96% of 200+ votes | Roblox |
-| [Realistic lighting](https://create.roblox.com/store/asset/8790041926) | horydev | No scripts, 95% of 200+ votes | Roblox |
 | [clouds skybox](https://create.roblox.com/store/asset/3146864089) | Aaroncy | No scripts, 95% of 200+ votes | Roblox |
 | [Clear Sunset Sky](https://create.roblox.com/store/asset/5670857230) | HeyItzDaredevil | No scripts, 95% of 200+ votes | Roblox |
-| [Cartoon Sky](https://create.roblox.com/store/asset/15313376186) | H0L0HKDOFiH | No scripts, 94% of 200+ votes | Roblox |
 | [Realistic Clouds skybox](https://create.roblox.com/store/asset/11832261916) | FlipGalaxy | No scripts, 94% of 200+ votes | Roblox |
 | [Night Sky With Moon](https://create.roblox.com/store/asset/4895217824) | SkeepyCounterpaws | No scripts, 94% of 200+ votes | Roblox |
 | [Realistic Lighting](https://create.roblox.com/store/asset/5572785846) | tappblatt | No scripts, 93% of 200+ votes | Roblox |
@@ -2036,21 +2033,17 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [Texture pack (realistic)](https://create.roblox.com/store/asset/12433695725) | Richo\_boiii | No scripts, 8,658 triangles, 96% of 100+ votes | Roblox |
 | [Sunset Skybox](https://create.roblox.com/store/asset/3017752195) | bestgamer\_inroblox | No scripts, 96% of 100+ votes | Roblox |
 | [Modern City Materials Pack](https://create.roblox.com/store/asset/13168345645) | Roblox | No scripts, 96% of 100+ votes | Roblox |
-| [Custom Anime Sky](https://create.roblox.com/store/asset/7644308848) | Txmpest\_Dev | No scripts, 96% of 100+ votes | Roblox |
 | [WHITE SKYBOX](https://create.roblox.com/store/asset/125900463) | Scorpyd | No scripts, 96% of 100+ votes | Roblox |
 | [Spider Web Mesh](https://create.roblox.com/store/asset/299892678) | Mistertitanic44 | No scripts, 1,448 triangles, 95% of 100+ votes | Roblox |
 | [(SKY) Realistic Galaxy](https://create.roblox.com/store/asset/8888228687) | SunsetsOffTheCoast | No scripts, 94% of 100+ votes | Roblox |
 | [realistic lighting v2 (future must be on for good)](https://create.roblox.com/store/asset/12202329206) | darally2020 | No scripts, 93% of 100+ votes | Roblox |
 | [sunset mountains](https://create.roblox.com/store/asset/18222793470) | scriptsnewaccount | No scripts, 93% of 100+ votes | Roblox |
 | [Earth & Stars Night Sky](https://create.roblox.com/store/asset/2148314180) | Kracish | No scripts, 93% of 100+ votes | Roblox |
-| [Galaxy Nebula Space Sky](https://create.roblox.com/store/asset/18618101697) | Axelius | No scripts, 92% of 100+ votes | Roblox |
 | [Scary red sky Real skybox](https://create.roblox.com/store/asset/136055162054954) | trallamone5 | No scripts, 92% of 100+ votes | Roblox |
-| [Night time Sky](https://create.roblox.com/store/asset/2180481285) | Octo\_142 | No scripts, 92% of 100+ votes | Roblox |
 | [Winter Skybox](https://create.roblox.com/store/asset/9515174277) | mieszk2009 | No scripts, 91% of 100+ votes | Roblox |
 | [Galaxy Skybox](https://create.roblox.com/store/asset/9016402918) | Festivereinhard2 | No scripts, 91% of 100+ votes | Roblox |
 | [Space Skybox HD - Ecliptic](https://create.roblox.com/store/asset/168535358) | Pulsarnova | 1 script, 90% of 100+ votes | Roblox |
 | [Alex's VFX Texture Pack Expansion / Particle pack](https://create.roblox.com/store/asset/15527901599) | Alexandsm\_youtube | 1 script, 8,502 triangles, 98% of 90+ votes | Roblox |
-| [Snow Skybox](https://create.roblox.com/store/asset/2706122232) | SovereignVirtus | No scripts, 97% of 90+ votes | Roblox |
 | [Rain sky](https://create.roblox.com/store/asset/17279261359) | Guest523499 | No scripts, 97% of 90+ votes | Roblox |
 | [Pre 2022 Old Materials & Terrain PBR Texture Pack](https://create.roblox.com/store/asset/12802365457) | Macovei2057 | No scripts, 95% of 90+ votes | Roblox |
 | [Nebula/Pink Galaxy Sky](https://create.roblox.com/store/asset/13581482229) | Mcsnappy | No scripts, 99% of 80+ votes | Roblox |
@@ -2058,13 +2051,11 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [warped anime sky](https://create.roblox.com/store/asset/14559810477) | TTan\_builds | No scripts, 93% of 80+ votes | Roblox |
 | [Starry Night Sky](https://create.roblox.com/store/asset/8412940623) | SecretGeorgi | No scripts, 91% of 80+ votes | Roblox |
 | [High Resolution Fantasy Anime Sky Battleground](https://create.roblox.com/store/asset/18359016435) | Manestronomer | No scripts, 100% of 70+ votes | Roblox |
-| [Cartoon Sky](https://create.roblox.com/store/asset/2602176952) | promaster11111 | No scripts, 99% of 70+ votes | Roblox |
 | [Chill Sunset Sky](https://create.roblox.com/store/asset/16822834327) | The Gangster Group (with cheese gaming) | No scripts, 95% of 70+ votes | Roblox |
 | [Desert Skybox](https://create.roblox.com/store/asset/11936433291) | HEXAGON PRODUCTION'S | No scripts, 95% of 70+ votes | Roblox |
 | [Cartoon SkyBox](https://create.roblox.com/store/asset/15387348852) | DobbiyBlox | No scripts, 94% of 70+ votes | Roblox |
 | [Night Sky Box](https://create.roblox.com/store/asset/55350742) | lustspells | No scripts, 92% of 70+ votes | Roblox |
 | [War skybox](https://create.roblox.com/store/asset/9349433253) | Captain\_Arno | No scripts, 90% of 70+ votes | Roblox |
-| [Night Skybox](https://create.roblox.com/store/asset/15803128405) | STREETBALL by JakeGreenway | No scripts, 98% of 60+ votes | Roblox |
 | [Space Skybox](https://create.roblox.com/store/asset/1735531889) | FEARLESS\_AM0S | No scripts, 97% of 60+ votes | Roblox |
 | [Foggy Atmosphere](https://create.roblox.com/store/asset/5718473983) | Avertnus | No scripts, 95% of 60+ votes | Roblox |
 | [Realistic Clear Skies (SKYBOX)](https://create.roblox.com/store/asset/11219565245) | TrainMaker6 | No scripts, 94% of 60+ votes | Roblox |
@@ -2093,28 +2084,27 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [Gray Cloud Sky HD](https://create.roblox.com/store/asset/15542535203) | MelinoucheGirl2 | No scripts, 97% of 30+ votes | Roblox |
 | [Skybox Sky city](https://create.roblox.com/store/asset/11521606412) | PichucitoTom | No scripts, 95% of 30+ votes | Roblox |
 | [Particle Texture Pack](https://create.roblox.com/store/asset/13001823836) | BryanROBLOXgamer10 | No scripts, 1,120 triangles, 91% of 30+ votes | Roblox |
-| [3DSkybox](https://devforum.roblox.com/t/3dskybox-a-way-to-create-more-immersive-skyboxes-for-your-game/208760) | - | A way to create more immersive skyboxes for your game, 908 likes, last reply 2026 | Check page |
-| [LampLight](https://devforum.roblox.com/t/lamplight-global-illumination-for-roblox-new-v12/1837877) | - | Global Illumination For Roblox, 536 likes, last reply 2025 | Check page |
-| [Sampling Terrain Water Height at Any Position](https://devforum.roblox.com/t/sampling-terrain-water-height-at-any-position/1239132) | - | Have you ever wanted to create a buoy or boat or make any effect that required the height of a wave in Roblox, 441 likes, last reply 2026 | Check page |
-| [Free shirt shadows and shading](https://devforum.roblox.com/t/free-shirt-shadows-and-shading/1607565) | - | These are free shadow templates for Roblox clothing, 406 likes, last reply 2025 | Check page |
-| [High performance water](https://devforum.roblox.com/t/high-performance-water-swimmable-part-20/2038483) | - | Swimmable part 2.0, 310 likes, last reply 2026 | Check page |
-| [Swimmable part. High performance water](https://devforum.roblox.com/t/swimmable-part-high-performance-water/1333643) | - | This has been deprecated in favor of the new version, go check that one out ▶ Old one, 299 likes, last reply 2026 | Check page |
-| [Simulated Ocean with EditableMesh](https://devforum.roblox.com/t/simulated-ocean-with-editablemesh/3562339) | - | 288 likes, last reply 2026 | Check page |
-| [Baked Lighting "Engine"](https://devforum.roblox.com/t/baked-lighting-engine-update-1/2075261) | - | Update 1, 262 likes, last reply 2025 | Check page |
-| [Immersive Environments V2](https://devforum.roblox.com/t/immersive-environments-v2-advanced-package-based-audio-and-lighting-control/962709) | - | Advanced 'Package'-Based Audio and Lighting Control, 230 likes, last reply 2025 | Check page |
-| [Voxel](https://devforum.roblox.com/t/voxel-free-volumetric-lighting-v081-late-beta-rewrite/3259368) | - | Free Volumetric Lighting: v0.81, 210 likes, last reply 2026 | Check page |
-| [Realistic FFT Ocean](https://devforum.roblox.com/t/realistic-fft-ocean/2950964) | - | Summary This is an implementation of an Ocean-Spectra, the Philips spectrum, to be exact, 195 likes, last reply 2026 | Check page |
-| [Performant skinned mesh ocean with built-in support for floatable obje](https://devforum.roblox.com/t/performant-skinned-mesh-ocean-with-built-in-support-for-floatable-objects-boats-ships-and-more/1820025) | - | 194 likes, last reply 2025 | Check page |
-| [Custom Baked Lighting “Engine”](https://devforum.roblox.com/t/custom-baked-lighting-%E2%80%9Cengine%E2%80%9D/1748754) | - | The way lighting is rendered using this s, 190 likes, last reply 2025 | Check page |
-| [Volumetric Lighting / Fog Implementation](https://devforum.roblox.com/t/new-volumetric-lighting-fog-implementation/3164737) | - | NEW IMPLEMENTATION (Uses Beams instead of Particle Emitters): Beams are less performant than particles, 177 likes, last reply 2026 | Check page |
-| [Light detection revamp](https://devforum.roblox.com/t/light-detection-revamp-optimized-and-more-accurate/1898937) | - | Optimized and more accurate, 170 likes, last reply 2026 | Check page |
-| [Realistic Boat System (Floats on terrain water)](https://devforum.roblox.com/t/realistic-boat-system-floats-on-terrain-water-optimized-free/3541235) | - | Optimized, Free, 157 likes, last reply 2025 | Check page |
-| [EditableImage Baked Lighting](https://devforum.roblox.com/t/editableimage-baked-lighting-raytraced-global-illumination-soft-shadows/3191321) | - | Video Showcase: Notice - Read Me, 143 likes, last reply 2026 | Check page |
-| [Realistic Dynamic Lighting](https://devforum.roblox.com/t/v11-realistic-dynamic-lighting-open-sourced/2837777) | - | Open Sourced, 143 likes, last reply 2025 | Check page |
-| [LightPlus+](https://devforum.roblox.com/t/lightplus-lighting-made-easy/376341) | - | Lighting made easy, 136 likes, last reply 2021 | Check page |
-| [Introducing RLTime](https://devforum.roblox.com/t/introducing-rltime-real-time-lighting-time-simulation/2580236) | - | Real-Time Lighting & Time Simulation, 133 likes, last reply 2025 | Check page |
-| [Sky3D](https://devforum.roblox.com/t/archive-sky3d-create-3d-fast-skies-extremely-easily/1195050) | - | Create 3D, fast skies extremely easily, 133 likes, last reply 2021 | Check page |
-| [(Ver 1.0) MaterialPlus](https://devforum.roblox.com/t/ver-10-materialplus-create-professional-looking-interface-for-your-games/601908) | - | Create professional looking interface for your games, 120 likes, last reply 2023 | Check page |
+| [3DSkybox](https://devforum.roblox.com/t/3dskybox-a-way-to-create-more-immersive-skyboxes-for-your-game/208760) | - | ViewportFrame model for displaying 3D skybox environments in games, 908 likes, last reply 2026 | Check page |
+| [LampLight](https://devforum.roblox.com/t/lamplight-global-illumination-for-roblox-new-v12/1837877) | - | Studio plugin that bakes global illumination bounce lighting into scenes, 536 likes, last reply 2025 | Check page |
+| [Terrain water height sampler](https://devforum.roblox.com/t/sampling-terrain-water-height-at-any-position/1239132) | - | Calculates Roblox terrain wave height at any world position, 441 likes, last reply 2026 | Check page |
+| [Shirt shadow templates](https://devforum.roblox.com/t/free-shirt-shadows-and-shading/1607565) | - | Overlay templates for adding shading to Roblox clothing shirts, 406 likes, last reply 2025 | Check page |
+| [Swimmable Part](https://devforum.roblox.com/t/high-performance-water-swimmable-part-20/2038483) | - | Rewritten system creating swimmable water volumes from parts, 310 likes, last reply 2026 | Check page |
+| [EditableMesh simulated ocean](https://devforum.roblox.com/t/simulated-ocean-with-editablemesh/3562339) | - | Simulates Gerstner ocean waves using Roblox EditableMesh, 288 likes, last reply 2026 | Check page |
+| [Baked Lighting Engine](https://devforum.roblox.com/t/baked-lighting-engine-update-1/2075261) | - | Outdated light transport simulation system for baking scene lighting, 262 likes, last reply 2025 | Check page |
+| [Immersive Environments](https://devforum.roblox.com/t/immersive-environments-v2-advanced-package-based-audio-and-lighting-control/962709) | - | Package-based system controlling in-game audio and lighting settings, 230 likes, last reply 2025 | Check page |
+| [Voxel](https://devforum.roblox.com/t/voxel-free-volumetric-lighting-v081-late-beta-rewrite/3259368) | - | Drag-and-drop volumetric lighting system for ShadowMap and Future modes, 210 likes, last reply 2026 | Check page |
+| [FFT Ocean](https://devforum.roblox.com/t/realistic-fft-ocean/2950964) | - | Generates Philips-spectrum ocean waves on EditableMesh using Fast Fourier transforms, 195 likes, last reply 2026 | Check page |
+| [Skinned mesh ocean](https://devforum.roblox.com/t/performant-skinned-mesh-ocean-with-built-in-support-for-floatable-objects-boats-ships-and-more/1820025) | - | PBR water system supporting floating boats, ships, and other objects, 194 likes, last reply 2025 | Check page |
+| [Custom Baked Lighting Engine](https://devforum.roblox.com/t/custom-baked-lighting-%E2%80%9Cengine%E2%80%9D/1748754) | - | Lighting simulation designed to supplement or replace Roblox lighting, 190 likes, last reply 2025 | Check page |
+| [Volumetric fog implementation](https://devforum.roblox.com/t/new-volumetric-lighting-fog-implementation/3164737) | - | Creates volumetric lighting and fog effects using beams or particles, 177 likes, last reply 2026 | Check page |
+| [Light detection module](https://devforum.roblox.com/t/light-detection-revamp-optimized-and-more-accurate/1898937) | - | Updated scripting module that detects lighting in Roblox games, 170 likes, last reply 2026 | Check page |
+| [Terrain water boat system](https://devforum.roblox.com/t/realistic-boat-system-floats-on-terrain-water-optimized-free/3541235) | - | Simulates floating boats using terrain wave height calculations, 157 likes, last reply 2025 | Check page |
+| [EditableImage Baked Lighting](https://devforum.roblox.com/t/editableimage-baked-lighting-raytraced-global-illumination-soft-shadows/3191321) | - | Experimental framework computing raytraced global illumination and soft shadows, 143 likes, last reply 2026 | Check page |
+| [Dynamic lighting system](https://devforum.roblox.com/t/v11-realistic-dynamic-lighting-open-sourced/2837777) | - | Tweens lighting properties on either the client or server, 143 likes, last reply 2025 | Check page |
+| [LightPlus+](https://devforum.roblox.com/t/lightplus-lighting-made-easy/376341) | - | Studio plugin for configuring game lighting settings, 136 likes, last reply 2021 | Check page |
+| [RLTime](https://devforum.roblox.com/t/introducing-rltime-real-time-lighting-time-simulation/2580236) | - | Simulates real-world time and real-time lighting in Roblox experiences, 133 likes, last reply 2025 | Check page |
+| [Sky3D](https://devforum.roblox.com/t/archive-sky3d-create-3d-fast-skies-extremely-easily/1195050) | - | Archived resource for building 3D skies in Roblox, 133 likes, last reply 2021 | Check page |
+| [MaterialPlus](https://devforum.roblox.com/t/ver-10-materialplus-create-professional-looking-interface-for-your-games/601908) | - | Module for creating Material-style user interface elements in Roblox, 120 likes, last reply 2023 | Check page |
 | [5 Free Space Skyboxes (8K)](https://cmd-terada.itch.io/free-space-skyboxes) | cmd-terada | Free on itch.io | Check page |
 
 ## Textures and decals
@@ -2126,10 +2116,10 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [Grass Texture (OLD)](https://create.roblox.com/store/asset/10754223193) | Syd1enS | 100% of 10+ votes | Roblox |
 | [Grass Texture](https://create.roblox.com/store/asset/36403586) | Destrings | 91% of 10+ votes | Roblox |
 | [Shop Icon](https://create.roblox.com/store/asset/9405933234) | Unreal Creation | 89% of 10+ votes | Roblox |
-| [All Roblox Part Textures (PRE JUNE 2021)](https://devforum.roblox.com/t/all-roblox-part-textures-pre-june-2021/219437) | - | This time, all files will be downloadable here, as, 394 likes, last reply 2024 | Check page |
-| [21 assorted realistic seamless tiling textures + 8 decals](https://devforum.roblox.com/t/21-assorted-realistic-seamless-tiling-textures-8-decals/546930) | - | 239 likes, last reply 2021 | Check page |
-| [Experimental MeshPart Texture Dissolver](https://devforum.roblox.com/t/experimental-meshpart-texture-dissolver-fixed/3176663) | - | Now with emissive mask support and more features, 159 likes, last reply 2026 | Check page |
-| [PBR Texture Pack + MeshParts](https://devforum.roblox.com/t/pbr-texture-pack-meshparts/1674097) | - | PBR textures are a set of images that when, 137 likes, last reply 2023 | Check page |
+| [Classic Roblox part textures](https://devforum.roblox.com/t/all-roblox-part-textures-pre-june-2021/219437) | - | Downloadable archive of pre-June 2021 Roblox material textures, 394 likes, last reply 2024 | Check page |
+| [Grunge textures and decals](https://devforum.roblox.com/t/21-assorted-realistic-seamless-tiling-textures-8-decals/546930) | - | Pack of 21 tiling textures and 8 decals, 239 likes, last reply 2021 | Check page |
+| [Dissolver](https://devforum.roblox.com/t/experimental-meshpart-texture-dissolver-fixed/3176663) | - | Module that dissolves MeshPart textures with emissive mask support, 159 likes, last reply 2026 | Check page |
+| [PBR texture and MeshPart pack](https://devforum.roblox.com/t/pbr-texture-pack-meshparts/1674097) | - | Collection of physically based surface images and mesh assets, 137 likes, last reply 2023 | Check page |
 | [Gouache Lite: 30 Free Hand-Painted PBR Materials](https://sendudev.itch.io/gouache-lite) | sendudev | Free sample of a paid pack | Check page |
 | [Stud Textures](https://kingkade100.itch.io/stud-textures) | kingkade100 | Free on itch.io | Check page |
 | [Low Poly Starter Pack, FREE 22 Models + 6 Textures](https://persik-67.itch.io/low-poly-starter-pack-free) | persik-67 | Free on itch.io | Check page |
@@ -2223,37 +2213,36 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [Confetti Machine](https://create.roblox.com/store/asset/868205073) | aWildRynz | No scripts, 288 triangles, 94% of 30+ votes | Roblox |
 | [LIGHTNING EFFECT PACK](https://create.roblox.com/store/asset/8810377878) | coolchristopher912\_2 | No scripts, 92% of 30+ votes | Roblox |
 | [ball trails](https://create.roblox.com/store/asset/15860476143) | zjulee | No scripts, 20,132 triangles, 92% of 30+ votes | Roblox |
-| [Wind Shake](https://devforum.roblox.com/t/wind-shake-high-performance-wind-effect-for-leaves-and-foliage/1039806) | - | High performance wind effect for leaves and foliage, 1,593 likes, last reply 2026 | Check page |
-| [EZ Camera Shake ported to Roblox](https://devforum.roblox.com/t/ez-camera-shake-ported-to-roblox/98482) | - | 1,500 likes, last reply 2025 | Check page |
-| [v1.1 Lightning Beams](https://devforum.roblox.com/t/effect-v11-lightning-beams-seamless-smooth-and-procedurally-animated-with-beam-like-properties/843534) | - | Seamless, smooth and procedurally animated with beam-like properties, 1,447 likes, last reply 2025 | Check page |
-| [Rain Module + Plugin](https://devforum.roblox.com/t/rain-module-plugin/157190) | - | 1,271 likes, last reply 2026 | Check page |
-| [DistanceFade](https://devforum.roblox.com/t/distancefade-a-transparency-falloff-effect-for-your-games/3136828) | - | A transparency falloff effect for your games, 1,003 likes, last reply 2026 | Check page |
-| [Lens flare system, easily usable by builders or scripters](https://devforum.roblox.com/t/lens-flare-system-easily-usable-by-builders-or-scripters/4021857) | - | 815 likes, last reply 2026 | Check page |
-| [Screen Distortion Rain](https://devforum.roblox.com/t/screen-distortion-rain/238754) | - | For games with rainy environments, having dropl, 765 likes, last reply 2025 | Check page |
-| [Blood Engine](https://devforum.roblox.com/t/blood-engine-a-droplet-emitter-system/2545682) | - | A droplet emitter system, 748 likes, last reply 2026 | Check page |
-| [Electric Arcs Effect](https://devforum.roblox.com/t/electric-arcs-effect/228413) | - | This is an implementation of an electric arc effect for Roblox games, 700 likes, last reply 2025 | Check page |
-| [Dynamic Weather Library (Beta 1.0)](https://devforum.roblox.com/t/dynamic-weather-library-beta-10/1547614) | - | 647 likes, last reply 2025 | Check page |
-| [Lumina](https://devforum.roblox.com/t/update-020-lumina-a-custom-particle-system/2963557) | - | A custom particle system, 610 likes, last reply 2026 | Check page |
-| [Collideable Particles FX](https://devforum.roblox.com/t/collideable-particles-fx-v402-cleanup/2279402) | - | A very performant Collisions Particles Module, 514 likes, last reply 2026 | Check page |
-| [Yuruzuu's Open Source VFX](https://devforum.roblox.com/t/yuruzuus-open-source-vfx/1840021) | - | If you are going to use these for, 440 likes, last reply 2026 | Check page |
-| [rParticle](https://devforum.roblox.com/t/rparticle-the-light-weight-open-source-gui-particle-system/680038) | - | The light weight, open source, GUI particle system, 377 likes, last reply 2023 | Check page |
-| [Volumetric Clouds](https://devforum.roblox.com/t/volumetric-clouds-phase-2/1230617) | - | Phase 2, 372 likes, last reply 2025 | Check page |
-| [Object "X-Ray/Highlighting" System](https://devforum.roblox.com/t/object-x-rayhighlighting-system/243531) | - | The source can be found here: GitHub - Imaginaerume/rbx-ObjectHighlighter: This module allows you to ma, 354 likes, last reply 2024 | Check page |
-| [Bubble Module](https://devforum.roblox.com/t/bubble-module-distortion-effect/2449702) | - | Distortion Effect, 336 likes, last reply 2026 | Check page |
-| [Free Posterize/Dithering Effect](https://devforum.roblox.com/t/free-posterizedithering-effect/2773747) | - | Please note that this effect has been made for ShadowMap and Future Lighting, 283 likes, last reply 2026 | Check page |
-| [3D Particle System](https://devforum.roblox.com/t/3d-particle-system/2041301) | - | Since today my 3D Particle system has been released, You can use it by installing my Partic, 259 likes, last reply 2024 | Check page |
-| [Weather Script for roblox](https://devforum.roblox.com/t/weather-script-for-roblox/3158864) | - | Introducing HYPER Weather-a meticulously crafted weather system that redefines how environments come to l, 236 likes, last reply 2026 | Check page |
-| [(Open Source) ActiveVignette system using Particles](https://devforum.roblox.com/t/open-source-activevignette-system-using-particles/329603) | - | 205 likes, last reply 2025 | Check page |
-| [VortexFX](https://devforum.roblox.com/t/vortexfx-v1065-a-3d-particle-system-for-all-your-3d-particle-needs/3131414) | - | V1.0.65 - A 3D Particle system for all your 3D Particle needs, 201 likes, last reply 2026 | Check page |
-| [Free to use cartoon particle effects](https://devforum.roblox.com/t/free-to-use-cartoon-particle-effects/244195) | - | From left to right: Fire Light smoke Dark smoke Snow Rain Hail/Sleet All of these are free to use, no, 178 likes, last reply 2025 | Check page |
-| [Volumetric Clouds Module](https://devforum.roblox.com/t/volumetric-clouds-module/1225301) | - | This module is a module that generates Volumetric Clouds within the Roblox engine, 178 likes, last reply 2021 | Check page |
-| [Wind Effect](https://devforum.roblox.com/t/wind-effect-customizable-module/1024867) | - | Customizable - Module, 149 likes, last reply 2025 | Check page |
-| [EzDistort](https://devforum.roblox.com/t/ezdistort-simple-camera-distortion-module/3738071) | - | Simple Camera Distortion Module, 144 likes, last reply 2026 | Check page |
-| [Prisma](https://devforum.roblox.com/t/prisma-3d-particle-emitters/5022516) | - | 3D Particle Emitters, 137 likes, last reply 2026 | Check page |
-| [NoFreefall Module](https://devforum.roblox.com/t/nofreefall-module-create-a-similar-effect-to-going-beyond-the-boundaries-from-mario-galaxy/2050779) | - | Create a similar effect to going beyond the boundaries from Mario Galaxy, 136 likes, last reply 2023 | Check page |
-| [VFX Forge](https://devforum.roblox.com/t/plugin-vfx-forge-an-advanced-custom-vfx-system/3867553) | - | An advanced custom VFX system, 135 likes, last reply 2026 | Check page |
-| [Weather System](https://devforum.roblox.com/t/weather-system-open-sourced/1161652) | - | This weather system includes almost everything you would need for a norma, 131 likes, last reply 2021 | Check page |
-| [Particle Collisions](https://devforum.roblox.com/t/particle-collisions-prevent-particles-from-going-through-walls-and-easily-create-particle-collisions/1601397) | - | prevent particles from going through walls! And easily create particle collisions, 129 likes, last reply 2024 | Check page |
+| [Wind Shake](https://devforum.roblox.com/t/wind-shake-high-performance-wind-effect-for-leaves-and-foliage/1039806) | - | Module animating swaying foliage and leaves in Roblox worlds, 1,593 likes, last reply 2026 | Check page |
+| [EZ Camera Shake](https://devforum.roblox.com/t/ez-camera-shake-ported-to-roblox/98482) | - | Roblox port of the Unity camera shaking module, 1,500 likes, last reply 2025 | Check page |
+| [Lightning Beams](https://devforum.roblox.com/t/effect-v11-lightning-beams-seamless-smooth-and-procedurally-animated-with-beam-like-properties/843534) | - | Procedurally animated layered electricity effects with beam-style properties, 1,447 likes, last reply 2025 | Check page |
+| [Rain Module and Plugin](https://devforum.roblox.com/t/rain-module-plugin/157190) | - | Open-source module and Studio tool generating environmental rain effects, 1,271 likes, last reply 2026 | Check page |
+| [DistanceFade](https://devforum.roblox.com/t/distancefade-a-transparency-falloff-effect-for-your-games/3136828) | - | Module applying distance-based transparency falloff effects to objects, 1,003 likes, last reply 2026 | Check page |
+| [Lens flare system](https://devforum.roblox.com/t/lens-flare-system-easily-usable-by-builders-or-scripters/4021857) | - | Creates camera flare effects with bloom using ParticleEmitters, 815 likes, last reply 2026 | Check page |
+| [Screen Distortion Rain](https://devforum.roblox.com/t/screen-distortion-rain/238754) | - | Renders glass raindrop distortion across the player viewport, 765 likes, last reply 2025 | Check page |
+| [Blood Engine](https://devforum.roblox.com/t/blood-engine-a-droplet-emitter-system/2545682) | - | Droplet emitter system for paint, water, and liquid effects, 748 likes, last reply 2026 | Check page |
+| [Electric Arcs Effect](https://devforum.roblox.com/t/electric-arcs-effect/228413) | - | Draws configurable sparks between two static or moving points, 700 likes, last reply 2025 | Check page |
+| [Dynamic Weather](https://devforum.roblox.com/t/dynamic-weather-library-beta-10/1547614) | - | Scripting module implementing changing weather conditions in Roblox, 647 likes, last reply 2025 | Check page |
+| [Lumina](https://devforum.roblox.com/t/update-020-lumina-a-custom-particle-system/2963557) | - | Studio plugin for building custom particle VFX with node UI, 610 likes, last reply 2026 | Check page |
+| [Collideable Particles FX](https://devforum.roblox.com/t/collideable-particles-fx-v402-cleanup/2279402) | - | Module enabling emitted particles to collide with world geometry, 514 likes, last reply 2026 | Check page |
+| [Yuruzuu's VFX](https://devforum.roblox.com/t/yuruzuus-open-source-vfx/1840021) | - | Collection of configurable ParticleEmitter visual effects for games, 440 likes, last reply 2026 | Check page |
+| [rParticle](https://devforum.roblox.com/t/rparticle-the-light-weight-open-source-gui-particle-system/680038) | - | Open-source system for rendering particle effects inside GUI elements, 377 likes, last reply 2023 | Check page |
+| [Volumetric Clouds](https://devforum.roblox.com/t/volumetric-clouds-phase-2/1230617) | - | Module generating 3D cloud effects with shadow casting support, 372 likes, last reply 2025 | Check page |
+| [ObjectHighlighter](https://devforum.roblox.com/t/object-x-rayhighlighting-system/243531) | - | Module adding X-ray and highlighting effects to Roblox objects, 354 likes, last reply 2024 | Check page |
+| [Bubble Module](https://devforum.roblox.com/t/bubble-module-distortion-effect/2449702) | - | Creates visual distortion effects while still rendering particles and glass, 336 likes, last reply 2026 | Check page |
+| [Posterize and dithering effect](https://devforum.roblox.com/t/free-posterizedithering-effect/2773747) | - | Post-processing lighting effect for ShadowMap and Future lighting modes, 283 likes, last reply 2026 | Check page |
+| [3D Particle System](https://devforum.roblox.com/t/3d-particle-system/2041301) | - | Renders three-dimensional particle effects in Roblox games, 259 likes, last reply 2024 | Check page |
+| [HYPER Weather](https://devforum.roblox.com/t/weather-script-for-roblox/3158864) | - | Script adding rain, snow, and storm effects to Roblox, 236 likes, last reply 2026 | Check page |
+| [ActiveVignette](https://devforum.roblox.com/t/open-source-activevignette-system-using-particles/329603) | - | Creates dynamic camera vignettes with distance support using ParticleEmitters, 205 likes, last reply 2025 | Check page |
+| [VortexFX](https://devforum.roblox.com/t/vortexfx-v1065-a-3d-particle-system-for-all-your-3d-particle-needs/3131414) | - | Outdated module for spawning 3D particle effects in Roblox, 201 likes, last reply 2026 | Check page |
+| [Cartoon particle effects](https://devforum.roblox.com/t/free-to-use-cartoon-particle-effects/244195) | - | Pack of stylized fire, smoke, snow, rain, and hail emitters, 178 likes, last reply 2025 | Check page |
+| [Wind Effect](https://devforum.roblox.com/t/wind-effect-customizable-module/1024867) | - | Module generating stylized visible air currents around players, 149 likes, last reply 2025 | Check page |
+| [EzDistort](https://devforum.roblox.com/t/ezdistort-simple-camera-distortion-module/3738071) | - | Module applying visual distortion effects to the game camera, 144 likes, last reply 2026 | Check page |
+| [Prisma](https://devforum.roblox.com/t/prisma-3d-particle-emitters/5022516) | - | General-purpose library and plugin for 3D particle emitters, 137 likes, last reply 2026 | Check page |
+| [NoFreefall](https://devforum.roblox.com/t/nofreefall-module-create-a-similar-effect-to-going-beyond-the-boundaries-from-mario-galaxy/2050779) | - | Recreates Mario Galaxy out-of-bounds boundary effects in Roblox, 136 likes, last reply 2023 | Check page |
+| [VFX Forge](https://devforum.roblox.com/t/plugin-vfx-forge-an-advanced-custom-vfx-system/3867553) | - | Studio plugin for building visual effects without code or via scripts, 135 likes, last reply 2026 | Check page |
+| [Weather system](https://devforum.roblox.com/t/weather-system-open-sourced/1161652) | - | Open-source scripts implementing environmental weather in Roblox games, 131 likes, last reply 2021 | Check page |
+| [Particle Collisions](https://devforum.roblox.com/t/particle-collisions-prevent-particles-from-going-through-walls-and-easily-create-particle-collisions/1601397) | - | Module preventing ParticleEmitters from passing through walls using PhysicsService, 129 likes, last reply 2024 | Check page |
 | [GitHub repo](https://github.com/buildthomas/Rain) | buildthomas | Rain effect simulation for Roblox games, 46 stars | Apache-2.0 |
 | [FREE Combat VFX Pack, Free Sample, Beany Studios](https://beanystudios.itch.io/free-combat-vfx-pack-free-sample-beany-studios) | beanystudios | Free sample of a paid pack | Check page |
 | [Kenney Particle Pack](https://kenney.nl/assets/particle-pack) | - | Particle textures for engines, import into Studio | CC0 |
@@ -2336,8 +2325,8 @@ Found something good? [Open an issue](https://github.com/loocnguyn/awesome-free-
 | [Glass Breaks 3](https://create.roblox.com/store/asset/9114592245) | ProSoundEffects | 0:03, by Pro Sound Effects | Roblox |
 | [Wrestling Crowd 1](https://create.roblox.com/store/asset/9120974911) | ProSoundEffects | 0:05, by Pro Sound Effects | Roblox |
 | [Glass Break 1](https://create.roblox.com/store/asset/9114590297) | ProSoundEffects | 0:03, by Pro Sound Effects | Roblox |
-| [Free SFX For You](https://devforum.roblox.com/t/free-sfx-for-you/1045528) | - | These are completely free to use as long as you credit me, 168 likes, last reply 2021 | Check page |
-| [Pack of royalty-free sound effects from Sonniss](https://devforum.roblox.com/t/pack-of-royalty-free-sound-effects-from-sonniss/129432) | - | The folks over at Sonniss release a pack of royalty-free sounds every year, to celebrate the annual GDC, 163 likes, last reply 2019 | Check page |
+| [Retro SFX pack](https://devforum.roblox.com/t/free-sfx-for-you/1045528) | - | Royalty-free collection of retro sound effects requiring creator credit, 168 likes, last reply 2021 | Check page |
+| [Sonniss GDC sound pack](https://devforum.roblox.com/t/pack-of-royalty-free-sound-effects-from-sonniss/129432) | - | Annual royalty-free sound effect collection released for game developers, 163 likes, last reply 2019 | Check page |
 | [Free Game SFX Sampler](https://micelducon.itch.io/free-game-sfx-sampler) | micelducon | Free sample of a paid pack | Check page |
 | [Sci-Fi Game SFX Pack, 18 Sounds](https://lothbroklabs.itch.io/sci-fi-game-sfx-pack-18-sounds) | lothbroklabs | Free on itch.io | Check page |
 | [Haunted Castle, Horror Music & SFX Pack Vol 1](https://the-nomad-soul.itch.io/haunted-castle-horror-music-sfx-pack-vol-1) | the-nomad-soul | Free on itch.io | Check page |

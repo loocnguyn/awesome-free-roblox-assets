@@ -1,0 +1,123 @@
+# Effects and particles
+name | by | details | license | page
+
+Rei's Particle Pack | ReiAkaris | No scripts, 4,652 triangles, 99% of 1,000+ votes | Roblox | https://create.roblox.com/store/asset/10198615035
+VFX PACK | Euphoric Games Community | No scripts, 18,286 triangles, 97% of 1,000+ votes | Roblox | https://create.roblox.com/store/asset/112672322113504
+VFX Pack | synmade | No scripts, 465,012 triangles, 95% of 1,000+ votes | Roblox | https://create.roblox.com/store/asset/7564537285
+3D Atmosphere | Pulsarnova | 10 scripts, 91% of 1,000+ votes | Roblox | https://create.roblox.com/store/asset/4996116798
+Rain System | Sub2HTR | 1 script, 86% of 1,000+ votes | Roblox | https://create.roblox.com/store/asset/10547212432
+Dust Particle Effect | nathfuzz | No scripts, 97% of 900+ votes | Roblox | https://create.roblox.com/store/asset/615333766
+Confetti Particles | Nanonauts | No scripts, 95% of 900+ votes | Roblox | https://create.roblox.com/store/asset/688963157
+Big snow effect | Green_Catzz | No scripts, 90% of 500+ votes | Roblox | https://create.roblox.com/store/asset/7491581109
+The Golden Particle Pack | GoldenMan_Dev | No scripts, 16,864 triangles, 98% of 400+ votes | Roblox | https://create.roblox.com/store/asset/16354714995
+Forest Portal Template | Roblox | 3 scripts, 80,092 triangles, 92% of 400+ votes | Roblox | https://create.roblox.com/store/asset/12931195430
+Christmas Tree with Color Changing Lights | Melismyx | 2 scripts, 14,988 triangles, 87% of 400+ votes | Roblox | https://create.roblox.com/store/asset/8406615413
+Fireflies Particle | KoiLeCobra | No scripts, 98% of 300+ votes | Roblox | https://create.roblox.com/store/asset/3347717118
+Stone path / trail | Xelsoq | No scripts, 456 triangles, 95% of 300+ votes | Roblox | https://create.roblox.com/store/asset/8017406693
+Realistic Rain | Bxt2i | 1 script, 93% of 300+ votes | Roblox | https://create.roblox.com/store/asset/11552439884
+Yona VFX Pack | horte132 | 1 script, 9,402 triangles, 99% of 200+ votes | Roblox | https://create.roblox.com/store/asset/18170940328
+Rain (Particle) | Casmik | No scripts, 98% of 200+ votes | Roblox | https://create.roblox.com/store/asset/483675631
+Rain effect that splashes on ground | ThisDivaCreates | No scripts, 94% of 200+ votes | Roblox | https://create.roblox.com/store/asset/8465072117
+Main Portal Template | Roblox | 3 scripts, 1,242 triangles, 93% of 200+ votes | Roblox | https://create.roblox.com/store/asset/12931216662
+Realistic clouds | Spawnchord | No scripts, 93% of 200+ votes | Roblox | https://create.roblox.com/store/asset/8465342010
+Particle Pack | AltonShain | No scripts, 135,186 triangles, 92% of 200+ votes | Roblox | https://create.roblox.com/store/asset/15814285298
+Realistic Rain | lazyandslower | No scripts, 12 triangles, 88% of 200+ votes | Roblox | https://create.roblox.com/store/asset/4999026866
+Cool Particle Effect Pack | ChromiumDiamond25122 | 2 scripts, 2,098 triangles, 98% of 100+ votes | Roblox | https://create.roblox.com/store/asset/16685182102
+VFX PACK | NotClovis500c | No scripts, 148,758 triangles, 97% of 100+ votes | Roblox | https://create.roblox.com/store/asset/17630389975
+Snow Effect Emitter | bryanthecool12635_2 | No scripts, 96% of 100+ votes | Roblox | https://create.roblox.com/store/asset/15528629762
+Flipbook Explosion effect | jUan1to_45 | No scripts, 96% of 100+ votes | Roblox | https://create.roblox.com/store/asset/15194550104
+Fire Effect | zaldyboy2 | No scripts, 95% of 100+ votes | Roblox | https://create.roblox.com/store/asset/4732938279
+Purple Party Confetti Emitter | ILoveCuteDogs | No scripts, 95% of 100+ votes | Roblox | https://create.roblox.com/store/asset/550470279
+Water Effect | supernoob12325 | No scripts, 94% of 100+ votes | Roblox | https://create.roblox.com/store/asset/9913391312
+Wind and Falling Leaves Effect | Thomazelli_Plays | No scripts, 92% of 100+ votes | Roblox | https://create.roblox.com/store/asset/8137114049
+Blue Party Confetti Emitter | ILoveCuteDogs | No scripts, 92% of 100+ votes | Roblox | https://create.roblox.com/store/asset/550471405
+aura | AshyKFC1 | 1 script, 1,066 triangles, 92% of 100+ votes | Roblox | https://create.roblox.com/store/asset/12010147091
+Realistic Campfire | Synoou | 2 scripts, 80,204 triangles, 91% of 100+ votes | Roblox | https://create.roblox.com/store/asset/14949760399
+Snow Cloud Effect | Genronn | No scripts, 91% of 100+ votes | Roblox | https://create.roblox.com/store/asset/6058196902
+heavy rain | 152_ALX400 | No scripts, 97% of 90+ votes | Roblox | https://create.roblox.com/store/asset/6653827580
+Sparkles Effect | favmuva | No scripts, 92% of 90+ votes | Roblox | https://create.roblox.com/store/asset/4221608224
+heavy rain | stzxtra | No scripts, 98% of 80+ votes | Roblox | https://create.roblox.com/store/asset/7907843955
+Clear Blue Sky and Atmosphere | SomeLoverForRoblox | No scripts, 94% of 80+ votes | Roblox | https://create.roblox.com/store/asset/11347631898
+Merry Christmas Sign with Dynamic Light | seG1as | 3 scripts, 83,138 triangles, 94% of 80+ votes | Roblox | https://create.roblox.com/store/asset/128694747440294
+FlipBook Particle Pack! | OThePrinceOfDarkness | 6 scripts, 3,630 triangles, 94% of 80+ votes | Roblox | https://create.roblox.com/store/asset/10546526860
+Fire Effect | Haudio | No scripts, 95% of 70+ votes | Roblox | https://create.roblox.com/store/asset/1171911960
+campfire cooking :) | dominostabz | No scripts, 3,488 triangles, 94% of 70+ votes | Roblox | https://create.roblox.com/store/asset/1869491264
+Guiding Light Sparkles | JhonShidletscy | No scripts, 94% of 70+ votes | Roblox | https://create.roblox.com/store/asset/12667614353
+Magical Confetti Birthday Hat | deadendstation | No scripts, 1,290 triangles, 90% of 70+ votes | Roblox | https://create.roblox.com/store/asset/831825320
+fire effect | mantaholic | No scripts, 12 triangles, 97% of 60+ votes | Roblox | https://create.roblox.com/store/asset/6888930318
+Grass Portal | darkjanggo | No scripts, 912 triangles, 97% of 60+ votes | Roblox | https://create.roblox.com/store/asset/172430624
+Particle Pack (Water Based) | suichira_sushi | No scripts, 300 triangles, 97% of 60+ votes | Roblox | https://create.roblox.com/store/asset/17303689804
+Portal | 篝火campfire | No scripts, 95% of 60+ votes | Roblox | https://create.roblox.com/store/asset/16376740571
+Wind Effects | falterize | No scripts, 92% of 60+ votes | Roblox | https://create.roblox.com/store/asset/12818807234
+Realistic Waterfall (Working) | BananaTara | No scripts, 90% of 60+ votes | Roblox | https://create.roblox.com/store/asset/4581599596
+Fireflies | Zip086 | No scripts, 98% of 50+ votes | Roblox | https://create.roblox.com/store/asset/4639399197
+Campfire | SergoUral_2 | No scripts, 12,732 triangles, 92% of 50+ votes | Roblox | https://create.roblox.com/store/asset/8839325037
+Explosion Effect 2 | xxxfortyxxxfive | No scripts, 90% of 50+ votes | Roblox | https://create.roblox.com/store/asset/5605899338
+Doodle Smoke Particle Effect | TrevorBanfield | No scripts, 100% of 40+ votes | Roblox | https://create.roblox.com/store/asset/1145152845
+Volumetric Clouds | Dan's Gamestudios | No scripts, 98% of 40+ votes | Roblox | https://create.roblox.com/store/asset/91373474545738
+Realistic Fire Particle Effect | ariley6myacounthack2 | No scripts, 98% of 40+ votes | Roblox | https://create.roblox.com/store/asset/18311494992
+Water Particle Pack | firesticknm | No scripts, 288 triangles, 98% of 40+ votes | Roblox | https://create.roblox.com/store/asset/103376765067835
+Explosion effect | elkarguro1 | No scripts, 12 triangles, 96% of 40+ votes | Roblox | https://create.roblox.com/store/asset/16603588667
+Long Torch (Light Effect) | Eqbert | No scripts, 95% of 40+ votes | Roblox | https://create.roblox.com/store/asset/3033950548
+Epic Night Skybox | Gyroso | No scripts, 95% of 40+ votes | Roblox | https://create.roblox.com/store/asset/143962526
+hit and block effect | Steve6899427 | No scripts, 93% of 40+ votes | Roblox | https://create.roblox.com/store/asset/9408516502
+Waterfall particle | Dezz_e | No scripts, 91% of 40+ votes | Roblox | https://create.roblox.com/store/asset/1016795339
+Moving Clouds | Gh2up | No scripts, 90% of 40+ votes | Roblox | https://create.roblox.com/store/asset/15459157556
+particle pack # | SingularityBalance | No scripts, 7,462 triangles, 100% of 30+ votes | Roblox | https://create.roblox.com/store/asset/5399942291
+chinese lantern (dynamic lighting) | Searchlites | No scripts, 1,256 triangles, 100% of 30+ votes | Roblox | https://create.roblox.com/store/asset/116043806
+Laser Beam Effect | eazypro29 | No scripts, 97% of 30+ votes | Roblox | https://create.roblox.com/store/asset/88687072714005
+EliottMix-Confetti | eliottthecreeper7 | 2 scripts, 7,242 triangles, 97% of 30+ votes | Roblox | https://create.roblox.com/store/asset/15285890162
+cruise ship water moving effect | JTDigerOfficial | No scripts, 97% of 30+ votes | Roblox | https://create.roblox.com/store/asset/10147548019
+Fire Arrow Trail | Daniel_Gameplays004 | No scripts, 97% of 30+ votes | Roblox | https://create.roblox.com/store/asset/15950004462
+Dynamic Portal Door (Parallax) | ParticleWaste | 21 scripts, 10,436 triangles, 97% of 30+ votes | Roblox | https://create.roblox.com/store/asset/77988701617546
+slash effect | Sturkers | No scripts, 94% of 30+ votes | Roblox | https://create.roblox.com/store/asset/9931893913
+Confetti Machine | aWildRynz | No scripts, 288 triangles, 94% of 30+ votes | Roblox | https://create.roblox.com/store/asset/868205073
+LIGHTNING EFFECT PACK | coolchristopher912_2 | No scripts, 92% of 30+ votes | Roblox | https://create.roblox.com/store/asset/8810377878
+ball trails | zjulee | No scripts, 20,132 triangles, 92% of 30+ votes | Roblox | https://create.roblox.com/store/asset/15860476143
+Wind Shake | - | Module animating swaying foliage and leaves in Roblox worlds, 1,593 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/wind-shake-high-performance-wind-effect-for-leaves-and-foliage/1039806
+EZ Camera Shake | - | Roblox port of the Unity camera shaking module, 1,500 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/ez-camera-shake-ported-to-roblox/98482
+Lightning Beams | - | Procedurally animated layered electricity effects with beam-style properties, 1,447 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/effect-v11-lightning-beams-seamless-smooth-and-procedurally-animated-with-beam-like-properties/843534
+Rain Module and Plugin | - | Open-source module and Studio tool generating environmental rain effects, 1,271 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/rain-module-plugin/157190
+DistanceFade | - | Module applying distance-based transparency falloff effects to objects, 1,003 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/distancefade-a-transparency-falloff-effect-for-your-games/3136828
+Lens flare system | - | Creates camera flare effects with bloom using ParticleEmitters, 815 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/lens-flare-system-easily-usable-by-builders-or-scripters/4021857
+Screen Distortion Rain | - | Renders glass raindrop distortion across the player viewport, 765 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/screen-distortion-rain/238754
+Blood Engine | - | Droplet emitter system for paint, water, and liquid effects, 748 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/blood-engine-a-droplet-emitter-system/2545682
+Electric Arcs Effect | - | Draws configurable sparks between two static or moving points, 700 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/electric-arcs-effect/228413
+Dynamic Weather | - | Scripting module implementing changing weather conditions in Roblox, 647 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/dynamic-weather-library-beta-10/1547614
+Lumina | - | Studio plugin for building custom particle VFX with node UI, 610 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/update-020-lumina-a-custom-particle-system/2963557
+Collideable Particles FX | - | Module enabling emitted particles to collide with world geometry, 514 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/collideable-particles-fx-v402-cleanup/2279402
+Yuruzuu's VFX | - | Collection of configurable ParticleEmitter visual effects for games, 440 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/yuruzuus-open-source-vfx/1840021
+rParticle | - | Open-source system for rendering particle effects inside GUI elements, 377 likes, last reply 2023 | Check page | https://devforum.roblox.com/t/rparticle-the-light-weight-open-source-gui-particle-system/680038
+Volumetric Clouds | - | Module generating 3D cloud effects with shadow casting support, 372 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/volumetric-clouds-phase-2/1230617
+ObjectHighlighter | - | Module adding X-ray and highlighting effects to Roblox objects, 354 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/object-x-rayhighlighting-system/243531
+Bubble Module | - | Creates visual distortion effects while still rendering particles and glass, 336 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/bubble-module-distortion-effect/2449702
+Posterize and dithering effect | - | Post-processing lighting effect for ShadowMap and Future lighting modes, 283 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/free-posterizedithering-effect/2773747
+3D Particle System | - | Renders three-dimensional particle effects in Roblox games, 259 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/3d-particle-system/2041301
+HYPER Weather | - | Script adding rain, snow, and storm effects to Roblox, 236 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/weather-script-for-roblox/3158864
+ActiveVignette | - | Creates dynamic camera vignettes with distance support using ParticleEmitters, 205 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/open-source-activevignette-system-using-particles/329603
+VortexFX | - | Outdated module for spawning 3D particle effects in Roblox, 201 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/vortexfx-v1065-a-3d-particle-system-for-all-your-3d-particle-needs/3131414
+Cartoon particle effects | - | Pack of stylized fire, smoke, snow, rain, and hail emitters, 178 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/free-to-use-cartoon-particle-effects/244195
+Wind Effect | - | Module generating stylized visible air currents around players, 149 likes, last reply 2025 | Check page | https://devforum.roblox.com/t/wind-effect-customizable-module/1024867
+EzDistort | - | Module applying visual distortion effects to the game camera, 144 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/ezdistort-simple-camera-distortion-module/3738071
+Prisma | - | General-purpose library and plugin for 3D particle emitters, 137 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/prisma-3d-particle-emitters/5022516
+NoFreefall | - | Recreates Mario Galaxy out-of-bounds boundary effects in Roblox, 136 likes, last reply 2023 | Check page | https://devforum.roblox.com/t/nofreefall-module-create-a-similar-effect-to-going-beyond-the-boundaries-from-mario-galaxy/2050779
+VFX Forge | - | Studio plugin for building visual effects without code or via scripts, 135 likes, last reply 2026 | Check page | https://devforum.roblox.com/t/plugin-vfx-forge-an-advanced-custom-vfx-system/3867553
+Weather system | - | Open-source scripts implementing environmental weather in Roblox games, 131 likes, last reply 2021 | Check page | https://devforum.roblox.com/t/weather-system-open-sourced/1161652
+Particle Collisions | - | Module preventing ParticleEmitters from passing through walls using PhysicsService, 129 likes, last reply 2024 | Check page | https://devforum.roblox.com/t/particle-collisions-prevent-particles-from-going-through-walls-and-easily-create-particle-collisions/1601397
+GitHub repo | buildthomas | Rain effect simulation for Roblox games, 46 stars | Apache-2.0 | https://github.com/buildthomas/Rain
+FREE Combat VFX Pack, Free Sample, Beany Studios | beanystudios | Free sample of a paid pack | Check page | https://beanystudios.itch.io/free-combat-vfx-pack-free-sample-beany-studios
+Kenney Particle Pack | - | Particle textures for engines, import into Studio | CC0 | https://kenney.nl/assets/particle-pack
+32x32 Explosion | - | 32x32 pixel explosion spritesheet, import into Studio | CC0 | https://opengameart.org/content/32x32-explosion
+Ansimuz Explosion Animations Pack | - | Animated pixel explosion sprite sheets, import into Studio | CC0 | https://ansimuz.itch.io/explosion-animations-pack
+Explosion (Cuzco) | - | Pre-rendered explosion animation frames, import into Studio | CC0 | https://opengameart.org/content/explosion
+Explosion Effects and More | - | Animated explosions and impact sprite sheets, import into Studio | CC0 | https://opengameart.org/content/explosion-effects-and-more
+Explosion Set 1 (M484 Games) | - | Retro arcade explosion sprite sheets, import into Studio | CC0 | https://opengameart.org/content/explosion-set-1-m484-games
+Foozle Pixel Magic Effects | - | Animated pixel fireballs, portals, wind and elemental spells, import into Studio | CC0 | https://foozlecc.itch.io/pixel-magic-effects
+Free Pixel FX for Jams | - | Pixel fire, smoke and elemental sprite sheets, import into Studio | CC0 | https://skulitom.itch.io/free-pixel-fx-and-sounds-for-jams
+Godot Particle and VFX Textures | - | Glow, flare, spark and smoke textures for particle systems, import into Studio | CC0 | https://github.com/RPicster/Godot-particle-and-vfx-textures
+Kenney Smoke Particles | - | Cartoon smoke, puff and explosion particle sprites, import into Studio | CC0 | https://kenney.nl/assets/smoke-particles
+Kenney Splat Pack | - | Paint, mud and liquid splash sprites, import into Studio | CC0 | https://kenney.nl/assets/splat-pack
+PVFX Foundry | - | Pixel explosions, slashes, spells and hit effects with JSON data, import into Studio | CC0 | https://nerijs.itch.io/pvfx-foundry
+Smoke Aura | - | Animated smoke ring and aura spritesheet, import into Studio | CC0 | https://opengameart.org/content/smoke-aura
+Spellspark Free | - | 12 pixel combat effects including slashes, hits, lightning and fireballs, import into Studio | CC0 | https://khurdbeen.itch.io/spellspark-free
+Stealthix Animated Fires | - | Looping pixel art fire and flame animations, import into Studio | CC0 | https://stealthix.itch.io/animated-fires

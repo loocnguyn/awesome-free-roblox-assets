@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://awesome-free-roblox-assets.vercel.app/sitemap.xml

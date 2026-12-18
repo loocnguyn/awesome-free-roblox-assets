@@ -1,0 +1,18 @@
+name: Suggest an asset
+description: Tell us about a free Roblox asset that should be on the list.
+labels: ["new source"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link to the creator's page
+      placeholder: https://create.roblox.com/store/asset/123456
+    validations:
+      required: true
+  - type: input
+    id: what
+    attributes:
+      label: What it is
+      placeholder: Low poly forest pack, no scripts
+    validations:
+      required: true
